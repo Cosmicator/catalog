@@ -383,17 +383,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silo",
-      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
-      "background": "https://images.metahub.space/background/medium/tt14688458/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
-      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
-      "releaseInfo": "2023–",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt40856520",
       "type": "series",
       "name": "Adarsh Baal Vidyalaya",
@@ -402,6 +391,17 @@
       "logo": "https://live.metahub.space/logo/medium/tt40856520/img",
       "description": "A relaxed principal tries to reform a failing public school, triggering a messy transformation as misfit teachers work to repair the system one lesson at a time.",
       "releaseInfo": "2026–2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+      "releaseInfo": "2023–",
       "imdbRating": "8.1"
     },
     {
@@ -416,17 +416,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0883772",
-      "type": "series",
-      "name": "Man vs. Wild",
-      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
-      "background": "https://images.metahub.space/background/medium/tt0883772/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
-      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
-      "releaseInfo": "2006–2020",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt0758790",
       "type": "series",
       "name": "The Tudors",
@@ -435,6 +424,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt0758790/img",
       "description": "Epic series reveals the scandalous life of a young king whose affairs and obsession with producing a male heir changed marriage, the church, and the world.",
       "releaseInfo": "2007–2010",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0883772",
+      "type": "series",
+      "name": "Man vs. Wild",
+      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
+      "background": "https://images.metahub.space/background/medium/tt0883772/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
+      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
+      "releaseInfo": "2006–2020",
       "imdbRating": "8.1"
     },
     {
@@ -504,17 +504,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt2137109",
-      "type": "series",
-      "name": "Masters of Sex",
-      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
-      "background": "https://images.metahub.space/background/medium/tt2137109/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
-      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
-      "releaseInfo": "2013–2016",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt10919420",
       "type": "series",
       "name": "Squid Game",
@@ -546,6 +535,17 @@
       "description": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does.",
       "releaseInfo": "2014–2019",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "From",
+      "poster": "https://images.metahub.space/poster/small/tt9813792/img",
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
+      "description": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings.",
+      "releaseInfo": "2022–",
+      "imdbRating": "7.7"
     }
   ]
 }

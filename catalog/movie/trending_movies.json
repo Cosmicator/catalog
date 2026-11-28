@@ -81,16 +81,6 @@
       "imdbRating": 6
     },
     {
-      "id": "tt36915004",
-      "type": "movie",
-      "name": "#Cult",
-      "poster": "https://images.metahub.space/poster/medium/tt36915004/img",
-      "background": "https://images.metahub.space/background/medium/tt36915004/img",
-      "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival.",
-      "releaseInfo": 2026,
-      "imdbRating": 4.1
-    },
-    {
       "id": "tt39316936",
       "type": "movie",
       "name": "Clashing Through the Snow",
@@ -229,6 +219,16 @@
       "description": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
       "releaseInfo": 2026,
       "imdbRating": 6.5
+    },
+    {
+      "id": "tt36915004",
+      "type": "movie",
+      "name": "#Cult",
+      "poster": "https://images.metahub.space/poster/medium/tt36915004/img",
+      "background": "https://images.metahub.space/background/medium/tt36915004/img",
+      "description": "A group of young boys head to a party expecting a night of fun, but soon discover the reality is far darker than they imagined. What starts as excitement spirals into terror, pushing them into a brutal fight for survival.",
+      "releaseInfo": 2026,
+      "imdbRating": 4.1
     },
     {
       "id": "tt37645628",
@@ -401,16 +401,6 @@
       "imdbRating": 5.3
     },
     {
-      "id": "tt32324552",
-      "type": "movie",
-      "name": "Ranabaali",
-      "poster": "https://images.metahub.space/poster/medium/tt32324552/img",
-      "background": "https://images.metahub.space/background/medium/tt32324552/img",
-      "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.6
-    },
-    {
       "id": "tt2709692",
       "type": "movie",
       "name": "The Grinch",
@@ -499,6 +489,16 @@
       "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "releaseInfo": 2026,
       "imdbRating": 5.3
+    },
+    {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "The Housemaid",
+      "poster": "https://images.metahub.space/poster/medium/tt27543632/img",
+      "background": "https://images.metahub.space/background/medium/tt27543632/img",
+      "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic.",
+      "releaseInfo": 2025,
+      "imdbRating": 6.7
     }
   ]
 }
