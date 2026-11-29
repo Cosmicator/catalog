@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39378361",
-      "type": "movie",
-      "name": "Mayookha",
-      "poster": "https://live.metahub.space/poster/small/tt39378361/img",
-      "background": "https://live.metahub.space/background/medium/tt39378361/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39378361/img",
-      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
-      "releaseInfo": "2026",
-      "imdbRating": "10.0"
-    },
-    {
       "id": "tt44090278",
       "type": "movie",
       "name": "Baththa",
@@ -34,17 +23,6 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt0214915",
-      "type": "movie",
-      "name": "Manichitrathazhu",
-      "poster": "https://images.metahub.space/poster/small/tt0214915/img",
-      "background": "https://images.metahub.space/background/medium/tt0214915/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0214915/img",
-      "description": "When a forbidden room in an old bungalow is unbolted, the spirit of a vengeful dancer is unleashed.",
-      "releaseInfo": "1993",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -53,6 +31,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
       "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
       "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt7465992",
+      "type": "movie",
+      "name": "Mahanati",
+      "poster": "https://images.metahub.space/poster/small/tt7465992/img",
+      "background": "https://images.metahub.space/background/medium/tt7465992/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7465992/img",
+      "description": "Biography of Savitri, an actress from South India movie industry, who ruled the industry for two decades during 50s and 60s.",
+      "releaseInfo": "2018",
       "imdbRating": "8.4"
     },
     {
@@ -67,25 +56,36 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt0050870",
+      "id": "tt0119385",
       "type": "movie",
-      "name": "Thirst",
-      "poster": "https://images.metahub.space/poster/small/tt0050870/img",
-      "background": "https://images.metahub.space/background/medium/tt0050870/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0050870/img",
-      "description": "Vijay, a talented but indigent poet, struggles for love and recognition in this selfish world.",
-      "releaseInfo": "1957",
+      "name": "Iruvar",
+      "poster": "https://images.metahub.space/poster/small/tt0119385/img",
+      "background": "https://images.metahub.space/background/medium/tt0119385/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0119385/img",
+      "description": "A struggling actor and a writer-politician become friends as young men and rise to great heights in cinema and politics respectively. But when both become contenders for the top political post in the state, a rift develops between...",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt1517561",
+      "type": "movie",
+      "name": "Thulladha Manamum Thullum",
+      "poster": "https://images.metahub.space/poster/small/tt1517561/img",
+      "background": "https://images.metahub.space/background/medium/tt1517561/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1517561/img",
+      "description": "Kutty is a good-hearted soul, but unfortunate incidents tend to portray his ruffian side whenever he encounters the girl he loves. A bizarre incident brings them closer and yet keeps them apart.",
+      "releaseInfo": "1999",
       "imdbRating": "8.3"
     },
     {
-      "id": "tt10295212",
+      "id": "tt0072783",
       "type": "movie",
-      "name": "Shershaah",
-      "poster": "https://images.metahub.space/poster/small/tt10295212/img",
-      "background": "https://images.metahub.space/background/medium/tt10295212/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10295212/img",
-      "description": "Shershaah is the story of PVC awardee Indian soldier Capt. Vikram Batra, whose bravery and unflinching courage in chasing the Pakistani soldiers out of Indian territory contributed immensely in India finally winning the Kargil War...",
-      "releaseInfo": "2021",
+      "name": "Chupke Chupke",
+      "poster": "https://images.metahub.space/poster/small/tt0072783/img",
+      "background": "https://images.metahub.space/background/medium/tt0072783/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0072783/img",
+      "description": "A newly wedded husband plays a practical joke on his wife's family with full support from his wife and friends.",
+      "releaseInfo": "1975",
       "imdbRating": "8.3"
     },
     {
@@ -100,14 +100,36 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt6054758",
+      "id": "tt39378361",
       "type": "movie",
-      "name": "Kirik Party",
-      "poster": "https://images.metahub.space/poster/small/tt6054758/img",
-      "background": "https://images.metahub.space/background/medium/tt6054758/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6054758/img",
-      "description": "Kirik Party is the story of a gang of mischievous students, lead by the protagonist Karna (Rakshit Shetty), who has just joined an engineering college.",
-      "releaseInfo": "2016",
+      "name": "Mayookha",
+      "poster": "https://live.metahub.space/poster/small/tt39378361/img",
+      "background": "https://live.metahub.space/background/medium/tt39378361/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39378361/img",
+      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "name": "Dhurandhar",
+      "poster": "https://images.metahub.space/poster/small/tt33014583/img",
+      "background": "https://images.metahub.space/background/medium/tt33014583/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33014583/img",
+      "description": "A mysterious traveler slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt15501640",
+      "type": "movie",
+      "name": "Drishyam 2",
+      "poster": "https://images.metahub.space/poster/small/tt15501640/img",
+      "background": "https://images.metahub.space/background/medium/tt15501640/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15501640/img",
+      "description": "Seven years after burying a dark secret, a cinema owner and his family face a renewed investigation led by a relentless new inspector and a grieving mother. New witnesses and forensic traps threaten to shatter their peaceful life.",
+      "releaseInfo": "2022",
       "imdbRating": "8.2"
     },
     {
@@ -133,6 +155,17 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt42655940",
+      "type": "movie",
+      "name": "Happy Journey",
+      "poster": "https://live.metahub.space/poster/small/tt42655940/img",
+      "background": "https://live.metahub.space/background/medium/tt42655940/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42655940/img",
+      "description": "Seven women from different generations leave their daily routines behind for a spontaneous getaway that sparks a journey of friendship and self-discovery.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt3011894",
       "type": "movie",
       "name": "Wild Tales",
@@ -141,6 +174,39 @@
       "logo": "https://images.metahub.space/logo/medium/tt3011894/img",
       "description": "Six short stories that explore the extremities of human behavior involving people in distress.",
       "releaseInfo": "2014",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0292490",
+      "type": "movie",
+      "name": "Dil Chahta Hai",
+      "poster": "https://images.metahub.space/poster/small/tt0292490/img",
+      "background": "https://images.metahub.space/background/medium/tt0292490/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0292490/img",
+      "description": "Three inseparable childhood friends are just out of college. Nothing comes between them - until they each fall in love, and their wildly different approaches to relationships creates tension.",
+      "releaseInfo": "2001",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt1821317",
+      "type": "movie",
+      "name": "Aadukalam",
+      "poster": "https://images.metahub.space/poster/small/tt1821317/img",
+      "background": "https://images.metahub.space/background/medium/tt1821317/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1821317/img",
+      "description": "Falling in love with Irene as well as refusing to obey his boss Pettaikaran in a rooster fight complicates Karuppu's life.",
+      "releaseInfo": "2011",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt7822438",
+      "type": "movie",
+      "name": "Thadam",
+      "poster": "https://images.metahub.space/poster/small/tt7822438/img",
+      "background": "https://images.metahub.space/background/medium/tt7822438/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7822438/img",
+      "description": "The murder of a youngster creates confusion among cops when they discover the suspect has a lookalike.",
+      "releaseInfo": "2019",
       "imdbRating": "8.1"
     },
     {
@@ -155,69 +221,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt8561086",
+      "id": "tt14188930",
       "type": "movie",
-      "name": "Joseph",
-      "poster": "https://images.metahub.space/poster/small/tt8561086/img",
-      "background": "https://images.metahub.space/background/medium/tt8561086/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8561086/img",
-      "description": "The story develops through the life of four retired policemen. It has the tone of a thriller investigation. An issue affecting the life of Joseph, the central character, and his family is being investigated.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Dune",
-      "poster": "https://images.metahub.space/poster/small/tt1160419/img",
-      "background": "https://images.metahub.space/background/medium/tt1160419/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
-      "description": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt8490894",
-      "type": "movie",
-      "name": "Ee Nagaraniki Emaindi",
-      "poster": "https://images.metahub.space/poster/small/tt8490894/img",
-      "background": "https://images.metahub.space/background/medium/tt8490894/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8490894/img",
-      "description": "The story is based on four childhood friends who go on a trip to Goa. Each have their own dream careers, and collaborate to make a short film.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "The Avengers",
-      "poster": "https://images.metahub.space/poster/small/tt0848228/img",
-      "background": "https://images.metahub.space/background/medium/tt0848228/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0848228/img",
-      "description": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0120338",
-      "type": "movie",
-      "name": "Titanic",
-      "poster": "https://images.metahub.space/poster/small/tt0120338/img",
-      "background": "https://images.metahub.space/background/medium/tt0120338/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0120338/img",
-      "description": "A young aristocrat falls in love with a poor artist aboard the luxurious, ill-fated RMS Titanic.",
-      "releaseInfo": "1997",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt1856101",
-      "type": "movie",
-      "name": "Blade Runner 2049",
-      "poster": "https://images.metahub.space/poster/small/tt1856101/img",
-      "background": "https://images.metahub.space/background/medium/tt1856101/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1856101/img",
-      "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
-      "releaseInfo": "2017",
+      "name": "Nna, Thaan Case Kodu",
+      "poster": "https://images.metahub.space/poster/small/tt14188930/img",
+      "background": "https://images.metahub.space/background/medium/tt14188930/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14188930/img",
+      "description": "A reformed thief's fight for justice when an innocent act to defend himself places him in loggerheads with the high and mighty of society.",
+      "releaseInfo": "2022",
       "imdbRating": "8.0"
     },
     {
@@ -232,15 +243,70 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt1214961",
+      "id": "tt1160419",
       "type": "movie",
-      "name": "Happy Days",
-      "poster": "https://images.metahub.space/poster/small/tt1214961/img",
-      "background": "https://images.metahub.space/background/medium/tt1214961/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1214961/img",
-      "description": "A group of eight youngsters from an engineering college form an unbreakable friendship after going through various struggles together.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.9"
+      "name": "Dune",
+      "poster": "https://images.metahub.space/poster/small/tt1160419/img",
+      "background": "https://images.metahub.space/background/medium/tt1160419/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
+      "description": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt22488728",
+      "type": "movie",
+      "name": "Love Today",
+      "poster": "https://images.metahub.space/poster/small/tt22488728/img",
+      "background": "https://images.metahub.space/background/medium/tt22488728/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22488728/img",
+      "description": "Two young lovers, who are made to exchange their phones for a day and what happens due to that.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt8490894",
+      "type": "movie",
+      "name": "Ee Nagaraniki Emaindi",
+      "poster": "https://images.metahub.space/poster/small/tt8490894/img",
+      "background": "https://images.metahub.space/background/medium/tt8490894/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8490894/img",
+      "description": "The story is based on four childhood friends who go on a trip to Goa. Each have their own dream careers, and collaborate to make a short film.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/small/tt1856101/img",
+      "background": "https://images.metahub.space/background/medium/tt1856101/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1856101/img",
+      "description": "Young Blade Runner K's discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who's been missing for thirty years.",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0120338",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://images.metahub.space/poster/small/tt0120338/img",
+      "background": "https://images.metahub.space/background/medium/tt0120338/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0120338/img",
+      "description": "A young aristocrat falls in love with a poor artist aboard the luxurious, ill-fated RMS Titanic.",
+      "releaseInfo": "1997",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0488414",
+      "type": "movie",
+      "name": "Omkara",
+      "poster": "https://images.metahub.space/poster/small/tt0488414/img",
+      "background": "https://images.metahub.space/background/medium/tt0488414/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0488414/img",
+      "description": "A politically-minded enforcer's misguided trust in his lieutenant leads him to suspect his wife of infidelity in this adaptation of Shakespeare's 'Othello'.",
+      "releaseInfo": "2006",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt14849194",
@@ -251,17 +317,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt14849194/img",
       "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
       "releaseInfo": "2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt43723233",
-      "type": "movie",
-      "name": "Drones",
-      "poster": "https://live.metahub.space/poster/small/tt43723233/img",
-      "background": "https://live.metahub.space/background/medium/tt43723233/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43723233/img",
-      "description": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a doll house of trapped souls, and a cop cursed by love collide in a surreal world.",
-      "releaseInfo": "2026",
       "imdbRating": "7.9"
     },
     {
@@ -276,25 +331,25 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt28184712",
+      "id": "tt2180477",
       "type": "movie",
-      "name": "Parking",
-      "poster": "https://images.metahub.space/poster/small/tt28184712/img",
-      "background": "https://images.metahub.space/background/medium/tt28184712/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28184712/img",
-      "description": "An elderly man and a youngster who are tenants sharing two different floors of an individual house fight over a parking space.",
-      "releaseInfo": "2023",
+      "name": "Nanban",
+      "poster": "https://images.metahub.space/poster/small/tt2180477/img",
+      "background": "https://images.metahub.space/background/medium/tt2180477/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2180477/img",
+      "description": "10 years after leaving college, two best friends and their rival go on a search for their third friend, while finding out some truths along the way.",
+      "releaseInfo": "2012",
       "imdbRating": "7.8"
     },
     {
-      "id": "tt8178634",
+      "id": "tt39239818",
       "type": "movie",
-      "name": "RRR",
-      "poster": "https://images.metahub.space/poster/small/tt8178634/img",
-      "background": "https://images.metahub.space/background/medium/tt8178634/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8178634/img",
-      "description": "A fearless warrior on a perilous mission comes face to face with a steely cop serving British forces in this epic saga set in pre-independent India.",
-      "releaseInfo": "2022",
+      "name": "Haiku",
+      "poster": "https://live.metahub.space/poster/small/tt39239818/img",
+      "background": "https://live.metahub.space/background/medium/tt39239818/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39239818/img",
+      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
+      "releaseInfo": "2026",
       "imdbRating": "7.8"
     },
     {
@@ -309,14 +364,14 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0068359",
+      "id": "tt0291376",
       "type": "movie",
-      "name": "A Charlie Brown Thanksgiving",
-      "poster": "https://images.metahub.space/poster/small/tt0068359/img",
-      "background": "https://images.metahub.space/background/medium/tt0068359/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0068359/img",
-      "description": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
-      "releaseInfo": "1973",
+      "name": "Nayak: The Real Hero",
+      "poster": "https://images.metahub.space/poster/small/tt0291376/img",
+      "background": "https://images.metahub.space/background/medium/tt0291376/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0291376/img",
+      "description": "A man accepts a challenge by the chief minister of Maharashtra to run the state for one day, and makes such a success of it that soon he is embroiled in political intrigue.",
+      "releaseInfo": "2001",
       "imdbRating": "7.8"
     },
     {
@@ -331,25 +386,25 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt2180477",
+      "id": "tt0068359",
       "type": "movie",
-      "name": "Nanban",
-      "poster": "https://images.metahub.space/poster/small/tt2180477/img",
-      "background": "https://images.metahub.space/background/medium/tt2180477/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2180477/img",
-      "description": "10 years after leaving college, two best friends and their rival go on a search for their third friend, while finding out some truths along the way.",
-      "releaseInfo": "2012",
+      "name": "A Charlie Brown Thanksgiving",
+      "poster": "https://images.metahub.space/poster/small/tt0068359/img",
+      "background": "https://images.metahub.space/background/medium/tt0068359/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0068359/img",
+      "description": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
+      "releaseInfo": "1973",
       "imdbRating": "7.8"
     },
     {
-      "id": "tt26691319",
+      "id": "tt0372183",
       "type": "movie",
-      "name": "Good Night",
-      "poster": "https://images.metahub.space/poster/small/tt26691319/img",
-      "background": "https://images.metahub.space/background/medium/tt26691319/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26691319/img",
-      "description": "A simple boy-next-door whose biggest problem in life is his snoring, falls in love with a girl. Follow how the couple overcome his sleeping problem while living together.",
-      "releaseInfo": "2023",
+      "name": "The Bourne Supremacy",
+      "poster": "https://images.metahub.space/poster/small/tt0372183/img",
+      "background": "https://images.metahub.space/background/medium/tt0372183/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0372183/img",
+      "description": "When Jason Bourne is framed for a CIA operation gone awry, he is forced to resume his former life as a trained assassin to survive.",
+      "releaseInfo": "2004",
       "imdbRating": "7.7"
     },
     {
@@ -364,14 +419,25 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt30783769",
+      "id": "tt0093578",
       "type": "movie",
-      "name": "Kaam Chalu Hai",
-      "poster": "https://images.metahub.space/poster/small/tt30783769/img",
-      "background": "https://images.metahub.space/background/medium/tt30783769/img",
-      "logo": "https://images.metahub.space/logo/medium/tt30783769/img",
-      "description": "A father channels his pain into a revolutionary movement, while cherishing his small, happy world with his daughter Gudiya and wife Radha. His mission is to fulfill Gudiya's dream of becoming a cricketer.",
-      "releaseInfo": "2024",
+      "name": "Mr. India",
+      "poster": "https://images.metahub.space/poster/small/tt0093578/img",
+      "background": "https://images.metahub.space/background/medium/tt0093578/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0093578/img",
+      "description": "A poor but big-hearted man takes orphans into his home. After discovering his scientist father's invisibility device, he rises to the occasion and fights to save his children and all of India from the clutches of a megalomaniac.",
+      "releaseInfo": "1987",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt4168188",
+      "type": "movie",
+      "name": "Chaar Sahibzaade",
+      "poster": "https://images.metahub.space/poster/small/tt4168188/img",
+      "background": "https://images.metahub.space/background/medium/tt4168188/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4168188/img",
+      "description": "The sacrifices of the four sons of Guru Gobind Singh ji (tenth guru of Sikhs) - Baba Ajit Singh ji, Baba Jujhar Singh ji, Baba Zorawar Singh ji and Baba Fateh Singh ji.",
+      "releaseInfo": "2014",
       "imdbRating": "7.7"
     },
     {
@@ -386,26 +452,26 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt1324059",
+      "id": "tt0097958",
       "type": "movie",
-      "name": "Wake Up Sid",
-      "poster": "https://images.metahub.space/poster/small/tt1324059/img",
-      "background": "https://images.metahub.space/background/medium/tt1324059/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1324059/img",
-      "description": "The story of a lazy Mumbai college student who does absolutely nothing, with a turn of events will Sid realize his potential in this world and become a success in the fast-paced life of Mumbai.",
-      "releaseInfo": "2009",
-      "imdbRating": "7.6"
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/small/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0097958/img",
+      "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
+      "releaseInfo": "1989",
+      "imdbRating": "7.5"
     },
     {
-      "id": "tt2140465",
+      "id": "tt1434447",
       "type": "movie",
-      "name": "Tanu Weds Manu Returns",
-      "poster": "https://images.metahub.space/poster/small/tt2140465/img",
-      "background": "https://images.metahub.space/background/medium/tt2140465/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2140465/img",
-      "description": "Tanu and Manu's marriage collapses. What happens when Manu meets Tanu's lookalike Kusum - and when Tanu returns?",
-      "releaseInfo": "2015",
-      "imdbRating": "7.6"
+      "name": "Rocket Singh: Salesman of the Year",
+      "poster": "https://images.metahub.space/poster/small/tt1434447/img",
+      "background": "https://images.metahub.space/background/medium/tt1434447/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1434447/img",
+      "description": "A story of a fresh graduate trying to find a balance between the maddening demands of the 'professional' way, and the way of his heart.",
+      "releaseInfo": "2009",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt14173636",
@@ -419,92 +485,26 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0097958",
+      "id": "tt30089457",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/small/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0097958/img",
-      "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
-      "releaseInfo": "1989",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt9620292",
-      "type": "movie",
-      "name": "Promising Young Woman",
-      "poster": "https://images.metahub.space/poster/small/tt9620292/img",
-      "background": "https://images.metahub.space/background/medium/tt9620292/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9620292/img",
-      "description": "An unexpected encounter gives a wickedly smart and cunning woman a chance to right the wrongs from her past.",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt28358950",
-      "type": "movie",
-      "name": "Neru",
-      "poster": "https://images.metahub.space/poster/small/tt28358950/img",
-      "background": "https://images.metahub.space/background/medium/tt28358950/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28358950/img",
-      "description": "Sara, a blind sculptor, seeks justice after suffering trauma. She contends with the legal system and her own resilience to find resolution.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt34388152",
-      "type": "movie",
-      "name": "Officer on Duty",
-      "poster": "https://images.metahub.space/poster/small/tt34388152/img",
-      "background": "https://images.metahub.space/background/medium/tt34388152/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34388152/img",
-      "description": "A demoted police inspector investigates a counterfeit jewelry racket, becoming entangled in a dangerous web of crime that puts his life at stake.",
+      "name": "Ponman",
+      "poster": "https://images.metahub.space/poster/small/tt30089457/img",
+      "background": "https://images.metahub.space/background/medium/tt30089457/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30089457/img",
+      "description": "Gold dealer Ajesh lends precious sovereigns for a village wedding, but finds himself in danger when the bride's criminal husband schemes to keep the gold and silence him forever.",
       "releaseInfo": "2025",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt3148502",
+      "id": "tt4442758",
       "type": "movie",
-      "name": "Tamasha",
-      "poster": "https://images.metahub.space/poster/small/tt3148502/img",
-      "background": "https://images.metahub.space/background/medium/tt3148502/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3148502/img",
-      "description": "A boy meets a girl, in Corsica. They decide not to reveal their real name or personality.",
+      "name": "Temper",
+      "poster": "https://images.metahub.space/poster/small/tt4442758/img",
+      "background": "https://images.metahub.space/background/medium/tt4442758/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4442758/img",
+      "description": "Daya, a corrupt police officer, finds his life changing when he takes on a case of gang rape.",
       "releaseInfo": "2015",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0800956",
-      "type": "movie",
-      "name": "Life in a Metro",
-      "poster": "https://images.metahub.space/poster/small/tt0800956/img",
-      "background": "https://images.metahub.space/background/medium/tt0800956/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0800956/img",
-      "description": "Six different stories, about nine people, each with different issues and problems, all occurring within one place: the METRO.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt6333056",
-      "type": "movie",
-      "name": "City of Ghosts",
-      "poster": "https://images.metahub.space/poster/small/tt6333056/img",
-      "background": "https://images.metahub.space/background/medium/tt6333056/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6333056/img",
-      "description": "The anonymous activists who exposed ISIS atrocities in Raqqa. Follows their undercover operations, exile, and risks taken to reveal the ruthless realities under ISIS rule.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi and the Legend of the Ten Rings",
-      "poster": "https://images.metahub.space/poster/small/tt9376612/img",
-      "background": "https://images.metahub.space/background/medium/tt9376612/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9376612/img",
-      "description": "Shang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt0120903",
@@ -529,25 +529,25 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt6692354",
+      "id": "tt9376612",
       "type": "movie",
-      "name": "Ittefaq",
-      "poster": "https://images.metahub.space/poster/small/tt6692354/img",
-      "background": "https://images.metahub.space/background/medium/tt6692354/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6692354/img",
-      "description": "A detective seeks out the truth between two different stories of a crime scene.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2"
+      "name": "Shang-Chi and the Legend of the Ten Rings",
+      "poster": "https://images.metahub.space/poster/small/tt9376612/img",
+      "background": "https://images.metahub.space/background/medium/tt9376612/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9376612/img",
+      "description": "Shang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt27936770",
+      "id": "tt1568911",
       "type": "movie",
-      "name": "Bhakshak",
-      "poster": "https://images.metahub.space/poster/small/tt27936770/img",
-      "background": "https://images.metahub.space/background/medium/tt27936770/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27936770/img",
-      "description": "Revolves around the journey of an unwavering woman's quest to seek justice and her perseverance in getting a heinous crime to light.",
-      "releaseInfo": "2024",
+      "name": "War Horse",
+      "poster": "https://images.metahub.space/poster/small/tt1568911/img",
+      "background": "https://images.metahub.space/background/medium/tt1568911/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1568911/img",
+      "description": "A young farm boy enlists to serve in World War I after his beloved horse is sold to the cavalry. His hopeful journey takes him out of England and onto the front lines as the war rages on.",
+      "releaseInfo": "2011",
       "imdbRating": "7.2"
     }
   ]
