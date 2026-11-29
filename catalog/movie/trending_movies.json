@@ -28,7 +28,7 @@
       "background": "https://images.metahub.space/background/medium/tt39390582/img",
       "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
       "releaseInfo": 2026,
-      "imdbRating": 8.5
+      "imdbRating": 8.4
     },
     {
       "id": "tt10886166",
@@ -58,7 +58,7 @@
       "background": "https://images.metahub.space/background/medium/tt30768979/img",
       "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
       "releaseInfo": 2026,
-      "imdbRating": 5.6
+      "imdbRating": 5.5
     },
     {
       "id": "tt39378361",
@@ -88,7 +88,7 @@
       "background": "https://images.metahub.space/background/medium/tt39316936/img",
       "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "releaseInfo": 2026,
-      "imdbRating": 5.8
+      "imdbRating": 5.7
     },
     {
       "id": "tt38984184",
@@ -98,7 +98,7 @@
       "background": "https://images.metahub.space/background/medium/tt38984184/img",
       "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
       "releaseInfo": 2026,
-      "imdbRating": 7.2
+      "imdbRating": 7.1
     },
     {
       "id": "tt39239818",
@@ -198,7 +198,7 @@
       "background": "https://images.metahub.space/background/medium/tt37645628/img",
       "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
       "releaseInfo": 2026,
-      "imdbRating": 8.6
+      "imdbRating": 8.4
     },
     {
       "id": "tt0097958",
@@ -251,16 +251,6 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt33379543",
-      "type": "movie",
-      "name": "Jana Nayagan",
-      "poster": "https://images.metahub.space/poster/medium/tt33379543/img",
-      "background": "https://images.metahub.space/background/medium/tt33379543/img",
-      "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.1
-    },
-    {
       "id": "tt34498564",
       "type": "movie",
       "name": "The Vvaan: Force of the Forrest",
@@ -278,7 +268,7 @@
       "background": "https://images.metahub.space/background/medium/tt32213169/img",
       "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
       "releaseInfo": 2026,
-      "imdbRating": 6.4
+      "imdbRating": 6.5
     },
     {
       "id": "tt32491690",
@@ -401,6 +391,16 @@
       "imdbRating": 6.4
     },
     {
+      "id": "tt33379543",
+      "type": "movie",
+      "name": "Jana Nayagan",
+      "poster": "https://images.metahub.space/poster/medium/tt33379543/img",
+      "background": "https://images.metahub.space/background/medium/tt33379543/img",
+      "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.1
+    },
+    {
       "id": "tt15239678",
       "type": "movie",
       "name": "Dune: Part Two",
@@ -441,26 +441,6 @@
       "imdbRating": 7.3
     },
     {
-      "id": "tt0077838",
-      "type": "movie",
-      "name": "The Last Waltz",
-      "poster": "https://images.metahub.space/poster/medium/tt0077838/img",
-      "background": "https://images.metahub.space/background/medium/tt0077838/img",
-      "description": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Bob Dylan, Joni Mitchell, Van Morrison, Eric Clapton, and other rock legends.",
-      "releaseInfo": 1978,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt51547822",
-      "type": "movie",
-      "name": "Chiara Ferragni: Front Facing",
-      "poster": "https://images.metahub.space/poster/medium/tt51547822/img",
-      "background": "https://images.metahub.space/background/medium/tt51547822/img",
-      "description": "Influencer Chiara Ferragni opens up for the first time on the charity scandal that rocked her career and sparked the end of her high-profile marriage.",
-      "releaseInfo": 2026,
-      "imdbRating": 4.8
-    },
-    {
       "id": "tt14849194",
       "type": "movie",
       "name": "The Holdovers",
@@ -499,6 +479,26 @@
       "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
       "releaseInfo": 2021,
       "imdbRating": 7.4
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
+      "background": "https://images.metahub.space/background/medium/tt35538033/img",
+      "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt33399641",
+      "type": "movie",
+      "name": "Dheeram",
+      "poster": "https://images.metahub.space/poster/medium/tt33399641/img",
+      "background": "https://images.metahub.space/background/medium/tt33399641/img",
+      "description": "A police officer investigates pattern killings in Calicut, discovering a vengeful killer's scheme. As he unravels the truth, he faces a moral dilemma between law and justice for a bereaved parent.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.6
     }
   ]
 }
