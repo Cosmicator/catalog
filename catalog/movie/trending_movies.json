@@ -58,7 +58,7 @@
       "background": "https://images.metahub.space/background/medium/tt39378361/img",
       "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
       "releaseInfo": 2026,
-      "imdbRating": 7.8
+      "imdbRating": 7.7
     },
     {
       "id": "tt33318732",
@@ -78,7 +78,7 @@
       "background": "https://images.metahub.space/background/medium/tt39239818/img",
       "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
       "releaseInfo": 2026,
-      "imdbRating": 6
+      "imdbRating": 6.1
     },
     {
       "id": "tt39316936",
@@ -98,7 +98,7 @@
       "background": "https://images.metahub.space/background/medium/tt30768979/img",
       "description": "A tight-knit family faces an unexpected crisis that threatens their bond, forcing them to re-evaluate their values and fight to stay united.",
       "releaseInfo": 2026,
-      "imdbRating": 5.9
+      "imdbRating": 5.6
     },
     {
       "id": "tt7526136",
@@ -158,7 +158,7 @@
       "background": "https://images.metahub.space/background/medium/tt27419420/img",
       "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "releaseInfo": 2026,
-      "imdbRating": 6.1
+      "imdbRating": 6
     },
     {
       "id": "tt34498564",
@@ -201,16 +201,6 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt38265603",
-      "type": "movie",
-      "name": "Pradhama Drishtiya Kuttakkar",
-      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
-      "background": "https://images.metahub.space/background/medium/tt38265603/img",
-      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
       "id": "tt14113634",
       "type": "movie",
       "name": "Drishyam 3",
@@ -238,7 +228,7 @@
       "background": "https://images.metahub.space/background/medium/tt37645628/img",
       "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
       "releaseInfo": 2026,
-      "imdbRating": 8.7
+      "imdbRating": 8.6
     },
     {
       "id": "tt0097958",
@@ -321,6 +311,16 @@
       "imdbRating": 8.4
     },
     {
+      "id": "tt32491690",
+      "type": "movie",
+      "name": "Dark Nuns",
+      "poster": "https://images.metahub.space/poster/medium/tt32491690/img",
+      "background": "https://images.metahub.space/background/medium/tt32491690/img",
+      "description": "Desperation drives two nuns to perform an exorcism no nun should attempt. With a possessed child at the mercy of evil and the opposition of the Catholic Church, they take on the dangerous forbidden rituals themselves, putting their immortal souls in grave danger. They must confront the terrifying cost of their sacrilegious actions, but one goal remains: the boy must be saved at all costs.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.2
+    },
+    {
       "id": "tt3011894",
       "type": "movie",
       "name": "Wild Tales",
@@ -329,6 +329,16 @@
       "description": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble.",
       "releaseInfo": 2014,
       "imdbRating": 8.1
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "Pradhama Drishtiya Kuttakkar",
+      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
+      "background": "https://images.metahub.space/background/medium/tt38265603/img",
+      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
     },
     {
       "id": "tt28650488",
@@ -368,7 +378,7 @@
       "background": "https://images.metahub.space/background/medium/tt32213169/img",
       "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
       "releaseInfo": 2026,
-      "imdbRating": 6.5
+      "imdbRating": 6.4
     },
     {
       "id": "tt4846232",
@@ -489,16 +499,6 @@
       "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "releaseInfo": 2026,
       "imdbRating": 5.3
-    },
-    {
-      "id": "tt27543632",
-      "type": "movie",
-      "name": "The Housemaid",
-      "poster": "https://images.metahub.space/poster/medium/tt27543632/img",
-      "background": "https://images.metahub.space/background/medium/tt27543632/img",
-      "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.7
     }
   ]
 }
