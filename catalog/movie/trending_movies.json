@@ -1,6 +1,16 @@
 {
   "metas": [
     {
+      "id": "tt39390582",
+      "type": "movie",
+      "name": "Hanuman Ansh",
+      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
+      "background": "https://images.metahub.space/background/medium/tt39390582/img",
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.4
+    },
+    {
       "id": "tt27050858",
       "type": "movie",
       "name": "Drishyam: The Conclusion",
@@ -21,16 +31,6 @@
       "imdbRating": 7.9
     },
     {
-      "id": "tt39390582",
-      "type": "movie",
-      "name": "Hanuman Ansh",
-      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
-      "background": "https://images.metahub.space/background/medium/tt39390582/img",
-      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.4
-    },
-    {
       "id": "tt10886166",
       "type": "movie",
       "name": "365 dni",
@@ -39,16 +39,6 @@
       "description": "Massimo is a member of the Sicilian Mafia family and Laura is a sales director. She does not expect that on a trip to Sicily trying to save her relationship, Massimo will kidnap her and give her 365 days to fall in love with him.",
       "releaseInfo": 2020,
       "imdbRating": 3.3
-    },
-    {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
-      "background": "https://images.metahub.space/background/medium/tt33318732/img",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.7
     },
     {
       "id": "tt30768979",
@@ -61,24 +51,14 @@
       "imdbRating": 5.5
     },
     {
-      "id": "tt39378361",
+      "id": "tt33318732",
       "type": "movie",
-      "name": "Mayookha",
-      "poster": "https://images.metahub.space/poster/medium/tt39378361/img",
-      "background": "https://images.metahub.space/background/medium/tt39378361/img",
-      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
+      "name": "Jailer 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
+      "background": "https://images.metahub.space/background/medium/tt33318732/img",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
       "releaseInfo": 2026,
       "imdbRating": 7.7
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "The Odyssey",
-      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-      "background": "https://images.metahub.space/background/medium/tt33764258/img",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.3
     },
     {
       "id": "tt39316936",
@@ -91,26 +71,6 @@
       "imdbRating": 5.7
     },
     {
-      "id": "tt38984184",
-      "type": "movie",
-      "name": "418",
-      "poster": "https://images.metahub.space/poster/medium/tt38984184/img",
-      "background": "https://images.metahub.space/background/medium/tt38984184/img",
-      "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt39239818",
-      "type": "movie",
-      "name": "Haiku",
-      "poster": "https://images.metahub.space/poster/medium/tt39239818/img",
-      "background": "https://images.metahub.space/background/medium/tt39239818/img",
-      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.1
-    },
-    {
       "id": "tt7526136",
       "type": "movie",
       "name": "Heart of the Beast",
@@ -119,6 +79,26 @@
       "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "releaseInfo": 2026,
       "imdbRating": 7.1
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "name": "Street Fighter",
+      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
+      "background": "https://images.metahub.space/background/medium/tt27419420/img",
+      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "releaseInfo": 2026,
+      "imdbRating": 6
+    },
+    {
+      "id": "tt39378361",
+      "type": "movie",
+      "name": "Mayookha",
+      "poster": "https://images.metahub.space/poster/medium/tt39378361/img",
+      "background": "https://images.metahub.space/background/medium/tt39378361/img",
+      "description": "Mayookha, a young professional living alone in a urban city. When a string of brutal murders rocks the city, targeting single women . She starts noticing strange occurrences around her apartment. She's convinced she's the next target.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.7
     },
     {
       "id": "tt37510326",
@@ -131,14 +111,14 @@
       "imdbRating": 6.6
     },
     {
-      "id": "tt27419420",
+      "id": "tt14113634",
       "type": "movie",
-      "name": "Street Fighter",
-      "poster": "https://images.metahub.space/poster/medium/tt27419420/img",
-      "background": "https://images.metahub.space/background/medium/tt27419420/img",
-      "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "name": "Drishyam 3",
+      "poster": "https://images.metahub.space/poster/medium/tt14113634/img",
+      "background": "https://images.metahub.space/background/medium/tt14113634/img",
+      "description": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
       "releaseInfo": 2026,
-      "imdbRating": 6
+      "imdbRating": 6.5
     },
     {
       "id": "tt44090278",
@@ -161,34 +141,14 @@
       "imdbRating": 6.7
     },
     {
-      "id": "tt23289160",
+      "id": "tt39239818",
       "type": "movie",
-      "name": "Godzilla Minus One",
-      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
-      "background": "https://images.metahub.space/background/medium/tt23289160/img",
-      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
-      "releaseInfo": 2023,
-      "imdbRating": 7.6
-    },
-    {
-      "id": "tt22890246",
-      "type": "movie",
-      "name": "How to Have Sex",
-      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
-      "background": "https://images.metahub.space/background/medium/tt22890246/img",
-      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt14113634",
-      "type": "movie",
-      "name": "Drishyam 3",
-      "poster": "https://images.metahub.space/poster/medium/tt14113634/img",
-      "background": "https://images.metahub.space/background/medium/tt14113634/img",
-      "description": "To protect his family and their dark secret, Georgekutty faces an organized new threat. As walls close in and cracks widen, how much more is he willing to sacrifice?",
+      "name": "Haiku",
+      "poster": "https://images.metahub.space/poster/medium/tt39239818/img",
+      "background": "https://images.metahub.space/background/medium/tt39239818/img",
+      "description": "A charismatic young man uses poetry to navigate the complex maze of modern romance to protect his fragile relationship. Later, he must overcome deep generational divides to keep his love alive.",
       "releaseInfo": 2026,
-      "imdbRating": 6.5
+      "imdbRating": 6.1
     },
     {
       "id": "tt37645628",
@@ -201,26 +161,6 @@
       "imdbRating": 8.4
     },
     {
-      "id": "tt0097958",
-      "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
-      "releaseInfo": 1989,
-      "imdbRating": 7.5
-    },
-    {
-      "id": "tt4846232",
-      "type": "movie",
-      "name": "Good Time",
-      "poster": "https://images.metahub.space/poster/medium/tt4846232/img",
-      "background": "https://images.metahub.space/background/medium/tt4846232/img",
-      "description": "After a botched bank robbery lands his younger brother in prison, Connie Nikas embarks on a twisted odyssey through New York City's underworld to get his brother Nick out of jail.",
-      "releaseInfo": 2017,
-      "imdbRating": 7.3
-    },
-    {
       "id": "tt8814476",
       "type": "movie",
       "name": "Supergirl",
@@ -229,6 +169,56 @@
       "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
       "releaseInfo": 2026,
       "imdbRating": 5.8
+    },
+    {
+      "id": "tt1951266",
+      "type": "movie",
+      "name": "The Hunger Games: Mockingjay - Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt1951266/img",
+      "background": "https://images.metahub.space/background/medium/tt1951266/img",
+      "description": "As the war between the Capitol and the districts reaches its peak, Katniss Everdeen embarks on a perilous mission to liberate Panem and confront President Snow. Joined by a team of trusted allies, she navigates deadly traps, shifting loyalties, and the heavy cost of rebellion, determined to bring freedom to her people and end the Hunger Games once and for all.",
+      "releaseInfo": 2015,
+      "imdbRating": 6.6
+    },
+    {
+      "id": "tt38984184",
+      "type": "movie",
+      "name": "418",
+      "poster": "https://images.metahub.space/poster/medium/tt38984184/img",
+      "background": "https://images.metahub.space/background/medium/tt38984184/img",
+      "description": "Set in a medical college in a dread-stricken village, the film confronts the science behind superstitions, the superstitions in science, and an anomaly that neither can explain.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt32213169",
+      "type": "movie",
+      "name": "Way of the Warrior Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
+      "background": "https://images.metahub.space/background/medium/tt32213169/img",
+      "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.5
+    },
+    {
+      "id": "tt22890246",
+      "type": "movie",
+      "name": "How to Have Sex",
+      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
+      "background": "https://images.metahub.space/background/medium/tt22890246/img",
+      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
+      "releaseInfo": 2023,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+      "background": "https://images.metahub.space/background/medium/tt33764258/img",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.3
     },
     {
       "id": "tt34339725",
@@ -251,34 +241,34 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt34498564",
+      "id": "tt0097958",
       "type": "movie",
-      "name": "The Vvaan: Force of the Forrest",
-      "poster": "https://images.metahub.space/poster/medium/tt34498564/img",
-      "background": "https://images.metahub.space/background/medium/tt34498564/img",
-      "description": "A rational urban man defies his ancestral village's forbidden forest and awakens a divine goddess, forcing him to confront powers beyond logic as he becomes the unlikely saviour protecting his people from annihilation.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.3
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "releaseInfo": 1989,
+      "imdbRating": 7.5
     },
     {
-      "id": "tt32213169",
+      "id": "tt23289160",
       "type": "movie",
-      "name": "Way of the Warrior Kid",
-      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
-      "background": "https://images.metahub.space/background/medium/tt32213169/img",
-      "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.5
+      "name": "Godzilla Minus One",
+      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
+      "background": "https://images.metahub.space/background/medium/tt23289160/img",
+      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror.",
+      "releaseInfo": 2023,
+      "imdbRating": 7.6
     },
     {
-      "id": "tt32491690",
+      "id": "tt2709692",
       "type": "movie",
-      "name": "Dark Nuns",
-      "poster": "https://images.metahub.space/poster/medium/tt32491690/img",
-      "background": "https://images.metahub.space/background/medium/tt32491690/img",
-      "description": "Desperation drives two nuns to perform an exorcism no nun should attempt. With a possessed child at the mercy of evil and the opposition of the Catholic Church, they take on the dangerous forbidden rituals themselves, putting their immortal souls in grave danger. They must confront the terrifying cost of their sacrilegious actions, but one goal remains: the boy must be saved at all costs.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.2
+      "name": "The Grinch",
+      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
+      "background": "https://images.metahub.space/background/medium/tt2709692/img",
+      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+      "releaseInfo": 2018,
+      "imdbRating": 6.4
     },
     {
       "id": "tt1160419",
@@ -291,24 +281,34 @@
       "imdbRating": 8
     },
     {
-      "id": "tt2322441",
+      "id": "tt37267166",
       "type": "movie",
-      "name": "Fifty Shades of Grey",
-      "poster": "https://images.metahub.space/poster/medium/tt2322441/img",
-      "background": "https://images.metahub.space/background/medium/tt2322441/img",
-      "description": "When college senior Anastasia Steele steps in for her sick roommate to interview prominent businessman Christian Grey for their campus paper, little does she realize the path her life will take. Christian, as enigmatic as he is rich and powerful, finds himself strangely drawn to Ana, and she to him. Though sexually inexperienced, Ana plunges headlong into an affair -- and learns that Christian's true sexual proclivities push the boundaries of pain and pleasure.",
-      "releaseInfo": 2015,
-      "imdbRating": 4.2
+      "name": "The Hunchback, Soul of Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
+      "background": "https://images.metahub.space/background/medium/tt37267166/img",
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.1
     },
     {
-      "id": "tt1951266",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "The Hunger Games: Mockingjay - Part 2",
-      "poster": "https://images.metahub.space/poster/medium/tt1951266/img",
-      "background": "https://images.metahub.space/background/medium/tt1951266/img",
-      "description": "As the war between the Capitol and the districts reaches its peak, Katniss Everdeen embarks on a perilous mission to liberate Panem and confront President Snow. Joined by a team of trusted allies, she navigates deadly traps, shifting loyalties, and the heavy cost of rebellion, determined to bring freedom to her people and end the Hunger Games once and for all.",
-      "releaseInfo": 2015,
-      "imdbRating": 6.6
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "background": "https://images.metahub.space/background/medium/tt0087363/img",
+      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+      "releaseInfo": 1984,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "Vishwanath & Sons",
+      "poster": "https://images.metahub.space/poster/medium/tt35836025/img",
+      "background": "https://images.metahub.space/background/medium/tt35836025/img",
+      "description": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
     },
     {
       "id": "tt0319343",
@@ -331,46 +331,6 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt3011894",
-      "type": "movie",
-      "name": "Wild Tales",
-      "poster": "https://images.metahub.space/poster/medium/tt3011894/img",
-      "background": "https://images.metahub.space/background/medium/tt3011894/img",
-      "description": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble.",
-      "releaseInfo": 2014,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://images.metahub.space/background/medium/tt32261958/img",
-      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
-      "releaseInfo": 2026,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "Vishwanath & Sons",
-      "poster": "https://images.metahub.space/poster/medium/tt35836025/img",
-      "background": "https://images.metahub.space/background/medium/tt35836025/img",
-      "description": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt34284946",
-      "type": "movie",
-      "name": "I'm Game",
-      "poster": "https://images.metahub.space/poster/medium/tt34284946/img",
-      "background": "https://images.metahub.space/background/medium/tt34284946/img",
-      "description": "A fearless gambler who trusts luck more than life gets caught in a series of crazy and unexpected events that turn his world upside down.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.9
-    },
-    {
       "id": "tt32023291",
       "type": "movie",
       "name": "Main Ladega",
@@ -381,54 +341,24 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt2709692",
+      "id": "tt15501640",
       "type": "movie",
-      "name": "The Grinch",
-      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
-      "background": "https://images.metahub.space/background/medium/tt2709692/img",
-      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-      "releaseInfo": 2018,
-      "imdbRating": 6.4
+      "name": "Drishyam 2",
+      "poster": "https://images.metahub.space/poster/medium/tt15501640/img",
+      "background": "https://images.metahub.space/background/medium/tt15501640/img",
+      "description": "7 years after the case related to Vijay Salgaonkar and his family was closed, a series of unexpected events bring truth to light that threatens to change everything for the Salgaonkars. Can Vijay save his family this time?",
+      "releaseInfo": 2022,
+      "imdbRating": 8.2
     },
     {
-      "id": "tt33379543",
+      "id": "tt32491690",
       "type": "movie",
-      "name": "Jana Nayagan",
-      "poster": "https://images.metahub.space/poster/medium/tt33379543/img",
-      "background": "https://images.metahub.space/background/medium/tt33379543/img",
-      "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.1
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-      "background": "https://images.metahub.space/background/medium/tt15239678/img",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "releaseInfo": 2024,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-      "releaseInfo": 1984,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt37267166",
-      "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
-      "background": "https://images.metahub.space/background/medium/tt37267166/img",
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.1
+      "name": "Dark Nuns",
+      "poster": "https://images.metahub.space/poster/medium/tt32491690/img",
+      "background": "https://images.metahub.space/background/medium/tt32491690/img",
+      "description": "Desperation drives two nuns to perform an exorcism no nun should attempt. With a possessed child at the mercy of evil and the opposition of the Catholic Church, they take on the dangerous forbidden rituals themselves, putting their immortal souls in grave danger. They must confront the terrifying cost of their sacrilegious actions, but one goal remains: the boy must be saved at all costs.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.2
     },
     {
       "id": "tt0120903",
@@ -451,24 +381,24 @@
       "imdbRating": 7.9
     },
     {
-      "id": "tt37535100",
+      "id": "tt28082769",
       "type": "movie",
-      "name": "Bethlehem Kudumba Unit",
-      "poster": "https://images.metahub.space/poster/medium/tt37535100/img",
-      "background": "https://images.metahub.space/background/medium/tt37535100/img",
-      "description": "Ashley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
-      "releaseInfo": 2026,
-      "imdbRating": 8
+      "name": "September 5",
+      "poster": "https://images.metahub.space/poster/medium/tt28082769/img",
+      "background": "https://images.metahub.space/background/medium/tt28082769/img",
+      "description": "During the 1972 Munich Olympics, a hostage crisis pushes legendary TV executive Roone Arledge to thrust an untested sports producer, Geoff Mason, into the spotlight of breaking news coverage.",
+      "releaseInfo": 2024,
+      "imdbRating": 7.1
     },
     {
-      "id": "tt14173636",
+      "id": "tt34284946",
       "type": "movie",
-      "name": "The Invite",
-      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
-      "background": "https://images.metahub.space/background/medium/tt14173636/img",
-      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+      "name": "I'm Game",
+      "poster": "https://images.metahub.space/poster/medium/tt34284946/img",
+      "background": "https://images.metahub.space/background/medium/tt34284946/img",
+      "description": "A fearless gambler who trusts luck more than life gets caught in a series of crazy and unexpected events that turn his world upside down.",
       "releaseInfo": 2026,
-      "imdbRating": 7.4
+      "imdbRating": 5.9
     },
     {
       "id": "tt9376612",
@@ -481,14 +411,44 @@
       "imdbRating": 7.4
     },
     {
-      "id": "tt35538033",
+      "id": "tt0338348",
       "type": "movie",
-      "name": "Resident Evil",
-      "poster": "https://images.metahub.space/poster/medium/tt35538033/img",
-      "background": "https://images.metahub.space/background/medium/tt35538033/img",
-      "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games.",
+      "name": "The Polar Express",
+      "poster": "https://images.metahub.space/poster/medium/tt0338348/img",
+      "background": "https://images.metahub.space/background/medium/tt0338348/img",
+      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+      "releaseInfo": 2004,
+      "imdbRating": 6.6
+    },
+    {
+      "id": "tt33379543",
+      "type": "movie",
+      "name": "Jana Nayagan",
+      "poster": "https://images.metahub.space/poster/medium/tt33379543/img",
+      "background": "https://images.metahub.space/background/medium/tt33379543/img",
+      "description": "A clash of ideologies. One stands for the people, the other feeds on control. Their paths collided once before. Years later, a child’s silent fear ignites the past, drawing a former police officer into a battle far bigger than personal revenge.",
       "releaseInfo": 2026,
-      "imdbRating": 7.4
+      "imdbRating": 5.1
+    },
+    {
+      "id": "tt1588170",
+      "type": "movie",
+      "name": "I Saw the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt1588170/img",
+      "background": "https://images.metahub.space/background/medium/tt1588170/img",
+      "description": "Kyung-chul is a dangerous psychopath who kills for pleasure. Soo-hyeon, a top-secret agent, decides to track down the murderer himself. He promises himself that he will do everything in his power to take vengeance against the killer, even if it means that he must become a monster himself.",
+      "releaseInfo": 2010,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt2322441",
+      "type": "movie",
+      "name": "Fifty Shades of Grey",
+      "poster": "https://images.metahub.space/poster/medium/tt2322441/img",
+      "background": "https://images.metahub.space/background/medium/tt2322441/img",
+      "description": "When college senior Anastasia Steele steps in for her sick roommate to interview prominent businessman Christian Grey for their campus paper, little does she realize the path her life will take. Christian, as enigmatic as he is rich and powerful, finds himself strangely drawn to Ana, and she to him. Though sexually inexperienced, Ana plunges headlong into an affair -- and learns that Christian's true sexual proclivities push the boundaries of pain and pleasure.",
+      "releaseInfo": 2015,
+      "imdbRating": 4.2
     },
     {
       "id": "tt33399641",
@@ -499,6 +459,46 @@
       "description": "A police officer investigates pattern killings in Calicut, discovering a vengeful killer's scheme. As he unravels the truth, he faces a moral dilemma between law and justice for a bereaved parent.",
       "releaseInfo": 2025,
       "imdbRating": 5.6
+    },
+    {
+      "id": "tt34383465",
+      "type": "movie",
+      "name": "Nightborn",
+      "poster": "https://images.metahub.space/poster/medium/tt34383465/img",
+      "background": "https://images.metahub.space/background/medium/tt34383465/img",
+      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.6
+    },
+    {
+      "id": "tt0060345",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas!",
+      "poster": "https://images.metahub.space/poster/medium/tt0060345/img",
+      "background": "https://images.metahub.space/background/medium/tt0060345/img",
+      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+      "releaseInfo": 1966,
+      "imdbRating": 8.3
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "background": "https://images.metahub.space/background/medium/tt32261958/img",
+      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+      "releaseInfo": 2026,
+      "imdbRating": 6
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "releaseInfo": 2024,
+      "imdbRating": 8.4
     }
   ]
 }
