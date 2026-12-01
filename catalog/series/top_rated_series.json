@@ -12,14 +12,14 @@
       "imdbRating": "9.5"
     },
     {
-      "id": "tt0306414",
+      "id": "tt30263074",
       "type": "series",
-      "name": "The Wire",
-      "poster": "https://images.metahub.space/poster/small/tt0306414/img",
-      "background": "https://images.metahub.space/background/medium/tt0306414/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0306414/img",
-      "description": "The Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement.",
-      "releaseInfo": "2002–2008",
+      "name": "Sapne Vs Everyone",
+      "poster": "https://images.metahub.space/poster/small/tt30263074/img",
+      "background": "https://images.metahub.space/background/medium/tt30263074/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30263074/img",
+      "description": "Two obsessive dreamers collide with the resistance of expectations, morality and each other.",
+      "releaseInfo": "2023–",
       "imdbRating": "9.3"
     },
     {
@@ -56,17 +56,6 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
-      "background": "https://images.metahub.space/background/medium/tt1475582/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
-      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
-      "releaseInfo": "2010–2017",
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -75,6 +64,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
       "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
       "releaseInfo": "2025–",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "background": "https://images.metahub.space/background/medium/tt1475582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
+      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+      "releaseInfo": "2010–2017",
       "imdbRating": "9.0"
     },
     {
@@ -111,26 +111,37 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0988824",
+      "id": "tt35495073",
       "type": "series",
-      "name": "Naruto: Shippuden",
-      "poster": "https://images.metahub.space/poster/small/tt0988824/img",
-      "background": "https://images.metahub.space/background/medium/tt0988824/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0988824/img",
-      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
-      "releaseInfo": "2007–2017",
+      "name": "Heated Rivalry",
+      "poster": "https://images.metahub.space/poster/small/tt35495073/img",
+      "background": "https://images.metahub.space/background/medium/tt35495073/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
+      "description": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport's expectations.",
+      "releaseInfo": "2025–",
       "imdbRating": "8.7"
     },
     {
-      "id": "tt9544034",
+      "id": "tt5687612",
       "type": "series",
-      "name": "The Family Man",
-      "poster": "https://images.metahub.space/poster/small/tt9544034/img",
-      "background": "https://images.metahub.space/background/medium/tt9544034/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9544034/img",
-      "description": "A working man from the National Investigation Agency tries to protect the nation from terrorism, but he also needs to keep his family safe from his secret job.",
-      "releaseInfo": "2019–",
-      "imdbRating": "8.6"
+      "name": "Fleabag",
+      "poster": "https://images.metahub.space/poster/small/tt5687612/img",
+      "background": "https://images.metahub.space/background/medium/tt5687612/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5687612/img",
+      "description": "Series adapted from the award-winning play about a young woman trying to cope with life in London whilst coming to terms with a recent tragedy.",
+      "releaseInfo": "2016–2019",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+      "background": "https://images.metahub.space/background/medium/tt5753856/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5753856/img",
+      "description": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families.",
+      "releaseInfo": "2017–2020",
+      "imdbRating": "8.7"
     },
     {
       "id": "tt4574334",
@@ -144,15 +155,15 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt11280740",
+      "id": "tt3526078",
       "type": "series",
-      "name": "Severance",
-      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-      "background": "https://images.metahub.space/background/medium/tt11280740/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
-      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.6"
+      "name": "Schitt's Creek",
+      "poster": "https://images.metahub.space/poster/small/tt3526078/img",
+      "background": "https://images.metahub.space/background/medium/tt3526078/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3526078/img",
+      "description": "After being a victim of fraud, Johnny Rose and his family go from extremely wealthy to penniless overnight. The only asset left to them is a small, unsophisticated town: Schitt's Creek. They relocate there. Culture shock ensues.",
+      "releaseInfo": "2015–2020",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt8317568",
@@ -163,17 +174,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt8317568/img",
       "description": "Veer and Sameera, strangers with opposite personalities, are left heartbroken after losing loves they thought would last forever. When fate gives the damaged souls a second chance, a beautiful love story unfolds.",
       "releaseInfo": "2018–",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt3526078",
-      "type": "series",
-      "name": "Schitt's Creek",
-      "poster": "https://images.metahub.space/poster/small/tt3526078/img",
-      "background": "https://images.metahub.space/background/medium/tt3526078/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3526078/img",
-      "description": "After being a victim of fraud, Johnny Rose and his family go from extremely wealthy to penniless overnight. The only asset left to them is a small, unsophisticated town: Schitt's Creek. They relocate there. Culture shock ensues.",
-      "releaseInfo": "2015–2020",
       "imdbRating": "8.5"
     },
     {
@@ -188,15 +188,15 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt12343534",
+      "id": "tt5875444",
       "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-      "background": "https://images.metahub.space/background/medium/tt12343534/img",
-      "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
-      "description": "After swallowing a cursed relic, kindhearted teenager Yuji Itadori becomes host to the King of Curses and joins a secret school of sorcerers battling monsters born from humanity's darkest emotions.",
-      "releaseInfo": "2020–",
-      "imdbRating": "8.5"
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/small/tt5875444/img",
+      "background": "https://images.metahub.space/background/medium/tt5875444/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+      "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt6473300",
@@ -210,25 +210,14 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt5875444",
+      "id": "tt8888462",
       "type": "series",
-      "name": "Slow Horses",
-      "poster": "https://images.metahub.space/poster/small/tt5875444/img",
-      "background": "https://images.metahub.space/background/medium/tt5875444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-      "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt1442449",
-      "type": "series",
-      "name": "Spartacus",
-      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
-      "background": "https://images.metahub.space/background/medium/tt1442449/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1442449/img",
-      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
-      "releaseInfo": "2010–2013",
+      "name": "Pachinko",
+      "poster": "https://images.metahub.space/poster/small/tt8888462/img",
+      "background": "https://images.metahub.space/background/medium/tt8888462/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8888462/img",
+      "description": "Based on the New York Times bestseller, this sweeping saga chronicles the hopes and dreams of a Korean immigrant family across four generations as they leave their homeland in an indomitable quest to survive and thrive.",
+      "releaseInfo": "2022–2024",
       "imdbRating": "8.4"
     },
     {
@@ -240,6 +229,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt9059760/img",
       "description": "A man and a woman embark on an on-again/off-again romance that starts at school and continues through college, testing their relationship as they explore different versions of themselves.",
       "releaseInfo": "2020",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt1442449",
+      "type": "series",
+      "name": "Spartacus",
+      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
+      "background": "https://images.metahub.space/background/medium/tt1442449/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1442449/img",
+      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
+      "releaseInfo": "2010–2013",
       "imdbRating": "8.4"
     },
     {
@@ -276,14 +276,14 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0455275",
+      "id": "tt27303022",
       "type": "series",
-      "name": "Prison Break",
-      "poster": "https://images.metahub.space/poster/small/tt0455275/img",
-      "background": "https://images.metahub.space/background/medium/tt0455275/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
-      "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
-      "releaseInfo": "2005–2017",
+      "name": "Gutar Gu",
+      "poster": "https://live.metahub.space/poster/small/tt27303022/img",
+      "background": "https://live.metahub.space/background/medium/tt27303022/img",
+      "logo": "https://live.metahub.space/logo/medium/tt27303022/img",
+      "description": "Ritu joins a coaching class in Bhopal and notices Anuj on the first day. She introduces herself to Anuj, which startles him. He seeks advice from friends on how to impress her. Ritu asks Anuj to help her explore the city but he cancels at the last minute. Anuj writes a love letter and must now confess his feelings to Ritu and pray she feels the same way.",
+      "releaseInfo": "2023–",
       "imdbRating": "8.3"
     },
     {
@@ -320,17 +320,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt9140554",
-      "type": "series",
-      "name": "Loki",
-      "poster": "https://images.metahub.space/poster/small/tt9140554/img",
-      "background": "https://images.metahub.space/background/medium/tt9140554/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "releaseInfo": "2021–2023",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt6468322",
       "type": "series",
       "name": "Money Heist",
@@ -339,6 +328,17 @@
       "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
       "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
       "releaseInfo": "2017–2021",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki",
+      "poster": "https://images.metahub.space/poster/small/tt9140554/img",
+      "background": "https://images.metahub.space/background/medium/tt9140554/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+      "releaseInfo": "2021–2023",
       "imdbRating": "8.2"
     },
     {
@@ -386,6 +386,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt26915338",
+      "type": "series",
+      "name": "Gyaarah Gyaarah",
+      "poster": "https://images.metahub.space/poster/small/tt26915338/img",
+      "background": "https://images.metahub.space/background/medium/tt26915338/img",
+      "logo": "https://images.metahub.space/logo/medium/tt26915338/img",
+      "description": "Investigative drama following events in 1990, 2001, 2016. Intertwining storylines blending mysticism, science and mystery across the decades.",
+      "releaseInfo": "2024–",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt1515193",
       "type": "series",
       "name": "The Big C",
@@ -397,14 +408,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt4301160",
+      "id": "tt7203552",
       "type": "series",
-      "name": "Black Bird",
-      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-      "background": "https://images.metahub.space/background/medium/tt4301160/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
-      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
-      "releaseInfo": "2022",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
+      "background": "https://images.metahub.space/background/medium/tt7203552/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
+      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
+      "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
     {
@@ -419,14 +430,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt26915338",
+      "id": "tt14688458",
       "type": "series",
-      "name": "Gyaarah Gyaarah",
-      "poster": "https://images.metahub.space/poster/small/tt26915338/img",
-      "background": "https://images.metahub.space/background/medium/tt26915338/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26915338/img",
-      "description": "Investigative drama following events in 1990, 2001, 2016. Intertwining storylines blending mysticism, science and mystery across the decades.",
-      "releaseInfo": "2024–",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+      "releaseInfo": "2023–",
       "imdbRating": "8.1"
     },
     {
@@ -441,14 +452,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt24053860",
+      "id": "tt8772296",
       "type": "series",
-      "name": "The Day of the Jackal",
-      "poster": "https://images.metahub.space/poster/small/tt24053860/img",
-      "background": "https://images.metahub.space/background/medium/tt24053860/img",
-      "logo": "https://images.metahub.space/logo/medium/tt24053860/img",
-      "description": "The Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe.",
-      "releaseInfo": "2024–",
+      "name": "Euphoria",
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
+      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+      "releaseInfo": "2019–2026",
       "imdbRating": "8.1"
     },
     {
@@ -463,17 +474,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
-      "background": "https://images.metahub.space/background/medium/tt23649128/img",
-      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
-      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
-      "releaseInfo": "2025–",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt7587890",
       "type": "series",
       "name": "The Rookie",
@@ -482,17 +482,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
       "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
       "releaseInfo": "2018–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt9288030",
-      "type": "series",
-      "name": "Reacher",
-      "poster": "https://images.metahub.space/poster/small/tt9288030/img",
-      "background": "https://images.metahub.space/background/medium/tt9288030/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
-      "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
-      "releaseInfo": "2022–",
       "imdbRating": "8.0"
     },
     {
@@ -507,6 +496,28 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
+      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
+      "releaseInfo": "2025–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/small/tt9288030/img",
+      "background": "https://images.metahub.space/background/medium/tt9288030/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
+      "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt4643084",
       "type": "series",
       "name": "Counterpart",
@@ -518,28 +529,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt22202452",
-      "type": "series",
-      "name": "Pluribus",
-      "poster": "https://images.metahub.space/poster/small/tt22202452/img",
-      "background": "https://images.metahub.space/background/medium/tt22202452/img",
-      "logo": "https://images.metahub.space/logo/medium/tt22202452/img",
-      "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
-      "releaseInfo": "2025–",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://images.metahub.space/poster/small/tt16358384/img",
-      "background": "https://images.metahub.space/background/medium/tt16358384/img",
-      "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-      "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
-      "releaseInfo": "2022–",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt4014320",
       "type": "series",
       "name": "Kaisi Yeh Yaariaan",
@@ -548,6 +537,17 @@
       "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
       "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
       "releaseInfo": "2014–2023",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt2137109",
+      "type": "series",
+      "name": "Masters of Sex",
+      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
+      "background": "https://images.metahub.space/background/medium/tt2137109/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
+      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
+      "releaseInfo": "2013–2016",
       "imdbRating": "7.9"
     }
   ]
