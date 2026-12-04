@@ -481,16 +481,6 @@
       "imdbRating": 6.4
     },
     {
-      "id": "tt14902008",
-      "type": "movie",
-      "name": "Oh My Ghost",
-      "poster": "https://images.metahub.space/poster/medium/tt14902008/img",
-      "background": "https://images.metahub.space/background/medium/tt14902008/img",
-      "description": "An aspiring adult filmmaker and his girlfriend explore a haunted bungalow located in a small village, not realising that he had a past that has led him to a ghost, who was once a powerful queen.",
-      "releaseInfo": 2022,
-      "imdbRating": 2.4
-    },
-    {
       "id": "tt37645628",
       "type": "movie",
       "name": "Garividi Lakshmi",
@@ -499,6 +489,16 @@
       "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
       "releaseInfo": 2026,
       "imdbRating": 8.2
+    },
+    {
+      "id": "tt13751694",
+      "type": "movie",
+      "name": "Animal",
+      "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
+      "background": "https://images.metahub.space/background/medium/tt13751694/img",
+      "description": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
+      "releaseInfo": 2023,
+      "imdbRating": 6.2
     }
   ]
 }
