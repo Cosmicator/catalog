@@ -89,17 +89,6 @@
       "imdbRating": "8.8"
     },
     {
-      "id": "tt10986410",
-      "type": "series",
-      "name": "Ted Lasso",
-      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
-      "background": "https://images.metahub.space/background/medium/tt10986410/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
-      "releaseInfo": "2020–",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt5753856",
       "type": "series",
       "name": "Dark",
@@ -108,6 +97,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt5753856/img",
       "description": "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the relationships among four families.",
       "releaseInfo": "2017–2020",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "name": "Ted Lasso",
+      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
+      "background": "https://images.metahub.space/background/medium/tt10986410/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
+      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
+      "releaseInfo": "2020–",
       "imdbRating": "8.7"
     },
     {
@@ -144,14 +144,25 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt31862809",
+      "id": "tt11280740",
       "type": "series",
-      "name": "Heart Beat",
-      "poster": "https://live.metahub.space/poster/small/tt31862809/img",
-      "background": "https://live.metahub.space/background/medium/tt31862809/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31862809/img",
-      "description": "RK Multispeciality Hospital is a beacon of hope and healing. Its doctors are resilient even when they have to deal with medical and personal challenges.",
-      "releaseInfo": "2024–",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0475900",
+      "type": "series",
+      "name": "Anthony Bourdain: No Reservations",
+      "poster": "https://images.metahub.space/poster/small/tt0475900/img",
+      "background": "https://images.metahub.space/background/medium/tt0475900/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0475900/img",
+      "description": "Anthony Bourdain, chef, writer, traveler, visits places all around the world sampling various foods.",
+      "releaseInfo": "2005–2012",
       "imdbRating": "8.6"
     },
     {
@@ -177,14 +188,14 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt4093826",
+      "id": "tt31862809",
       "type": "series",
-      "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt4093826/img",
-      "background": "https://images.metahub.space/background/medium/tt4093826/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
-      "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
-      "releaseInfo": "2017",
+      "name": "Heart Beat",
+      "poster": "https://live.metahub.space/poster/small/tt31862809/img",
+      "background": "https://live.metahub.space/background/medium/tt31862809/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31862809/img",
+      "description": "RK Multispeciality Hospital is a beacon of hope and healing. Its doctors are resilient even when they have to deal with medical and personal challenges.",
+      "releaseInfo": "2024–",
       "imdbRating": "8.5"
     },
     {
@@ -221,39 +232,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt9059760",
-      "type": "series",
-      "name": "Normal People",
-      "poster": "https://images.metahub.space/poster/small/tt9059760/img",
-      "background": "https://images.metahub.space/background/medium/tt9059760/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9059760/img",
-      "description": "A man and a woman embark on an on-again/off-again romance that starts at school and continues through college, testing their relationship as they explore different versions of themselves.",
-      "releaseInfo": "2020",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt45712181",
-      "type": "series",
-      "name": "Indian Game Show",
-      "poster": "https://live.metahub.space/poster/small/tt45712181/img",
-      "background": "https://live.metahub.space/background/medium/tt45712181/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45712181/img",
-      "description": "The Indian Game Show is a high-energy comedy game show created and hosted by Bharti Singh and Haarsh Limbachiyaa. Featuring popular television actors, choreographers, musicians, and social media influencers, contestants face off in physical stunts, comedy challenges, and quirky tasks to win prizes while avoiding hilarious punishments",
-      "releaseInfo": "2021–",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt8888462",
-      "type": "series",
-      "name": "Pachinko",
-      "poster": "https://images.metahub.space/poster/small/tt8888462/img",
-      "background": "https://images.metahub.space/background/medium/tt8888462/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8888462/img",
-      "description": "Based on the New York Times bestseller, this sweeping saga chronicles the hopes and dreams of a Korean immigrant family across four generations as they leave their homeland in an indomitable quest to survive and thrive.",
-      "releaseInfo": "2022–2024",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt31510819",
       "type": "series",
       "name": "MobLand",
@@ -287,15 +265,26 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt7441658",
+      "id": "tt0455275",
       "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-      "releaseInfo": "2017–2026",
-      "imdbRating": "8.2"
+      "name": "Prison Break",
+      "poster": "https://images.metahub.space/poster/small/tt0455275/img",
+      "background": "https://images.metahub.space/background/medium/tt0455275/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
+      "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+      "releaseInfo": "2005–2017",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt5834204",
+      "type": "series",
+      "name": "The Handmaid's Tale",
+      "poster": "https://images.metahub.space/poster/small/tt5834204/img",
+      "background": "https://images.metahub.space/background/medium/tt5834204/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5834204/img",
+      "description": "Set in a dystopian future, a woman is forced to live as a concubine under a fundamentalist theocratic dictatorship.",
+      "releaseInfo": "2017–2025",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt15677150",
@@ -317,6 +306,28 @@
       "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
       "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
       "releaseInfo": "2008–2015",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
+      "background": "https://images.metahub.space/background/medium/tt7441658/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+      "releaseInfo": "2017–2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
+      "background": "https://live.metahub.space/background/medium/tt6468322/img",
+      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
+      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
+      "releaseInfo": "2017–2021",
       "imdbRating": "8.2"
     },
     {
@@ -342,14 +353,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt6468322",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Money Heist",
-      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
-      "background": "https://live.metahub.space/background/medium/tt6468322/img",
-      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
-      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
-      "releaseInfo": "2017–2021",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
+      "releaseInfo": "2023",
       "imdbRating": "8.2"
     },
     {
@@ -372,6 +383,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
       "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
       "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+      "releaseInfo": "2023–",
       "imdbRating": "8.1"
     },
     {
@@ -419,17 +441,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silo",
-      "poster": "https://images.metahub.space/poster/small/tt14688458/img",
-      "background": "https://images.metahub.space/background/medium/tt14688458/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
-      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
-      "releaseInfo": "2023–",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt8772296",
       "type": "series",
       "name": "Euphoria",
@@ -449,6 +460,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
       "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
       "releaseInfo": "2026–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Black Bird",
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+      "background": "https://images.metahub.space/background/medium/tt4301160/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
+      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
+      "releaseInfo": "2022",
       "imdbRating": "8.1"
     },
     {
@@ -518,17 +540,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt22202452",
-      "type": "series",
-      "name": "Pluribus",
-      "poster": "https://images.metahub.space/poster/small/tt22202452/img",
-      "background": "https://images.metahub.space/background/medium/tt22202452/img",
-      "logo": "https://images.metahub.space/logo/medium/tt22202452/img",
-      "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
-      "releaseInfo": "2025–",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt4014320",
       "type": "series",
       "name": "Kaisi Yeh Yaariaan",
@@ -537,17 +548,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
       "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
       "releaseInfo": "2014–2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt3648112",
-      "type": "series",
-      "name": "Doki",
-      "poster": "https://images.metahub.space/poster/small/tt3648112/img",
-      "background": "https://images.metahub.space/background/medium/tt3648112/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3648112/img",
-      "description": "Doki and his friends explore the world and learn how things work.",
-      "releaseInfo": "2009–2019",
       "imdbRating": "7.9"
     }
   ]
