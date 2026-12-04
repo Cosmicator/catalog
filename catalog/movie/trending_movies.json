@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39390582",
-      "type": "movie",
-      "name": "Hanuman Ansh",
-      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
-      "background": "https://images.metahub.space/background/medium/tt39390582/img",
-      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.3
-    },
-    {
       "id": "tt27050858",
       "type": "movie",
       "name": "Drishyam: The Conclusion",
@@ -21,14 +11,14 @@
       "imdbRating": 7.5
     },
     {
-      "id": "tt22084616",
+      "id": "tt39390582",
       "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-      "background": "https://images.metahub.space/background/medium/tt22084616/img",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "name": "Hanuman Ansh",
+      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
+      "background": "https://images.metahub.space/background/medium/tt39390582/img",
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
       "releaseInfo": 2026,
-      "imdbRating": 7.9
+      "imdbRating": 8.3
     },
     {
       "id": "tt30768979",
@@ -49,6 +39,16 @@
       "description": "Massimo is a member of the Sicilian Mafia family and Laura is a sales director. She does not expect that on a trip to Sicily trying to save her relationship, Massimo will kidnap her and give her 365 days to fall in love with him.",
       "releaseInfo": 2020,
       "imdbRating": 3.3
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+      "background": "https://images.metahub.space/background/medium/tt22084616/img",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.9
     },
     {
       "id": "tt27419420",
@@ -91,6 +91,16 @@
       "imdbRating": 6.5
     },
     {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+      "background": "https://images.metahub.space/background/medium/tt7526136/img",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
+    },
+    {
       "id": "tt15501640",
       "type": "movie",
       "name": "Drishyam 2",
@@ -101,14 +111,24 @@
       "imdbRating": 8.2
     },
     {
-      "id": "tt7526136",
+      "id": "tt0104940",
       "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "background": "https://images.metahub.space/background/medium/tt7526136/img",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "name": "The Muppet Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0104940/img",
+      "background": "https://images.metahub.space/background/medium/tt0104940/img",
+      "description": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+      "releaseInfo": 1992,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "Pradhama Drishtiya Kuttakkar",
+      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
+      "background": "https://images.metahub.space/background/medium/tt38265603/img",
+      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
       "releaseInfo": 2026,
-      "imdbRating": 7.1
+      "imdbRating": 7.4
     },
     {
       "id": "tt32213169",
@@ -131,24 +151,14 @@
       "imdbRating": 5.8
     },
     {
-      "id": "tt0097958",
+      "id": "tt37267166",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
-      "releaseInfo": 1989,
-      "imdbRating": 7.5
-    },
-    {
-      "id": "tt37645628",
-      "type": "movie",
-      "name": "Garividi Lakshmi",
-      "poster": "https://images.metahub.space/poster/medium/tt37645628/img",
-      "background": "https://images.metahub.space/background/medium/tt37645628/img",
-      "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
+      "name": "The Hunchback, Soul of Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
+      "background": "https://images.metahub.space/background/medium/tt37267166/img",
+      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
       "releaseInfo": 2026,
-      "imdbRating": 8.2
+      "imdbRating": 6
     },
     {
       "id": "tt0319343",
@@ -161,134 +171,14 @@
       "imdbRating": 7.1
     },
     {
-      "id": "tt37267166",
+      "id": "tt32909364",
       "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "poster": "https://images.metahub.space/poster/medium/tt37267166/img",
-      "background": "https://images.metahub.space/background/medium/tt37267166/img",
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "releaseInfo": 2026,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-      "releaseInfo": 1984,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt0104940",
-      "type": "movie",
-      "name": "The Muppet Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0104940/img",
-      "background": "https://images.metahub.space/background/medium/tt0104940/img",
-      "description": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-      "releaseInfo": 1992,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt37287335",
-      "type": "movie",
-      "name": "Obsession",
-      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
-      "background": "https://images.metahub.space/background/medium/tt37287335/img",
-      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt0338348",
-      "type": "movie",
-      "name": "The Polar Express",
-      "poster": "https://images.metahub.space/poster/medium/tt0338348/img",
-      "background": "https://images.metahub.space/background/medium/tt0338348/img",
-      "description": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-      "releaseInfo": 2004,
-      "imdbRating": 6.6
-    },
-    {
-      "id": "tt34383465",
-      "type": "movie",
-      "name": "Nightborn",
-      "poster": "https://images.metahub.space/poster/medium/tt34383465/img",
-      "background": "https://images.metahub.space/background/medium/tt34383465/img",
-      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.6
-    },
-    {
-      "id": "tt0073341",
-      "type": "movie",
-      "name": "The Man Who Would Be King",
-      "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
-      "background": "https://images.metahub.space/background/medium/tt0073341/img",
-      "description": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
-      "releaseInfo": 1975,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt14124080",
-      "type": "movie",
-      "name": "The Great Escaper",
-      "poster": "https://images.metahub.space/poster/medium/tt14124080/img",
-      "background": "https://images.metahub.space/background/medium/tt14124080/img",
-      "description": "In the summer of 2014, a World War II veteran sneaks out of his care home to attend the 70th anniversary commemoration of the D-Day landings in Normandy.",
-      "releaseInfo": 2023,
-      "imdbRating": 7
-    },
-    {
-      "id": "tt44090278",
-      "type": "movie",
-      "name": "Baththa",
-      "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
-      "background": "https://images.metahub.space/background/medium/tt44090278/img",
-      "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.5
-    },
-    {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
-      "background": "https://images.metahub.space/background/medium/tt36413910/img",
-      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.7
-    },
-    {
-      "id": "tt38265603",
-      "type": "movie",
-      "name": "Pradhama Drishtiya Kuttakkar",
-      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
-      "background": "https://images.metahub.space/background/medium/tt38265603/img",
-      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
+      "name": "Mookuthi Amman 2",
+      "poster": "https://images.metahub.space/poster/medium/tt32909364/img",
+      "background": "https://images.metahub.space/background/medium/tt32909364/img",
+      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
       "releaseInfo": 2026,
       "imdbRating": 7.4
-    },
-    {
-      "id": "tt37510326",
-      "type": "movie",
-      "name": "The Social Reckoning",
-      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
-      "background": "https://images.metahub.space/background/medium/tt37510326/img",
-      "description": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.5
-    },
-    {
-      "id": "tt11404286",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas!",
-      "poster": "https://images.metahub.space/poster/medium/tt11404286/img",
-      "background": "https://images.metahub.space/background/medium/tt11404286/img",
-      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
-      "releaseInfo": 1966,
-      "imdbRating": 8.3
     },
     {
       "id": "tt0388419",
@@ -301,24 +191,64 @@
       "imdbRating": 5.6
     },
     {
-      "id": "tt22890246",
+      "id": "tt34383465",
       "type": "movie",
-      "name": "How to Have Sex",
-      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
-      "background": "https://images.metahub.space/background/medium/tt22890246/img",
-      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.4
+      "name": "Nightborn",
+      "poster": "https://images.metahub.space/poster/medium/tt34383465/img",
+      "background": "https://images.metahub.space/background/medium/tt34383465/img",
+      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbing truth.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.6
     },
     {
-      "id": "tt0064505",
+      "id": "tt37287335",
       "type": "movie",
-      "name": "The Italian Job",
-      "poster": "https://images.metahub.space/poster/medium/tt0064505/img",
-      "background": "https://images.metahub.space/background/medium/tt0064505/img",
-      "description": "Charlie's got a 'job' to do. Having just left prison he finds one of his friends has attempted a high-risk job in Torino, Italy, right under the nose of the mafia. Charlie's friend doesn't get very far, so Charlie takes over the 'job'. Using three Mini Coopers, a couple of Jaguars, and a bus, he hopes to bring Torino to a standstill, steal a fortune in gold and escape in the chaos.",
-      "releaseInfo": 1969,
-      "imdbRating": 7.2
+      "name": "Obsession",
+      "poster": "https://images.metahub.space/poster/medium/tt37287335/img",
+      "background": "https://images.metahub.space/background/medium/tt37287335/img",
+      "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0087363",
+      "type": "movie",
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "background": "https://images.metahub.space/background/medium/tt0087363/img",
+      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+      "releaseInfo": 1984,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt14124080",
+      "type": "movie",
+      "name": "The Great Escaper",
+      "poster": "https://images.metahub.space/poster/medium/tt14124080/img",
+      "background": "https://images.metahub.space/background/medium/tt14124080/img",
+      "description": "In the summer of 2014, a World War II veteran sneaks out of his care home to attend the 70th anniversary commemoration of the D-Day landings in Normandy.",
+      "releaseInfo": 2023,
+      "imdbRating": 7
+    },
+    {
+      "id": "tt0970866",
+      "type": "movie",
+      "name": "Little Fockers",
+      "poster": "https://images.metahub.space/poster/medium/tt0970866/img",
+      "background": "https://images.metahub.space/background/medium/tt0970866/img",
+      "description": "It has taken 10 years, two little Fockers with wife Pam and countless hurdles for Greg to finally get in with his tightly wound father-in-law, Jack. After the cash-strapped dad takes a job moonlighting for a drug company, Jack's suspicions about his favorite male nurse come roaring back. When Greg and Pam's entire clan descends for the twins' birthday party, Greg must prove to the skeptical Jack that he's fully capable as the man of the house.",
+      "releaseInfo": 2010,
+      "imdbRating": 5.5
+    },
+    {
+      "id": "tt0060345",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas!",
+      "poster": "https://images.metahub.space/poster/medium/tt0060345/img",
+      "background": "https://images.metahub.space/background/medium/tt0060345/img",
+      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville.",
+      "releaseInfo": 1966,
+      "imdbRating": 8.3
     },
     {
       "id": "tt40856286",
@@ -331,36 +261,6 @@
       "imdbRating": 6.6
     },
     {
-      "id": "tt34339725",
-      "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "background": "https://images.metahub.space/background/medium/tt34339725/img",
-      "description": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi and the Legend of the Ten Rings",
-      "poster": "https://images.metahub.space/poster/medium/tt9376612/img",
-      "background": "https://images.metahub.space/background/medium/tt9376612/img",
-      "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt33014583",
-      "type": "movie",
-      "name": "Dhurandhar",
-      "poster": "https://images.metahub.space/poster/medium/tt33014583/img",
-      "background": "https://images.metahub.space/background/medium/tt33014583/img",
-      "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
-      "releaseInfo": 2025,
-      "imdbRating": 8.2
-    },
-    {
       "id": "tt16995302",
       "type": "movie",
       "name": "The Man with the Bag",
@@ -368,17 +268,7 @@
       "background": "https://images.metahub.space/background/medium/tt16995302/img",
       "description": "After Santa’s magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
       "releaseInfo": 2026,
-      "imdbRating": 0
-    },
-    {
-      "id": "tt0068359",
-      "type": "movie",
-      "name": "A Charlie Brown Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt0068359/img",
-      "background": "https://images.metahub.space/background/medium/tt0068359/img",
-      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful.",
-      "releaseInfo": 1973,
-      "imdbRating": 7.7
+      "imdbRating": 5.9
     },
     {
       "id": "tt0059026",
@@ -391,94 +281,44 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt39132432",
+      "id": "tt22890246",
       "type": "movie",
-      "name": "Seized",
-      "poster": "https://images.metahub.space/poster/medium/tt39132432/img",
-      "background": "https://images.metahub.space/background/medium/tt39132432/img",
-      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution.",
-      "releaseInfo": 2026,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt32023291",
-      "type": "movie",
-      "name": "Main Ladega",
-      "poster": "https://images.metahub.space/poster/medium/tt32023291/img",
-      "background": "https://images.metahub.space/background/medium/tt32023291/img",
-      "description": "A young boy escapes his troubled home, finding solace in boxing at an army hostel, where he channels his pain into strength to protect his family.",
-      "releaseInfo": 2024,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt13751694",
-      "type": "movie",
-      "name": "Animal",
-      "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
-      "background": "https://images.metahub.space/background/medium/tt13751694/img",
-      "description": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
+      "name": "How to Have Sex",
+      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
+      "background": "https://images.metahub.space/background/medium/tt22890246/img",
+      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
       "releaseInfo": 2023,
-      "imdbRating": 6.2
-    },
-    {
-      "id": "tt32491690",
-      "type": "movie",
-      "name": "Dark Nuns",
-      "poster": "https://images.metahub.space/poster/medium/tt32491690/img",
-      "background": "https://images.metahub.space/background/medium/tt32491690/img",
-      "description": "Desperation drives two nuns to perform an exorcism no nun should attempt. With a possessed child at the mercy of evil and the opposition of the Catholic Church, they take on the dangerous forbidden rituals themselves, putting their immortal souls in grave danger. They must confront the terrifying cost of their sacrilegious actions, but one goal remains: the boy must be saved at all costs.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt32634611",
-      "type": "movie",
-      "name": "Daayra",
-      "poster": "https://images.metahub.space/poster/medium/tt32634611/img",
-      "background": "https://images.metahub.space/background/medium/tt32634611/img",
-      "description": "A gripping investigative narrative that explores how a diabolical act creates polarizing reactions throughout society, fracturing opinions and challenging viewers to seek truth beyond easy answers.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt19704542",
-      "type": "movie",
-      "name": "Sidelined: The QB and Me",
-      "poster": "https://images.metahub.space/poster/medium/tt19704542/img",
-      "background": "https://images.metahub.space/background/medium/tt19704542/img",
-      "description": "A headstrong dancer and a cocky quarterback fight against their feelings for each other as their post-grad future threatens to keep them apart.",
-      "releaseInfo": 2024,
-      "imdbRating": 5.7
-    },
-    {
-      "id": "tt0290002",
-      "type": "movie",
-      "name": "Meet the Fockers",
-      "poster": "https://images.metahub.space/poster/medium/tt0290002/img",
-      "background": "https://images.metahub.space/background/medium/tt0290002/img",
-      "description": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract.",
-      "releaseInfo": 2004,
       "imdbRating": 6.4
     },
     {
-      "id": "tt31723358",
+      "id": "tt44090278",
       "type": "movie",
-      "name": "Tell Me What You Want",
-      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
-      "background": "https://images.metahub.space/background/medium/tt31723358/img",
-      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
-      "releaseInfo": 2024,
-      "imdbRating": 4.1
+      "name": "Baththa",
+      "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+      "background": "https://images.metahub.space/background/medium/tt44090278/img",
+      "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.5
     },
     {
-      "id": "tt0217505",
+      "id": "tt9376612",
       "type": "movie",
-      "name": "Gangs of New York",
-      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
-      "background": "https://images.metahub.space/background/medium/tt0217505/img",
-      "description": "In early 1860s New York, Irish immigrant Amsterdam Vallon is released from prison and returns to the Five Points, seeking revenge against his father's killer, William Cutting, a powerful anti-immigrant gang leader. He knows that revenge can only be attained by infiltrating Cutting's inner circle. Vallon's journey becomes a fight for personal survival and to find a place for the Irish people.",
-      "releaseInfo": 2002,
-      "imdbRating": 7.5
+      "name": "Shang-Chi and the Legend of the Ten Rings",
+      "poster": "https://images.metahub.space/poster/medium/tt9376612/img",
+      "background": "https://images.metahub.space/background/medium/tt9376612/img",
+      "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt16211502",
+      "type": "movie",
+      "name": "Chithirai Sevvaanam",
+      "poster": "https://images.metahub.space/poster/medium/tt16211502/img",
+      "background": "https://images.metahub.space/background/medium/tt16211502/img",
+      "description": "Muthupandi is in search of Aishwarya, his teenage daughter, who goes missing after her private video gets leaked online. Can the innocent father trace his daughter, and identify the culprits responsible for putting him in this situation?",
+      "releaseInfo": 2021,
+      "imdbRating": 6.6
     },
     {
       "id": "tt36300841",
@@ -491,14 +331,174 @@
       "imdbRating": 5.8
     },
     {
-      "id": "tt16211502",
+      "id": "tt34339725",
       "type": "movie",
-      "name": "Chithirai Sevvaanam",
-      "poster": "https://images.metahub.space/poster/medium/tt16211502/img",
-      "background": "https://images.metahub.space/background/medium/tt16211502/img",
-      "description": "Muthupandi is in search of Aishwarya, his teenage daughter, who goes missing after her private video gets leaked online. Can the innocent father trace his daughter, and identify the culprits responsible for putting him in this situation?",
-      "releaseInfo": 2021,
-      "imdbRating": 6.6
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "background": "https://images.metahub.space/background/medium/tt34339725/img",
+      "description": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt0068359",
+      "type": "movie",
+      "name": "A Charlie Brown Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0068359/img",
+      "background": "https://images.metahub.space/background/medium/tt0068359/img",
+      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful.",
+      "releaseInfo": 1973,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt2911666",
+      "type": "movie",
+      "name": "John Wick",
+      "poster": "https://images.metahub.space/poster/medium/tt2911666/img",
+      "background": "https://images.metahub.space/background/medium/tt2911666/img",
+      "description": "Ex-hitman John Wick comes out of retirement to track down the gangsters that took everything from him.",
+      "releaseInfo": 2014,
+      "imdbRating": 7.5
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "name": "Dhurandhar",
+      "poster": "https://images.metahub.space/poster/medium/tt33014583/img",
+      "background": "https://images.metahub.space/background/medium/tt33014583/img",
+      "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within.",
+      "releaseInfo": 2025,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt0289879",
+      "type": "movie",
+      "name": "The Butterfly Effect",
+      "poster": "https://images.metahub.space/poster/medium/tt0289879/img",
+      "background": "https://images.metahub.space/background/medium/tt0289879/img",
+      "description": "A young man struggles to access sublimated childhood memories. He finds a technique that allows him to travel back into the past, to occupy his childhood body and change history. However, he soon finds that every change he makes has unexpected consequences.",
+      "releaseInfo": 2004,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt3850590",
+      "type": "movie",
+      "name": "Krampus",
+      "poster": "https://images.metahub.space/poster/medium/tt3850590/img",
+      "background": "https://images.metahub.space/background/medium/tt3850590/img",
+      "description": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers.",
+      "releaseInfo": 2015,
+      "imdbRating": 6.2
+    },
+    {
+      "id": "tt31723358",
+      "type": "movie",
+      "name": "Tell Me What You Want",
+      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
+      "background": "https://images.metahub.space/background/medium/tt31723358/img",
+      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
+      "releaseInfo": 2024,
+      "imdbRating": 4.1
+    },
+    {
+      "id": "tt26675379",
+      "type": "movie",
+      "name": "Vitória",
+      "poster": "https://images.metahub.space/poster/medium/tt26675379/img",
+      "background": "https://images.metahub.space/background/medium/tt26675379/img",
+      "description": "Based on a true story, the movie tells the story of an 80-year-old woman who single-handedly dismantled a drug trafficking scheme in Copacabana.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt32491690",
+      "type": "movie",
+      "name": "Dark Nuns",
+      "poster": "https://images.metahub.space/poster/medium/tt32491690/img",
+      "background": "https://images.metahub.space/background/medium/tt32491690/img",
+      "description": "Desperation drives two nuns to perform an exorcism no nun should attempt. With a possessed child at the mercy of evil and the opposition of the Catholic Church, they take on the dangerous forbidden rituals themselves, putting their immortal souls in grave danger. They must confront the terrifying cost of their sacrilegious actions, but one goal remains: the boy must be saved at all costs.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.2
+    },
+    {
+      "id": "tt0097958",
+      "type": "movie",
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "releaseInfo": 1989,
+      "imdbRating": 7.5
+    },
+    {
+      "id": "tt2408040",
+      "type": "movie",
+      "name": "B.A. Pass",
+      "poster": "https://images.metahub.space/poster/medium/tt2408040/img",
+      "background": "https://images.metahub.space/background/medium/tt2408040/img",
+      "description": "After losing his parents in a car accident, Mukesh stays at his Aunt's house in Delhi. Enrolled in a good for nothing course in college he finds peace by playing chess at the local cemetery, the rest of the times he worries over ways to make a living and taking care of his sisters. 'B.A.Pass' is a story looking at the fatal promise of a new life. When Mukesh meets Sarika 'auntie' at a kitty party, little does he know of the city and it's ways and means to survive. Sarika seduces Mukesh, shy and inexperienced he falls for her. What follows is a twist of destiny, a kind of story that appears in the tabloids as 'heinous acts of crime'",
+      "releaseInfo": 2012,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt19704542",
+      "type": "movie",
+      "name": "Sidelined: The QB and Me",
+      "poster": "https://images.metahub.space/poster/medium/tt19704542/img",
+      "background": "https://images.metahub.space/background/medium/tt19704542/img",
+      "description": "A headstrong dancer and a cocky quarterback fight against their feelings for each other as their post-grad future threatens to keep them apart.",
+      "releaseInfo": 2024,
+      "imdbRating": 5.7
+    },
+    {
+      "id": "tt37510326",
+      "type": "movie",
+      "name": "The Social Reckoning",
+      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
+      "background": "https://images.metahub.space/background/medium/tt37510326/img",
+      "description": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.5
+    },
+    {
+      "id": "tt25830866",
+      "type": "movie",
+      "name": "Zhi ren hui hun",
+      "poster": "https://images.metahub.space/poster/medium/tt25830866/img",
+      "background": "https://images.metahub.space/background/medium/tt25830866/img",
+      "description": "A folklore journalist visits a paper effigy shop to investigate a strange tale: twenty years ago, a girl's spirit allegedly returned through a paper figure and killed her father. The late artisan's apprentice might know the full story.",
+      "releaseInfo": 2023,
+      "imdbRating": 5.4
+    },
+    {
+      "id": "tt0290002",
+      "type": "movie",
+      "name": "Meet the Fockers",
+      "poster": "https://images.metahub.space/poster/medium/tt0290002/img",
+      "background": "https://images.metahub.space/background/medium/tt0290002/img",
+      "description": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract.",
+      "releaseInfo": 2004,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt14902008",
+      "type": "movie",
+      "name": "Oh My Ghost",
+      "poster": "https://images.metahub.space/poster/medium/tt14902008/img",
+      "background": "https://images.metahub.space/background/medium/tt14902008/img",
+      "description": "An aspiring adult filmmaker and his girlfriend explore a haunted bungalow located in a small village, not realising that he had a past that has led him to a ghost, who was once a powerful queen.",
+      "releaseInfo": 2022,
+      "imdbRating": 2.4
+    },
+    {
+      "id": "tt37645628",
+      "type": "movie",
+      "name": "Garividi Lakshmi",
+      "poster": "https://images.metahub.space/poster/medium/tt37645628/img",
+      "background": "https://images.metahub.space/background/medium/tt37645628/img",
+      "description": "The life of Garividi Lakshmi, a legendary folk singer from Andhra Pradesh who performed Burrakatha and transformed the traditional art form into a movement, winning thousands of hearts with her songs.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.2
     }
   ]
 }
