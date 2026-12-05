@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "tt16747572",
+      "type": "movie",
+      "name": "The Silence of Swastika",
+      "poster": "https://images.metahub.space/poster/small/tt16747572/img",
+      "background": "https://images.metahub.space/background/medium/tt16747572/img",
+      "logo": "https://images.metahub.space/logo/medium/tt16747572/img",
+      "description": "Hitler used a symbol for his political and racial ideology. The world today calls that symbol \"Swastika\", an Indian name to a symbol used by Hindus, Buddhists, and Jains for ages. But was it a Swastika? or Something else?",
+      "releaseInfo": "2021",
+      "imdbRating": "9.5"
+    },
+    {
       "id": "tt44090278",
       "type": "movie",
       "name": "Baththa",
@@ -12,14 +23,36 @@
       "imdbRating": "9.2"
     },
     {
-      "id": "tt10687070",
+      "id": "tt0353975",
       "type": "movie",
-      "name": "Mandela",
-      "poster": "https://images.metahub.space/poster/small/tt10687070/img",
-      "background": "https://images.metahub.space/background/medium/tt10687070/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10687070/img",
-      "description": "A local barber's fate turns overnight when he becomes the single deciding vote in the village elections.",
-      "releaseInfo": "2021",
+      "name": "Sandhesam",
+      "poster": "https://live.metahub.space/poster/small/tt0353975/img",
+      "background": "https://live.metahub.space/background/medium/tt0353975/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0353975/img",
+      "description": "After his retirement, Raghavan Nair is back at his home. His long cherished dream to spend his retired life along with his family is thwarted after seeing his two sons brawling each other over their political differences.",
+      "releaseInfo": "1991",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt9477520",
+      "type": "movie",
+      "name": "Asuran",
+      "poster": "https://images.metahub.space/poster/small/tt9477520/img",
+      "background": "https://images.metahub.space/background/medium/tt9477520/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9477520/img",
+      "description": "The teenage son of a farmer from an underprivileged caste kills a rich, upper caste landlord. How the pacifist farmer saves his hot-blooded son is the rest of the story.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt0459516",
+      "type": "movie",
+      "name": "Pudhu Pettai",
+      "poster": "https://images.metahub.space/poster/small/tt0459516/img",
+      "background": "https://images.metahub.space/background/medium/tt0459516/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0459516/img",
+      "description": "After running away from his home, Kumar falls in with a gang and slowly rises through the ranks of the criminal underworld.",
+      "releaseInfo": "2006",
       "imdbRating": "8.4"
     },
     {
@@ -34,14 +67,14 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt0215517",
+      "id": "tt2358592",
       "type": "movie",
-      "name": "Angoor",
-      "poster": "https://images.metahub.space/poster/small/tt0215517/img",
-      "background": "https://images.metahub.space/background/medium/tt0215517/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0215517/img",
-      "description": "Based on Shakespeare's 'A Comedy of Errors', this is a story of identical twins (2 pairs) and mistaken identities.",
-      "releaseInfo": "1982",
+      "name": "Lucia",
+      "poster": "https://images.metahub.space/poster/small/tt2358592/img",
+      "background": "https://images.metahub.space/background/medium/tt2358592/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2358592/img",
+      "description": "A man suffering from insomnia is tricked into buying a drug, Lucia, that makes his desires come true in his dreams, blurring the line between fantasy and reality.",
+      "releaseInfo": "2013",
       "imdbRating": "8.3"
     },
     {
@@ -56,14 +89,14 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt11992424",
+      "id": "tt8291224",
       "type": "movie",
-      "name": "Saptha Sagaradaache Ello - Side A",
-      "poster": "https://images.metahub.space/poster/small/tt11992424/img",
-      "background": "https://images.metahub.space/background/medium/tt11992424/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11992424/img",
-      "description": "Manu and Priya hail from a middle-class background and fall in love. When circumstances land Manu in jail, his relationship with Priya is put in jeopardy.",
-      "releaseInfo": "2023",
+      "name": "Uri: The Surgical Strike",
+      "poster": "https://images.metahub.space/poster/small/tt8291224/img",
+      "background": "https://images.metahub.space/background/medium/tt8291224/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8291224/img",
+      "description": "Major Vihaan Singh Shergill leads an elite Para Special Forces unit to execute a high stakes retaliatory strike across the border. He navigates personal grief and military bureaucracy to dismantle the infrastructure of a militant ...",
+      "releaseInfo": "2019",
       "imdbRating": "8.2"
     },
     {
@@ -111,17 +144,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt4849438",
-      "type": "movie",
-      "name": "Baahubali 2: The Conclusion",
-      "poster": "https://images.metahub.space/poster/small/tt4849438/img",
-      "background": "https://images.metahub.space/background/medium/tt4849438/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4849438/img",
-      "description": "Amarendra Baahubali, the heir apparent to the throne of Mahishmati, finds his life and relationships endangered as his adoptive brother Bhallaladeva conspires to claim the throne.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt0112641",
       "type": "movie",
       "name": "Casino",
@@ -133,39 +155,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt0104561",
-      "type": "movie",
-      "name": "Jo Jeeta Wohi Sikandar",
-      "poster": "https://images.metahub.space/poster/small/tt0104561/img",
-      "background": "https://images.metahub.space/background/medium/tt0104561/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0104561/img",
-      "description": "A rich brat and a poor chap try to woo a girl, with their rivalry culminating in the most prestigious college event - the marathon cycle race.",
-      "releaseInfo": "1992",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt2338151",
-      "type": "movie",
-      "name": "PK",
-      "poster": "https://images.metahub.space/poster/small/tt2338151/img",
-      "background": "https://images.metahub.space/background/medium/tt2338151/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2338151/img",
-      "description": "An alien on Earth loses the only device he can use to communicate with his spaceship. His innocent nature and child-like questions force the country to evaluate the impact of religious views on people.",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0073707",
-      "type": "movie",
-      "name": "Sholay",
-      "poster": "https://images.metahub.space/poster/small/tt0073707/img",
-      "background": "https://images.metahub.space/background/medium/tt0073707/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0073707/img",
-      "description": "After his family is murdered by a notorious and ruthless bandit, a former police officer enlists the services of two outlaws to capture the bandit.",
-      "releaseInfo": "1975",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt10872600",
       "type": "movie",
       "name": "Spider-Man: No Way Home",
@@ -173,6 +162,17 @@
       "background": "https://images.metahub.space/background/medium/tt10872600/img",
       "logo": "https://images.metahub.space/logo/medium/tt10872600/img",
       "description": "Peter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt13299890",
+      "type": "movie",
+      "name": "The Great Indian Kitchen",
+      "poster": "https://images.metahub.space/poster/small/tt13299890/img",
+      "background": "https://images.metahub.space/background/medium/tt13299890/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13299890/img",
+      "description": "After marriage, a woman struggles to be the submissive wife that her husband and his family expect her to be. The story follows her journey, as she changes herself and, even more so, changes the household.",
       "releaseInfo": "2021",
       "imdbRating": "8.1"
     },
@@ -188,6 +188,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt2631186",
+      "type": "movie",
+      "name": "Baahubali: The Beginning",
+      "poster": "https://images.metahub.space/poster/small/tt2631186/img",
+      "background": "https://images.metahub.space/background/medium/tt2631186/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2631186/img",
+      "description": "A child from the Mahishmati kingdom is raised by tribal people and one day learns about his royal heritage, his father's bravery in battle and a mission to overthrow the incumbent ruler.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Dune",
@@ -199,14 +210,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0222012",
+      "id": "tt22488728",
       "type": "movie",
-      "name": "Hey Ram",
-      "poster": "https://images.metahub.space/poster/small/tt0222012/img",
-      "background": "https://images.metahub.space/background/medium/tt0222012/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0222012/img",
-      "description": "Saketh Ram's wife is raped and killed during direct action day riots in Calcutta. He is convinced that Mahatma Gandhi is responsible for all the problems happening in the country and sets out to kill him.",
-      "releaseInfo": "2000",
+      "name": "Love Today",
+      "poster": "https://images.metahub.space/poster/small/tt22488728/img",
+      "background": "https://images.metahub.space/background/medium/tt22488728/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22488728/img",
+      "description": "Two young lovers, who are made to exchange their phones for a day and what happens due to that.",
+      "releaseInfo": "2022",
       "imdbRating": "8.0"
     },
     {
@@ -221,14 +232,25 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0454876",
+      "id": "tt2395469",
       "type": "movie",
-      "name": "Life of Pi",
-      "poster": "https://images.metahub.space/poster/small/tt0454876/img",
-      "background": "https://images.metahub.space/background/medium/tt0454876/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0454876/img",
-      "description": "A young man who survives a disaster at sea is hurtled into an epic journey of adventure and discovery. While cast away, he forms an unexpected connection with another survivor: a fearsome Bengal tiger.",
-      "releaseInfo": "2012",
+      "name": "Gully Boy",
+      "poster": "https://images.metahub.space/poster/small/tt2395469/img",
+      "background": "https://images.metahub.space/background/medium/tt2395469/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2395469/img",
+      "description": "A coming-of-age story based on the lives of street rappers in Mumbai.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt3822396",
+      "type": "movie",
+      "name": "Velaiyilla Pattathari",
+      "poster": "https://images.metahub.space/poster/small/tt3822396/img",
+      "background": "https://images.metahub.space/background/medium/tt3822396/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3822396/img",
+      "description": "A jobless young man gets to redeem himself.",
+      "releaseInfo": "2014",
       "imdbRating": "7.9"
     },
     {
@@ -265,17 +287,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt7218518",
-      "type": "movie",
-      "name": "Pad Man",
-      "poster": "https://images.metahub.space/poster/small/tt7218518/img",
-      "background": "https://images.metahub.space/background/medium/tt7218518/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7218518/img",
-      "description": "Upon realizing the extent to which women are affected by their menses, a man sets out to create a sanitary pad machine and to provide inexpensive sanitary pads to the women of rural India.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt0099785",
       "type": "movie",
       "name": "Home Alone",
@@ -287,28 +298,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0068359",
-      "type": "movie",
-      "name": "A Charlie Brown Thanksgiving",
-      "poster": "https://images.metahub.space/poster/small/tt0068359/img",
-      "background": "https://images.metahub.space/background/medium/tt0068359/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0068359/img",
-      "description": "Peppermint Patty invites herself and her friends over to Charlie Brown's for Thanksgiving, and with Linus, Snoopy, and Woodstock, he attempts to throw together a Thanksgiving dinner.",
-      "releaseInfo": "1973",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt32023291",
-      "type": "movie",
-      "name": "Main Ladega",
-      "poster": "https://live.metahub.space/poster/small/tt32023291/img",
-      "background": "https://live.metahub.space/background/medium/tt32023291/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32023291/img",
-      "description": "A young boy escapes his troubled home, finding solace I in boxing at an army hostel, where he channels his pain into strength to protect his family.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt1454468",
       "type": "movie",
       "name": "Gravity",
@@ -317,6 +306,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt1454468/img",
       "description": "Two astronauts must survive in space after their shuttle is hit by debris during a spacewalk.",
       "releaseInfo": "2013",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt4434004",
+      "type": "movie",
+      "name": "Udta Punjab",
+      "poster": "https://images.metahub.space/poster/small/tt4434004/img",
+      "background": "https://images.metahub.space/background/medium/tt4434004/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4434004/img",
+      "description": "A story that revolves around drug abuse in the affluent north Indian State of Punjab and how the youth there have succumbed to it en-masse resulting in a socio-economic decline.",
+      "releaseInfo": "2016",
       "imdbRating": "7.7"
     },
     {
@@ -339,6 +339,17 @@
       "logo": "https://live.metahub.space/logo/medium/tt32909364/img",
       "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
       "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt8385474",
+      "type": "movie",
+      "name": "A Dog's Journey",
+      "poster": "https://images.metahub.space/poster/small/tt8385474/img",
+      "background": "https://images.metahub.space/background/medium/tt8385474/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8385474/img",
+      "description": "A dog finds the meaning of his own existence through the lives of the humans he meets.",
+      "releaseInfo": "2019",
       "imdbRating": "7.5"
     },
     {
@@ -375,26 +386,26 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt6485666",
+      "id": "tt0217505",
       "type": "movie",
-      "name": "Mersal",
-      "poster": "https://images.metahub.space/poster/small/tt6485666/img",
-      "background": "https://images.metahub.space/background/medium/tt6485666/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6485666/img",
-      "description": "A police officer arrests a doctor for crimes targeting medical professionals but later finds the real culprit in a tale of revenge, corruption and magic.",
-      "releaseInfo": "2017",
+      "name": "Gangs of New York",
+      "poster": "https://images.metahub.space/poster/small/tt0217505/img",
+      "background": "https://images.metahub.space/background/medium/tt0217505/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0217505/img",
+      "description": "In 1862, Amsterdam Vallon returns to the Five Points area of New York City seeking revenge against Bill the Butcher; his father's killer.",
+      "releaseInfo": "2002",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0479751",
+      "id": "tt29471573",
       "type": "movie",
-      "name": "Sivaji",
-      "poster": "https://images.metahub.space/poster/small/tt0479751/img",
-      "background": "https://images.metahub.space/background/medium/tt0479751/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0479751/img",
-      "description": "A software engineer comes to India in order to serve the nation and invest in its welfare. A few corrupt officials and politicians try to stop him while he tries to do good for the poor.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.5"
+      "name": "Sitaare Zameen Par",
+      "poster": "https://images.metahub.space/poster/small/tt29471573/img",
+      "background": "https://images.metahub.space/background/medium/tt29471573/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29471573/img",
+      "description": "After a DUI, an arrogant basketball coach must train Neurodivergent adults for community service. His initial prejudice fades as his players show him a new perspective on life.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt26675379",
@@ -405,17 +416,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt26675379/img",
       "description": "Nina is an elderly woman who lives alone and feels distressed by the increasing violence in her neighborhood. Amidst conflicts with her neighbors, she decides to film the movement of drug traffickers from her window, hoping to assist the police. After months of recording suspicious activities, her initiative attracts the attention of a journalist, who approaches Nina and offers to support her in her mission.",
       "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt5946128",
-      "type": "movie",
-      "name": "Dear Zindagi",
-      "poster": "https://images.metahub.space/poster/small/tt5946128/img",
-      "background": "https://images.metahub.space/background/medium/tt5946128/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5946128/img",
-      "description": "Kaira is a budding cinematographer in search of a perfect life. Her encounter with Jug, an unconventional thinker, helps her gain a new perspective on life. She discovers that happiness is all about finding comfort in life's imper...",
-      "releaseInfo": "2016",
       "imdbRating": "7.4"
     },
     {
@@ -463,47 +463,25 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0419058",
+      "id": "tt6186910",
       "type": "movie",
-      "name": "Phir Hera Pheri",
-      "poster": "https://images.metahub.space/poster/small/tt0419058/img",
-      "background": "https://images.metahub.space/background/medium/tt0419058/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0419058/img",
-      "description": "A twist of fate changes the lives of Raju, Shyam and Baburao when they get cheated by a fraudster. They must now find a way to repay a loan taken from a dreaded gangster.",
-      "releaseInfo": "2006",
+      "name": "Imaikkaa Nodigal",
+      "poster": "https://images.metahub.space/poster/small/tt6186910/img",
+      "background": "https://images.metahub.space/background/medium/tt6186910/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6186910/img",
+      "description": "A CBI officer goes in search of a ruthless serial killer. Things get worse when the murderer targets the former and her family.",
+      "releaseInfo": "2018",
       "imdbRating": "7.3"
     },
     {
-      "id": "tt7892050",
+      "id": "tt4082068",
       "type": "movie",
-      "name": "Chekka Chivantha Vaanam",
-      "poster": "https://images.metahub.space/poster/small/tt7892050/img",
-      "background": "https://images.metahub.space/background/medium/tt7892050/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7892050/img",
-      "description": "A bloody power struggle erupts between three brothers who are vying to take over the family business following the death of their father.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt2330927",
-      "type": "movie",
-      "name": "Julayi",
-      "poster": "https://images.metahub.space/poster/small/tt2330927/img",
-      "background": "https://images.metahub.space/background/medium/tt2330927/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2330927/img",
-      "description": "After helping the police foil a violent heist, a sharp minded young man must evade the criminal mastermind whose plans he has thwarted.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt9319826",
-      "type": "movie",
-      "name": "Jungle Cry",
-      "poster": "https://images.metahub.space/poster/small/tt9319826/img",
-      "background": "https://images.metahub.space/background/medium/tt9319826/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9319826/img",
-      "description": "Based on the inspiring true story of 12 underprivileged and orphan children from Kalinga Institute in Odisha, India 'Jungle Cry' follows their triumphant journey to the International Junior Rugby Tournament held in the UK in 2007.",
-      "releaseInfo": "2022",
+      "name": "Dheepan",
+      "poster": "https://images.metahub.space/poster/small/tt4082068/img",
+      "background": "https://images.metahub.space/background/medium/tt4082068/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4082068/img",
+      "description": "Dheepan is a Sri Lankan Tamil warrior who flees to France and ends up working as a caretaker outside Paris.",
+      "releaseInfo": "2015",
       "imdbRating": "7.2"
     },
     {
@@ -518,6 +496,17 @@
       "imdbRating": "7.2"
     },
     {
+      "id": "tt8333978",
+      "type": "movie",
+      "name": "Maharshi",
+      "poster": "https://images.metahub.space/poster/small/tt8333978/img",
+      "background": "https://images.metahub.space/background/medium/tt8333978/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8333978/img",
+      "description": "A story about Rishi and his quest for success in different stages of life from being a US-based businessman to being a champion for the poor downtrodden farmers.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.2"
+    },
+    {
       "id": "tt1446192",
       "type": "movie",
       "name": "Rise of the Guardians",
@@ -526,6 +515,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt1446192/img",
       "description": "When the evil spirit Pitch launches an assault on Earth, the Immortal Guardians team up to protect the innocence of children all around the world.",
       "releaseInfo": "2012",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt2906216",
+      "type": "movie",
+      "name": "Dungeons & Dragons: Honor Among Thieves",
+      "poster": "https://images.metahub.space/poster/small/tt2906216/img",
+      "background": "https://images.metahub.space/background/medium/tt2906216/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2906216/img",
+      "description": "A charming thief and a band of unlikely adventurers embark on an epic quest to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people.",
+      "releaseInfo": "2023",
       "imdbRating": "7.2"
     },
     {
