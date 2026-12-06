@@ -199,6 +199,17 @@
       "imdbRating": "8.5"
     },
     {
+      "id": "tt1442437",
+      "type": "series",
+      "name": "Modern Family",
+      "poster": "https://images.metahub.space/poster/small/tt1442437/img",
+      "background": "https://images.metahub.space/background/medium/tt1442437/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1442437/img",
+      "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways.",
+      "releaseInfo": "2009–2020",
+      "imdbRating": "8.5"
+    },
+    {
       "id": "tt6473300",
       "type": "series",
       "name": "Mirzapur",
@@ -331,17 +342,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt13911628",
-      "type": "series",
-      "name": "Lessons in Chemistry",
-      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
-      "background": "https://images.metahub.space/background/medium/tt13911628/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
-      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
-      "releaseInfo": "2023",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt6468322",
       "type": "series",
       "name": "Money Heist",
@@ -353,14 +353,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt20873118",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Suzhal - The Vortex",
-      "poster": "https://images.metahub.space/poster/small/tt20873118/img",
-      "background": "https://images.metahub.space/background/medium/tt20873118/img",
-      "logo": "https://images.metahub.space/logo/medium/tt20873118/img",
-      "description": "In a small South Indian town, a seemingly routine minor case explodes into a twisted crime thriller that rips apart its social fabric.",
-      "releaseInfo": "2022–",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
+      "releaseInfo": "2023",
       "imdbRating": "8.2"
     },
     {
@@ -529,6 +529,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt1698441",
+      "type": "series",
+      "name": "The Trip",
+      "poster": "https://images.metahub.space/poster/small/tt1698441/img",
+      "background": "https://images.metahub.space/background/medium/tt1698441/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1698441/img",
+      "description": "Steve is asked to review restaurants for the UK's Observer who is joined on a working road trip by his friend Rob who fills in at the last minute when Coogan's romantic relationship falls apart.",
+      "releaseInfo": "2010–2020",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt2137109",
       "type": "series",
       "name": "Masters of Sex",
@@ -537,17 +548,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
       "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
       "releaseInfo": "2013–2016",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt10919420",
-      "type": "series",
-      "name": "Squid Game",
-      "poster": "https://images.metahub.space/poster/small/tt10919420/img",
-      "background": "https://images.metahub.space/background/medium/tt10919420/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10919420/img",
-      "description": "Hundreds of cash-strapped players accept a strange invitation to compete in children's games. A tempting prize awaits, but with deadly high stakes.",
-      "releaseInfo": "2021–2025",
       "imdbRating": "7.9"
     }
   ]
