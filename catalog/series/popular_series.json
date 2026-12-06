@@ -31,66 +31,6 @@
       "imdbRating": 7.5
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt33983792",
-      "type": "series",
-      "name": "Aindham Vedham",
-      "poster": "https://images.metahub.space/poster/medium/tt33983792/img",
-      "background": "https://images.metahub.space/background/medium/tt33983792/img",
-      "description": "Whilst in Varanasi for her mother's last rites, Anu is entrusted with an ancient relic by a stranger, destined for a Tamil Nadu priest, which may unveil the secrets of the elusive Fifth Veda.",
-      "releaseInfo": 2024,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt27485777",
-      "type": "series",
-      "name": "Erotic Stories",
-      "poster": "https://images.metahub.space/poster/medium/tt27485777/img",
-      "background": "https://images.metahub.space/background/medium/tt27485777/img",
-      "description": "Erotic Stories is a bold and transgressive anthology series exploring sex and intimacy amongst diverse characters not traditionally seen as sexual leads.",
-      "releaseInfo": 2023,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt33546863",
-      "type": "series",
-      "name": "Off Campus",
-      "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
-      "background": "https://images.metahub.space/background/medium/tt33546863/img",
-      "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring bonds.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt27303022",
-      "type": "series",
-      "name": "Gutar Gu",
-      "poster": "https://images.metahub.space/poster/medium/tt27303022/img",
-      "background": "https://images.metahub.space/background/medium/tt27303022/img",
-      "description": "Ritu and Anuj as they navigate through their newly budding romance.",
-      "releaseInfo": 2023,
-      "imdbRating": 8.3
-    },
-    {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-      "background": "https://images.metahub.space/background/medium/tt26598805/img",
-      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
       "id": "tt5753856",
       "type": "series",
       "name": "Dark",
@@ -101,13 +41,13 @@
       "imdbRating": 8.7
     },
     {
-      "id": "tt7441658",
+      "id": "tt27303022",
       "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-      "releaseInfo": 2017,
+      "name": "Gutar Gu",
+      "poster": "https://images.metahub.space/poster/medium/tt27303022/img",
+      "background": "https://images.metahub.space/background/medium/tt27303022/img",
+      "description": "Ritu and Anuj as they navigate through their newly budding romance.",
+      "releaseInfo": 2023,
       "imdbRating": 8.3
     },
     {
@@ -121,6 +61,36 @@
       "imdbRating": 7.6
     },
     {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+      "background": "https://images.metahub.space/background/medium/tt7441658/img",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+      "releaseInfo": 2017,
+      "imdbRating": 8.3
+    },
+    {
+      "id": "tt15677150",
+      "type": "series",
+      "name": "Shrinking",
+      "poster": "https://images.metahub.space/poster/medium/tt15677150/img",
+      "background": "https://images.metahub.space/background/medium/tt15677150/img",
+      "description": "Jimmy is struggling to grieve the loss of his wife while being a dad, friend, and therapist. He decides to try a new approach with everyone in his path: unfiltered, brutal honesty. Will it make things better—or unleash uproarious chaos?",
+      "releaseInfo": 2023,
+      "imdbRating": 8.2
+    },
+    {
       "id": "tt37433759",
       "type": "series",
       "name": "Trinity",
@@ -131,23 +101,53 @@
       "imdbRating": 5
     },
     {
-      "id": "tt0944947",
+      "id": "tt0158552",
       "type": "series",
-      "name": "Game of Thrones",
-      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
-      "background": "https://images.metahub.space/background/medium/tt0944947/img",
-      "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
-      "releaseInfo": 2011,
-      "imdbRating": 9.2
+      "name": "Charmed",
+      "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
+      "background": "https://images.metahub.space/background/medium/tt0158552/img",
+      "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco. ",
+      "releaseInfo": 1998,
+      "imdbRating": 7.2
     },
     {
-      "id": "tt7772588",
+      "id": "tt19231492",
       "type": "series",
-      "name": "For All Mankind",
-      "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
-      "background": "https://images.metahub.space/background/medium/tt7772588/img",
-      "description": "Explore an aspirational world where NASA and the space program remained a priority and a focal point of our hopes and dreams as told through the lives of NASA astronauts, engineers, and their families.",
-      "releaseInfo": 2019,
+      "name": "Dark Matter",
+      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
+      "background": "https://images.metahub.space/background/medium/tt19231492/img",
+      "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
+      "releaseInfo": 2024,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt33546863",
+      "type": "series",
+      "name": "Off Campus",
+      "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
+      "background": "https://images.metahub.space/background/medium/tt33546863/img",
+      "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring bonds.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0248654",
+      "type": "series",
+      "name": "Six Feet Under",
+      "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+      "background": "https://images.metahub.space/background/medium/tt0248654/img",
+      "description": "When death is your business, what is your life? For the Fisher family, the world outside of their family-owned funeral home continues to be at least as challenging as—and far less predictable than—the one inside.",
+      "releaseInfo": 2001,
+      "imdbRating": 8.7
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+      "releaseInfo": 2023,
       "imdbRating": 8.1
     },
     {
@@ -161,24 +161,24 @@
       "imdbRating": 8.2
     },
     {
-      "id": "tt26915338",
+      "id": "tt35949226",
       "type": "series",
-      "name": "Gyaarah Gyaarah",
-      "poster": "https://images.metahub.space/poster/medium/tt26915338/img",
-      "background": "https://images.metahub.space/background/medium/tt26915338/img",
-      "description": "Investigative drama following events in 1990, 2001, 2016. Intertwining storylines blending mysticism, science and mystery across the decades.",
-      "releaseInfo": 2024,
-      "imdbRating": 8.1
+      "name": "Youth",
+      "poster": "https://images.metahub.space/poster/medium/tt35949226/img",
+      "background": "https://images.metahub.space/background/medium/tt35949226/img",
+      "description": "A 50-year-old divorcee juggles dating life while taking care of her parents and adult son.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.8
     },
     {
-      "id": "tt19231492",
+      "id": "tt22202452",
       "type": "series",
-      "name": "Dark Matter",
-      "poster": "https://images.metahub.space/poster/medium/tt19231492/img",
-      "background": "https://images.metahub.space/background/medium/tt19231492/img",
-      "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself.",
-      "releaseInfo": 2024,
-      "imdbRating": 7.6
+      "name": "Pluribus",
+      "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+      "background": "https://images.metahub.space/background/medium/tt22202452/img",
+      "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.9
     },
     {
       "id": "tt30003786",
@@ -191,24 +191,24 @@
       "imdbRating": 6.5
     },
     {
-      "id": "tt8317568",
+      "id": "tt12324366",
       "type": "series",
-      "name": "Broken But Beautiful",
-      "poster": "https://images.metahub.space/poster/medium/tt8317568/img",
-      "background": "https://images.metahub.space/background/medium/tt8317568/img",
-      "description": "Broken is Veer and Sameera's story where their hearts were left broken and damaged after they lost their love. Destiny has brought love in to their lives again, will they give it a second chance?",
-      "releaseInfo": 2018,
-      "imdbRating": 8.5
+      "name": "Percy Jackson and the Olympians",
+      "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+      "background": "https://images.metahub.space/background/medium/tt12324366/img",
+      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "releaseInfo": 2023,
+      "imdbRating": 7
     },
     {
-      "id": "tt31710249",
+      "id": "tt27485777",
       "type": "series",
-      "name": "Stick",
-      "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
-      "background": "https://images.metahub.space/background/medium/tt31710249/img",
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "releaseInfo": 2025,
-      "imdbRating": 7.3
+      "name": "Erotic Stories",
+      "poster": "https://images.metahub.space/poster/medium/tt27485777/img",
+      "background": "https://images.metahub.space/background/medium/tt27485777/img",
+      "description": "Erotic Stories is a bold and transgressive anthology series exploring sex and intimacy amongst diverse characters not traditionally seen as sexual leads.",
+      "releaseInfo": 2023,
+      "imdbRating": 5.2
     },
     {
       "id": "tt6473300",
@@ -221,54 +221,14 @@
       "imdbRating": 8.4
     },
     {
-      "id": "tt12324366",
+      "id": "tt23112594",
       "type": "series",
-      "name": "Percy Jackson and the Olympians",
-      "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
-      "background": "https://images.metahub.space/background/medium/tt12324366/img",
-      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-      "releaseInfo": 2023,
-      "imdbRating": 7
-    },
-    {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silo",
-      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
-      "background": "https://images.metahub.space/background/medium/tt14688458/img",
-      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
-      "releaseInfo": 2023,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt0248654",
-      "type": "series",
-      "name": "Six Feet Under",
-      "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
-      "background": "https://images.metahub.space/background/medium/tt0248654/img",
-      "description": "When death is your business, what is your life? For the Fisher family, the world outside of their family-owned funeral home continues to be at least as challenging as—and far less predictable than—the one inside.",
-      "releaseInfo": 2001,
-      "imdbRating": 8.7
-    },
-    {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "Shrinking",
-      "poster": "https://images.metahub.space/poster/medium/tt15677150/img",
-      "background": "https://images.metahub.space/background/medium/tt15677150/img",
-      "description": "Jimmy is struggling to grieve the loss of his wife while being a dad, friend, and therapist. He decides to try a new approach with everyone in his path: unfiltered, brutal honesty. Will it make things better—or unleash uproarious chaos?",
-      "releaseInfo": 2023,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt11218290",
-      "type": "series",
-      "name": "Sweetpea",
-      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
-      "background": "https://images.metahub.space/background/medium/tt11218290/img",
-      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
-      "releaseInfo": 2024,
-      "imdbRating": 7.2
+      "name": "VisionQuest",
+      "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+      "background": "https://images.metahub.space/background/medium/tt23112594/img",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.7
     },
     {
       "id": "tt11846996",
@@ -279,16 +239,6 @@
       "description": "The mysterious disappearance of a Scottish fishing trawler and a death onboard a Trident nuclear submarine bring the police into conflict with the Navy and British security services.",
       "releaseInfo": 2021,
       "imdbRating": 7.3
-    },
-    {
-      "id": "tt39201866",
-      "type": "series",
-      "name": "100 Days of Deception",
-      "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
-      "background": "https://images.metahub.space/background/medium/tt39201866/img",
-      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.8
     },
     {
       "id": "tt17543592",
@@ -311,74 +261,14 @@
       "imdbRating": 6.7
     },
     {
-      "id": "tt29625288",
+      "id": "tt39201866",
       "type": "series",
-      "name": "Akka",
-      "poster": "https://images.metahub.space/poster/medium/tt29625288/img",
-      "background": "https://images.metahub.space/background/medium/tt29625288/img",
-      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy.",
+      "name": "100 Days of Deception",
+      "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
+      "background": "https://images.metahub.space/background/medium/tt39201866/img",
+      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
       "releaseInfo": 2026,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
-      "background": "https://images.metahub.space/background/medium/tt23112594/img",
-      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt4643084",
-      "type": "series",
-      "name": "Counterpart",
-      "poster": "https://images.metahub.space/poster/medium/tt4643084/img",
-      "background": "https://images.metahub.space/background/medium/tt4643084/img",
-      "description": "Howard Silk is a lowly cog in a bureaucratic UN agency who is turning the last corner of a life filled with regret when he discovers the agency he works for is guarding a secret: a crossing to a parallel dimension.",
-      "releaseInfo": 2017,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt14016500",
-      "type": "series",
-      "name": "The Summer I Turned Pretty",
-      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
-      "background": "https://images.metahub.space/background/medium/tt14016500/img",
-      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "name": "Tôkyô Ribenjâzu",
-      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
-      "background": "https://images.metahub.space/background/medium/tt13196080/img",
-      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
-      "background": "https://images.metahub.space/background/medium/tt23649128/img",
-      "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant.",
-      "releaseInfo": 2025,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt31038430",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
-      "background": "https://images.metahub.space/background/medium/tt31038430/img",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.8
+      "imdbRating": 8.7
     },
     {
       "id": "tt36153709",
@@ -391,32 +281,172 @@
       "imdbRating": 6.9
     },
     {
-      "id": "tt33332385",
+      "id": "tt15203646",
       "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
-      "background": "https://images.metahub.space/background/medium/tt33332385/img",
-      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+      "name": "Bad Monkey",
+      "poster": "https://images.metahub.space/poster/medium/tt15203646/img",
+      "background": "https://images.metahub.space/background/medium/tt15203646/img",
+      "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "releaseInfo": 2024,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
+      "background": "https://images.metahub.space/background/medium/tt6468322/img",
+      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
+      "releaseInfo": 2017,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt37183128",
+      "type": "series",
+      "name": "Pati Patni Aur Panga: Jodiyon Ka Reality Check",
+      "poster": "https://images.metahub.space/poster/medium/tt37183128/img",
+      "background": "https://images.metahub.space/background/medium/tt37183128/img",
+      "description": "Famous couples face wild challenges testing their bonds and patience in a show full of laughs.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "background": "https://images.metahub.space/background/medium/tt26598805/img",
+      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
       "releaseInfo": 2026,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt14016500",
+      "type": "series",
+      "name": "The Summer I Turned Pretty",
+      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
+      "background": "https://images.metahub.space/background/medium/tt14016500/img",
+      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
+      "releaseInfo": 2011,
+      "imdbRating": 9.2
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant.",
+      "releaseInfo": 2025,
+      "imdbRating": 8
+    },
+    {
+      "id": "tt29625288",
+      "type": "series",
+      "name": "Akka",
+      "poster": "https://images.metahub.space/poster/medium/tt29625288/img",
+      "background": "https://images.metahub.space/background/medium/tt29625288/img",
+      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.2
+    },
+    {
+      "id": "tt2356777",
+      "type": "series",
+      "name": "True Detective",
+      "poster": "https://images.metahub.space/poster/medium/tt2356777/img",
+      "background": "https://images.metahub.space/background/medium/tt2356777/img",
+      "description": "An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law.",
+      "releaseInfo": 2014,
+      "imdbRating": 8.8
+    },
+    {
+      "id": "tt4643084",
+      "type": "series",
+      "name": "Counterpart",
+      "poster": "https://images.metahub.space/poster/medium/tt4643084/img",
+      "background": "https://images.metahub.space/background/medium/tt4643084/img",
+      "description": "Howard Silk is a lowly cog in a bureaucratic UN agency who is turning the last corner of a life filled with regret when he discovers the agency he works for is guarding a secret: a crossing to a parallel dimension.",
+      "releaseInfo": 2017,
+      "imdbRating": 8
+    },
+    {
+      "id": "tt8317568",
+      "type": "series",
+      "name": "Broken But Beautiful",
+      "poster": "https://images.metahub.space/poster/medium/tt8317568/img",
+      "background": "https://images.metahub.space/background/medium/tt8317568/img",
+      "description": "Broken is Veer and Sameera's story where their hearts were left broken and damaged after they lost their love. Destiny has brought love in to their lives again, will they give it a second chance?",
+      "releaseInfo": 2018,
+      "imdbRating": 8.5
+    },
+    {
+      "id": "tt1515193",
+      "type": "series",
+      "name": "The Big C",
+      "poster": "https://images.metahub.space/poster/medium/tt1515193/img",
+      "background": "https://images.metahub.space/background/medium/tt1515193/img",
+      "description": "A suburban mother faces her cancer diagnosis while trying to find humor and happiness as well.",
+      "releaseInfo": 2010,
       "imdbRating": 8.1
     },
     {
-      "id": "tt33043892",
+      "id": "tt48343927",
       "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
-      "background": "https://images.metahub.space/background/medium/tt33043892/img",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "releaseInfo": 2025,
-      "imdbRating": 9
+      "name": "The Boy Who Stole Billions",
+      "poster": "https://images.metahub.space/poster/medium/tt48343927/img",
+      "background": "https://images.metahub.space/background/medium/tt48343927/img",
+      "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.2
     },
     {
-      "id": "tt13875494",
+      "id": "tt13196080",
       "type": "series",
-      "name": "Tracker",
-      "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
-      "background": "https://images.metahub.space/background/medium/tt13875494/img",
-      "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+      "name": "Tôkyô Ribenjâzu",
+      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
+      "background": "https://images.metahub.space/background/medium/tt13196080/img",
+      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt6773088",
+      "type": "series",
+      "name": "Brothers",
+      "poster": "https://images.metahub.space/poster/medium/tt6773088/img",
+      "background": "https://images.metahub.space/background/medium/tt6773088/img",
+      "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.2
+    },
+    {
+      "id": "tt5687612",
+      "type": "series",
+      "name": "Fleabag",
+      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
+      "background": "https://images.metahub.space/background/medium/tt5687612/img",
+      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
+      "releaseInfo": 2016,
+      "imdbRating": 8.7
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "name": "Sweetpea",
+      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
+      "background": "https://images.metahub.space/background/medium/tt11218290/img",
+      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
       "releaseInfo": 2024,
       "imdbRating": 7.2
     },
@@ -431,66 +461,6 @@
       "imdbRating": 8.7
     },
     {
-      "id": "tt6468322",
-      "type": "series",
-      "name": "Money Heist",
-      "poster": "https://images.metahub.space/poster/medium/tt6468322/img",
-      "background": "https://images.metahub.space/background/medium/tt6468322/img",
-      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
-      "releaseInfo": 2017,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt4014320",
-      "type": "series",
-      "name": "Kaisi Yeh Yaariyan",
-      "poster": "https://images.metahub.space/poster/medium/tt4014320/img",
-      "background": "https://images.metahub.space/background/medium/tt4014320/img",
-      "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
-      "releaseInfo": 2014,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt1515193",
-      "type": "series",
-      "name": "The Big C",
-      "poster": "https://images.metahub.space/poster/medium/tt1515193/img",
-      "background": "https://images.metahub.space/background/medium/tt1515193/img",
-      "description": "A suburban mother faces her cancer diagnosis while trying to find humor and happiness as well.",
-      "releaseInfo": 2010,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt15477488",
-      "type": "series",
-      "name": "Farzi",
-      "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
-      "background": "https://images.metahub.space/background/medium/tt15477488/img",
-      "description": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
-      "releaseInfo": 2023,
-      "imdbRating": 8.3
-    },
-    {
-      "id": "tt0158552",
-      "type": "series",
-      "name": "Charmed",
-      "poster": "https://images.metahub.space/poster/medium/tt0158552/img",
-      "background": "https://images.metahub.space/background/medium/tt0158552/img",
-      "description": "Three sisters (Prue, Piper and Phoebe) reunite and unlock their powers to become the Charmed Ones, the most powerful good witches of all time, whose prophesied destiny is to protect innocent lives from evil beings such as demons and warlocks. Each sister possesses unique magical powers that grow and evolve, while they attempt to maintain normal lives in modern day San Francisco. ",
-      "releaseInfo": 1998,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt1842530",
-      "type": "series",
-      "name": "Unforgettable",
-      "poster": "https://images.metahub.space/poster/medium/tt1842530/img",
-      "background": "https://images.metahub.space/background/medium/tt1842530/img",
-      "description": "Former Syracuse, New York, police detective Carrie Wells has hyperthymesia, a rare medical condition that gives her the ability to visually remember everything. She reluctantly joins the New York City Police Department's Queens homicide unit after her former boyfriend and partner asks for help with solving a case. The move allows her to try to find out the one thing she has been unable to remember, which is what happened the day her sister was murdered.",
-      "releaseInfo": 2011,
-      "imdbRating": 6.8
-    },
-    {
       "id": "tt30263074",
       "type": "series",
       "name": "Sapne vs Everyone",
@@ -499,6 +469,36 @@
       "description": "Two obsessive dreamers collide with the resistance of expectations, morality and each other.",
       "releaseInfo": 2023,
       "imdbRating": 9.2
+    },
+    {
+      "id": "tt29496725",
+      "type": "series",
+      "name": "Parnashavarir Shaap",
+      "poster": "https://images.metahub.space/poster/medium/tt29496725/img",
+      "background": "https://images.metahub.space/background/medium/tt29496725/img",
+      "description": "A scary force is pulling Mitul into darkness. What will Bhaduri Mashai do to stop it? Watch the spooky series \"Parnashavarir Shaap\" this Bhoot Chaturdashi directed by Parambrata Chattopadhyay, starring Chiranjeet Chakrabarti.",
+      "releaseInfo": 2023,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt3846642",
+      "type": "series",
+      "name": "The Girlfriend Experience",
+      "poster": "https://images.metahub.space/poster/medium/tt3846642/img",
+      "background": "https://images.metahub.space/background/medium/tt3846642/img",
+      "description": "Explore the relationships between exclusive escorts and their clients, for whom they provide far more than just sex. Known as GFEs, they are women who provide “The Girlfriend Experience”—emotional and sexual relationships at a very high price.",
+      "releaseInfo": 2016,
+      "imdbRating": 6.9
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "background": "https://images.metahub.space/background/medium/tt33043892/img",
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "releaseInfo": 2025,
+      "imdbRating": 9
     }
   ]
 }
