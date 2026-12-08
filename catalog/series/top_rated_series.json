@@ -1,6 +1,17 @@
 {
   "metas": [
     {
+      "id": "tt0795176",
+      "type": "series",
+      "name": "Planet Earth",
+      "poster": "https://images.metahub.space/poster/small/tt0795176/img",
+      "background": "https://images.metahub.space/background/medium/tt0795176/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0795176/img",
+      "description": "An epic nature documentary series exploring Earth's most spectacular habitats, revealing the wildlife, landscapes, and natural forces that shape life across the planet.",
+      "releaseInfo": "2006",
+      "imdbRating": "9.4"
+    },
+    {
       "id": "tt30263074",
       "type": "series",
       "name": "Sapne Vs Everyone",
@@ -58,7 +69,7 @@
     {
       "id": "tt38235589",
       "type": "series",
-      "name": "Telugu",
+      "name": "Kurukshetra: The Great War of Mahabharata",
       "poster": "https://live.metahub.space/poster/small/tt38235589/img",
       "background": "https://live.metahub.space/background/medium/tt38235589/img",
       "logo": "https://live.metahub.space/logo/medium/tt38235589/img",
@@ -265,6 +276,17 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt8809646",
+      "type": "series",
+      "name": "College Romance",
+      "poster": "https://images.metahub.space/poster/small/tt8809646/img",
+      "background": "https://images.metahub.space/background/medium/tt8809646/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8809646/img",
+      "description": "Three best friends look for love, laughs and some lifelong memories while attending college together.",
+      "releaseInfo": "2018–2023",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt31510819",
       "type": "series",
       "name": "MobLand",
@@ -298,17 +320,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt7441658",
-      "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-      "releaseInfo": "2017–2026",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt13911628",
       "type": "series",
       "name": "Lessons in Chemistry",
@@ -317,6 +328,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
       "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
       "releaseInfo": "2023",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
+      "background": "https://images.metahub.space/background/medium/tt7441658/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+      "releaseInfo": "2017–2026",
       "imdbRating": "8.2"
     },
     {
@@ -386,17 +408,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0092400",
-      "type": "series",
-      "name": "Married... with Children",
-      "poster": "https://images.metahub.space/poster/small/tt0092400/img",
-      "background": "https://images.metahub.space/background/medium/tt0092400/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
-      "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
-      "releaseInfo": "1987–1997",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt0758790",
       "type": "series",
       "name": "The Tudors",
@@ -408,6 +419,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt0092400",
+      "type": "series",
+      "name": "Married... with Children",
+      "poster": "https://images.metahub.space/poster/small/tt0092400/img",
+      "background": "https://images.metahub.space/background/medium/tt0092400/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
+      "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
+      "releaseInfo": "1987–1997",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt7203552",
       "type": "series",
       "name": "The Morning Show",
@@ -416,6 +438,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
       "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
       "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0883772",
+      "type": "series",
+      "name": "Man vs. Wild",
+      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
+      "background": "https://images.metahub.space/background/medium/tt0883772/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
+      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
+      "releaseInfo": "2006–2020",
       "imdbRating": "8.1"
     },
     {
@@ -449,6 +482,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
       "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
       "releaseInfo": "2025–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt20096840",
+      "type": "series",
+      "name": "The Messiah",
+      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
+      "background": "https://images.metahub.space/background/medium/tt20096840/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
+      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
+      "releaseInfo": "2023",
       "imdbRating": "8.0"
     },
     {
@@ -505,50 +549,6 @@
       "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b...",
       "releaseInfo": "2026–",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "poster": "https://images.metahub.space/poster/small/tt23112594/img",
-      "background": "https://images.metahub.space/background/medium/tt23112594/img",
-      "logo": "https://images.metahub.space/logo/medium/tt23112594/img",
-      "description": "Vision is faced with many challenges while trying to regain his memory and humanity.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt13111078",
-      "type": "series",
-      "name": "Lioness",
-      "poster": "https://images.metahub.space/poster/small/tt13111078/img",
-      "background": "https://images.metahub.space/background/medium/tt13111078/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
-      "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
-      "releaseInfo": "2023–",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt4839610",
-      "type": "series",
-      "name": "We Bare Bears",
-      "poster": "https://images.metahub.space/poster/small/tt4839610/img",
-      "background": "https://images.metahub.space/background/medium/tt4839610/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4839610/img",
-      "description": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does.",
-      "releaseInfo": "2014–2019",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "From",
-      "poster": "https://images.metahub.space/poster/small/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
-      "description": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings.",
-      "releaseInfo": "2022–",
-      "imdbRating": "7.7"
     }
   ]
 }

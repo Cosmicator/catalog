@@ -71,14 +71,14 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt35949226",
+      "id": "tt0248654",
       "type": "series",
-      "name": "Youth",
-      "poster": "https://images.metahub.space/poster/medium/tt35949226/img",
-      "background": "https://images.metahub.space/background/medium/tt35949226/img",
-      "description": "A 50-year-old divorcee juggles dating life while taking care of her parents and adult son.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.8
+      "name": "Six Feet Under",
+      "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
+      "background": "https://images.metahub.space/background/medium/tt0248654/img",
+      "description": "When death is your business, what is your life? For the Fisher family, the world outside of their family-owned funeral home continues to be at least as challenging as—and far less predictable than—the one inside.",
+      "releaseInfo": 2001,
+      "imdbRating": 8.7
     },
     {
       "id": "tt8417266",
@@ -101,14 +101,14 @@
       "imdbRating": 5
     },
     {
-      "id": "tt0248654",
+      "id": "tt35949226",
       "type": "series",
-      "name": "Six Feet Under",
-      "poster": "https://images.metahub.space/poster/medium/tt0248654/img",
-      "background": "https://images.metahub.space/background/medium/tt0248654/img",
-      "description": "When death is your business, what is your life? For the Fisher family, the world outside of their family-owned funeral home continues to be at least as challenging as—and far less predictable than—the one inside.",
-      "releaseInfo": 2001,
-      "imdbRating": 8.7
+      "name": "Youth",
+      "poster": "https://images.metahub.space/poster/medium/tt35949226/img",
+      "background": "https://images.metahub.space/background/medium/tt35949226/img",
+      "description": "A 50-year-old divorcee juggles dating life while taking care of her parents and adult son.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.8
     },
     {
       "id": "tt11846996",
@@ -281,14 +281,14 @@
       "imdbRating": 8.5
     },
     {
-      "id": "tt16174892",
+      "id": "tt30459041",
       "type": "series",
-      "name": "Naked and Afraid Brazil",
-      "poster": "https://images.metahub.space/poster/medium/tt16174892/img",
-      "background": "https://images.metahub.space/background/medium/tt16174892/img",
-      "description": "Ten Brazilians try to survive 21 days in a bleak and hot Colombian savanna inhabited by cougars, jaguars, alligators and anacondas.",
-      "releaseInfo": 2021,
-      "imdbRating": 6.7
+      "name": "Your Friends & Neighbors",
+      "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
+      "background": "https://images.metahub.space/background/medium/tt30459041/img",
+      "description": "When a financial titan suddenly finds himself divorced and jobless, he starts robbing his wealthy neighbors to stay afloat. Stealing from his own social circle strangely exhilarates him—but he gradually gets tangled in a deadly web.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.6
     },
     {
       "id": "tt29625288",
@@ -311,14 +311,14 @@
       "imdbRating": 7
     },
     {
-      "id": "tt30459041",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Your Friends & Neighbors",
-      "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
-      "background": "https://images.metahub.space/background/medium/tt30459041/img",
-      "description": "When a financial titan suddenly finds himself divorced and jobless, he starts robbing his wealthy neighbors to stay afloat. Stealing from his own social circle strangely exhilarates him—but he gradually gets tangled in a deadly web.",
-      "releaseInfo": 2025,
-      "imdbRating": 7.6
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/medium/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere. She accepts a job on a TV cooking show and sets out to teach a nation of overlooked housewives way more than recipes.",
+      "releaseInfo": 2023,
+      "imdbRating": 8.2
     },
     {
       "id": "tt48343927",
@@ -329,6 +329,16 @@
       "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
       "releaseInfo": 2026,
       "imdbRating": 6.3
+    },
+    {
+      "id": "tt10166622",
+      "type": "series",
+      "name": "The Dropout",
+      "poster": "https://images.metahub.space/poster/medium/tt10166622/img",
+      "background": "https://images.metahub.space/background/medium/tt10166622/img",
+      "description": "The story of Elizabeth Holmes, the enigmatic Stanford dropout who founded medical testing start-up Theranos. Lauded as a Steve Jobs for the next tech generation and once worth billions of dollars, the myth crumbled when it was revealed that none of the tech actually worked, putting thousands of people's health in grave danger.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.5
     },
     {
       "id": "tt34675596",
@@ -349,16 +359,6 @@
       "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
       "releaseInfo": 2024,
       "imdbRating": 6.5
-    },
-    {
-      "id": "tt39151086",
-      "type": "series",
-      "name": "Muthu Alias Kaattaan",
-      "poster": "https://images.metahub.space/poster/medium/tt39151086/img",
-      "background": "https://images.metahub.space/background/medium/tt39151086/img",
-      "description": "A story of an man who becomes a legend, a Monster, and a Miracle, depending on the Storyteller.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.7
     },
     {
       "id": "tt1515193",
