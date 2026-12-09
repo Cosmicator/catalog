@@ -58,7 +58,7 @@
     {
       "id": "tt38235589",
       "type": "series",
-      "name": "Kurukshetra: The Great War of Mahabharata",
+      "name": "Telugu",
       "poster": "https://live.metahub.space/poster/small/tt38235589/img",
       "background": "https://live.metahub.space/background/medium/tt38235589/img",
       "logo": "https://live.metahub.space/logo/medium/tt38235589/img",
@@ -144,17 +144,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt1758429",
-      "type": "series",
-      "name": "Spartacus: Gods of the Arena",
-      "poster": "https://images.metahub.space/poster/small/tt1758429/img",
-      "background": "https://images.metahub.space/background/medium/tt1758429/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1758429/img",
-      "description": "In the time before the arrival of Spartacus, the House of Batiatus faces many challenges from competitors, and within its own household.",
-      "releaseInfo": "2011",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt16296870",
       "type": "series",
       "name": "The Railway Men",
@@ -207,6 +196,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt11301642/img",
       "description": "A group of unique characters from dramatically different socio-cultural backgrounds meeting in startling circumstances in the vibrant and colorful city of Istanbul, - some by chance and some by force of will.",
       "releaseInfo": "2020",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt1442449",
+      "type": "series",
+      "name": "Spartacus",
+      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
+      "background": "https://images.metahub.space/background/medium/tt1442449/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1442449/img",
+      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
+      "releaseInfo": "2010–2013",
       "imdbRating": "8.4"
     },
     {
@@ -463,6 +463,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt5580664",
+      "type": "series",
+      "name": "Voltron: Legendary Defender",
+      "poster": "https://images.metahub.space/poster/small/tt5580664/img",
+      "background": "https://images.metahub.space/background/medium/tt5580664/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5580664/img",
+      "description": "Five teenagers become the last line of defense for the galaxy in an intergalactic battle against the evil alien force led by King Zarkon.",
+      "releaseInfo": "2016–2018",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt1698441",
       "type": "series",
       "name": "The Trip",
@@ -507,17 +518,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt2137109",
-      "type": "series",
-      "name": "Masters of Sex",
-      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
-      "background": "https://images.metahub.space/background/medium/tt2137109/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
-      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
-      "releaseInfo": "2013–2016",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt5016504",
       "type": "series",
       "name": "Preacher",
@@ -529,6 +529,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt2137109",
+      "type": "series",
+      "name": "Masters of Sex",
+      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
+      "background": "https://images.metahub.space/background/medium/tt2137109/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
+      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
+      "releaseInfo": "2013–2016",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt33546863",
       "type": "series",
       "name": "Off Campus",
@@ -536,17 +547,6 @@
       "background": "https://images.metahub.space/background/medium/tt33546863/img",
       "logo": "https://images.metahub.space/logo/medium/tt33546863/img",
       "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b...",
-      "releaseInfo": "2026–",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt33265765",
-      "type": "series",
-      "name": "Legends",
-      "poster": "https://images.metahub.space/poster/small/tt33265765/img",
-      "background": "https://images.metahub.space/background/medium/tt33265765/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33265765/img",
-      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation.",
       "releaseInfo": "2026–",
       "imdbRating": "7.8"
     }
