@@ -21,16 +21,6 @@
       "imdbRating": 8.7
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.7
-    },
-    {
       "id": "tt35933285",
       "type": "series",
       "name": "O Saathi Re",
@@ -41,14 +31,34 @@
       "imdbRating": 4.4
     },
     {
-      "id": "tt37433759",
+      "id": "tt9813792",
       "type": "series",
-      "name": "Trinity",
-      "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
-      "background": "https://images.metahub.space/background/medium/tt37433759/img",
-      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "releaseInfo": 2026,
-      "imdbRating": 5
+      "name": "FROM",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt1281973",
+      "type": "series",
+      "name": "Bigg Boss",
+      "poster": "https://images.metahub.space/poster/medium/tt1281973/img",
+      "background": "https://images.metahub.space/background/medium/tt1281973/img",
+      "description": "Isolated from the outside world, the contestants live together in a house under the live cameras that monitor their every move. They perform various tasks and avoid eviction to be declared a winner.",
+      "releaseInfo": 2006,
+      "imdbRating": 3.6
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – The World Between Us",
+      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
+      "background": "https://images.metahub.space/background/medium/tt27792190/img",
+      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "releaseInfo": 2024,
+      "imdbRating": 7.5
     },
     {
       "id": "tt9140554",
@@ -61,6 +71,16 @@
       "imdbRating": 8.2
     },
     {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Strike",
+      "poster": "https://images.metahub.space/poster/medium/tt4276618/img",
+      "background": "https://images.metahub.space/background/medium/tt4276618/img",
+      "description": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "releaseInfo": 2017,
+      "imdbRating": 7.9
+    },
+    {
       "id": "tt14379784",
       "type": "series",
       "name": "The Devil's Hour",
@@ -69,26 +89,6 @@
       "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
       "releaseInfo": 2022,
       "imdbRating": 7.6
-    },
-    {
-      "id": "tt48343927",
-      "type": "series",
-      "name": "The Boy Who Stole Billions",
-      "poster": "https://images.metahub.space/poster/medium/tt48343927/img",
-      "background": "https://images.metahub.space/background/medium/tt48343927/img",
-      "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.3
-    },
-    {
-      "id": "tt5687612",
-      "type": "series",
-      "name": "Fleabag",
-      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
-      "background": "https://images.metahub.space/background/medium/tt5687612/img",
-      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
-      "releaseInfo": 2016,
-      "imdbRating": 8.7
     },
     {
       "id": "tt5622316",
@@ -101,6 +101,16 @@
       "imdbRating": 9.1
     },
     {
+      "id": "tt5687612",
+      "type": "series",
+      "name": "Fleabag",
+      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
+      "background": "https://images.metahub.space/background/medium/tt5687612/img",
+      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights.",
+      "releaseInfo": 2016,
+      "imdbRating": 8.7
+    },
+    {
       "id": "tt14016500",
       "type": "series",
       "name": "The Summer I Turned Pretty",
@@ -111,134 +121,24 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt36982492",
+      "id": "tt34385331",
       "type": "series",
-      "name": "Sunshine through the Rain",
-      "poster": "https://images.metahub.space/poster/medium/tt36982492/img",
-      "background": "https://images.metahub.space/background/medium/tt36982492/img",
-      "description": "Two struggling biology students, initially rivals for a scholarship, find mutual support and solace, transforming their relationship from competition to companionship.",
+      "name": "DTF St. Louis",
+      "poster": "https://images.metahub.space/poster/medium/tt34385331/img",
+      "background": "https://images.metahub.space/background/medium/tt34385331/img",
+      "description": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead.",
       "releaseInfo": 2026,
-      "imdbRating": 8.6
+      "imdbRating": 7.3
     },
     {
-      "id": "tt38681811",
+      "id": "tt48343927",
       "type": "series",
-      "name": "Toos: The Van der Valk Kidnapping",
-      "poster": "https://images.metahub.space/poster/medium/tt38681811/img",
-      "background": "https://images.metahub.space/background/medium/tt38681811/img",
-      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "name": "The Boy Who Stole Billions",
+      "poster": "https://images.metahub.space/poster/medium/tt48343927/img",
+      "background": "https://images.metahub.space/background/medium/tt48343927/img",
+      "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
       "releaseInfo": 2026,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt16296870",
-      "type": "series",
-      "name": "The Railway Men - The Untold Story of Bhopal 1984",
-      "poster": "https://images.metahub.space/poster/medium/tt16296870/img",
-      "background": "https://images.metahub.space/background/medium/tt16296870/img",
-      "description": "India, 1984. After a deadly gas leaks from a factory in Bhopal, brave railway workers risk their lives to save others in the face of an unspeakable disaster.",
-      "releaseInfo": 2023,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt11301642",
-      "type": "series",
-      "name": "Ethos",
-      "poster": "https://images.metahub.space/poster/medium/tt11301642/img",
-      "background": "https://images.metahub.space/background/medium/tt11301642/img",
-      "description": "A group of unique characters from dramatically different socio-cultural backgrounds meet in startling circumstances in the vibrant and colorful city of Istanbul, some by chance and some by force of will.",
-      "releaseInfo": 2020,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt52629807",
-      "type": "series",
-      "name": "Kiska Kasoor",
-      "poster": "https://images.metahub.space/poster/medium/tt52629807/img",
-      "background": "https://images.metahub.space/background/medium/tt52629807/img",
-      "description": "Twins Anuj and Aditya Kalra are seen as rebel and reliable. When a friend dies, Anuj takes blame for Aditya's crime and is jailed. Two years later he returns to silence, a lost love now with his brother, and a town that calls him criminal.",
-      "releaseInfo": 2026,
-      "imdbRating": 9.1
-    },
-    {
-      "id": "tt35949226",
-      "type": "series",
-      "name": "Youth",
-      "poster": "https://images.metahub.space/poster/medium/tt35949226/img",
-      "background": "https://images.metahub.space/background/medium/tt35949226/img",
-      "description": "A 50-year-old divorcee juggles dating life while taking care of her parents and adult son.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.8
-    },
-    {
-      "id": "tt8417266",
-      "type": "series",
-      "name": "Undercover Billionaire",
-      "poster": "https://images.metahub.space/poster/medium/tt8417266/img",
-      "background": "https://images.metahub.space/background/medium/tt8417266/img",
-      "description": "Billionaire Glenn Stearns attempts a monumental challenge that most would claim is impossible. Follow this self-made mogul to see if he can build a million-dollar company in just 90 days.",
-      "releaseInfo": 2019,
-      "imdbRating": 7.6
-    },
-    {
-      "id": "tt31913505",
-      "type": "series",
-      "name": "Dil Dosti Dilemma",
-      "poster": "https://images.metahub.space/poster/medium/tt31913505/img",
-      "background": "https://images.metahub.space/background/medium/tt31913505/img",
-      "description": "Asmara's summer takes an unexpected turn when sent to her grandparents' traditional neighborhood as punishment. Pretending to be in Canada to maintain appearances with friends, she navigates struggles and learns new life lessons.",
-      "releaseInfo": 2024,
-      "imdbRating": 6.6
-    },
-    {
-      "id": "tt10839422",
-      "type": "series",
-      "name": "Sex/Life",
-      "poster": "https://images.metahub.space/poster/medium/tt10839422/img",
-      "background": "https://images.metahub.space/background/medium/tt10839422/img",
-      "description": "A suburban mother of two takes a fantasy-charged trip down memory lane that sets her very married present on a collision course with her wild child past.",
-      "releaseInfo": 2021,
-      "imdbRating": 5.6
-    },
-    {
-      "id": "tt8809646",
-      "type": "series",
-      "name": "College Romance",
-      "poster": "https://images.metahub.space/poster/medium/tt8809646/img",
-      "background": "https://images.metahub.space/background/medium/tt8809646/img",
-      "description": "College Romance is a story of three BFF's : Karan, Trippy and Naira ; who fall in love and their ridiculous romantic stories take off.",
-      "releaseInfo": 2018,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt7660850",
-      "type": "series",
-      "name": "Succession",
-      "poster": "https://images.metahub.space/poster/medium/tt7660850/img",
-      "background": "https://images.metahub.space/background/medium/tt7660850/img",
-      "description": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control.",
-      "releaseInfo": 2018,
-      "imdbRating": 8.8
-    },
-    {
-      "id": "tt39161219",
-      "type": "series",
-      "name": "Os 12 Signos de Valentina",
-      "poster": "https://images.metahub.space/poster/medium/tt39161219/img",
-      "background": "https://images.metahub.space/background/medium/tt39161219/img",
-      "description": "Follows Valentina whose boyfriend cheats on her and she's told their problem was astronomical incompatibility, so she determines to date men of every zodiac sign and share her experiences in a videocast.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.9
-    },
-    {
-      "id": "tt38504111",
-      "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/medium/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.1
+      "imdbRating": 6.4
     },
     {
       "id": "tt22202452",
@@ -251,14 +151,14 @@
       "imdbRating": 7.9
     },
     {
-      "id": "tt37180305",
+      "id": "tt10839422",
       "type": "series",
-      "name": "Friends Sex and Games",
-      "poster": "https://images.metahub.space/poster/medium/tt37180305/img",
-      "background": "https://images.metahub.space/background/medium/tt37180305/img",
-      "description": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.4
+      "name": "Sex/Life",
+      "poster": "https://images.metahub.space/poster/medium/tt10839422/img",
+      "background": "https://images.metahub.space/background/medium/tt10839422/img",
+      "description": "A suburban mother of two takes a fantasy-charged trip down memory lane that sets her very married present on a collision course with her wild child past.",
+      "releaseInfo": 2021,
+      "imdbRating": 5.6
     },
     {
       "id": "tt7441658",
@@ -271,74 +171,14 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt13717758",
+      "id": "tt32252887",
       "type": "series",
-      "name": "Pandya Store",
-      "poster": "https://images.metahub.space/poster/medium/tt13717758/img",
-      "background": "https://images.metahub.space/background/medium/tt13717758/img",
-      "description": "In the era of nuclear families, Dhara uses her entrepreneurial foresight to revive her ancestral business. But can she keep her family united against all odds?",
-      "releaseInfo": 2021,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt13111078",
-      "type": "series",
-      "name": "Lioness",
-      "poster": "https://images.metahub.space/poster/medium/tt13111078/img",
-      "background": "https://images.metahub.space/background/medium/tt13111078/img",
-      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives.",
-      "releaseInfo": 2023,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt26743760",
-      "type": "series",
-      "name": "Kusuriya no hitorigoto",
-      "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
-      "background": "https://images.metahub.space/background/medium/tt26743760/img",
-      "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
-      "releaseInfo": 2023,
-      "imdbRating": 8.6
-    },
-    {
-      "id": "tt10802170",
-      "type": "series",
-      "name": "The Rehearsal",
-      "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
-      "background": "https://images.metahub.space/background/medium/tt10802170/img",
-      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
-      "releaseInfo": 2022,
-      "imdbRating": 8.5
-    },
-    {
-      "id": "tt33270224",
-      "type": "series",
-      "name": "Cupertino",
-      "poster": "https://images.metahub.space/poster/medium/tt33270224/img",
-      "background": "https://images.metahub.space/background/medium/tt33270224/img",
-      "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+      "name": "Bait",
+      "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
+      "background": "https://images.metahub.space/background/medium/tt32252887/img",
+      "description": "Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time.",
       "releaseInfo": 2026,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt14403178",
-      "type": "series",
-      "name": "Beef",
-      "poster": "https://images.metahub.space/poster/medium/tt14403178/img",
-      "background": "https://images.metahub.space/background/medium/tt14403178/img",
-      "description": "Minor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
-      "releaseInfo": 2023,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt36475261",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
-      "background": "https://images.metahub.space/background/medium/tt36475261/img",
-      "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.5
+      "imdbRating": 6.7
     },
     {
       "id": "tt33546863",
@@ -351,44 +191,64 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt32252887",
+      "id": "tt16296870",
       "type": "series",
-      "name": "Bait",
-      "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
-      "background": "https://images.metahub.space/background/medium/tt32252887/img",
-      "description": "Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.7
+      "name": "The Railway Men - The Untold Story of Bhopal 1984",
+      "poster": "https://images.metahub.space/poster/medium/tt16296870/img",
+      "background": "https://images.metahub.space/background/medium/tt16296870/img",
+      "description": "India, 1984. After a deadly gas leaks from a factory in Bhopal, brave railway workers risk their lives to save others in the face of an unspeakable disaster.",
+      "releaseInfo": 2023,
+      "imdbRating": 8.4
     },
     {
-      "id": "tt5580664",
+      "id": "tt26743760",
       "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
-      "background": "https://images.metahub.space/background/medium/tt5580664/img",
-      "description": "Five unlikely teenage heroes and their flying robot lions unite to form the megapowerful Voltron and defend the universe from evil.",
-      "releaseInfo": 2016,
+      "name": "Kusuriya no hitorigoto",
+      "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+      "background": "https://images.metahub.space/background/medium/tt26743760/img",
+      "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court.",
+      "releaseInfo": 2023,
+      "imdbRating": 8.6
+    },
+    {
+      "id": "tt14403178",
+      "type": "series",
+      "name": "Beef",
+      "poster": "https://images.metahub.space/poster/medium/tt14403178/img",
+      "background": "https://images.metahub.space/background/medium/tt14403178/img",
+      "description": "Minor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
+      "releaseInfo": 2023,
       "imdbRating": 8
     },
     {
-      "id": "tt29496725",
+      "id": "tt38681811",
       "type": "series",
-      "name": "Parnashavarir Shaap",
-      "poster": "https://images.metahub.space/poster/medium/tt29496725/img",
-      "background": "https://images.metahub.space/background/medium/tt29496725/img",
-      "description": "A scary force is pulling Mitul into darkness. What will Bhaduri Mashai do to stop it? Watch the spooky series \"Parnashavarir Shaap\" this Bhoot Chaturdashi directed by Parambrata Chattopadhyay, starring Chiranjeet Chakrabarti.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.4
+      "name": "Toos: The Van der Valk Kidnapping",
+      "poster": "https://images.metahub.space/poster/medium/tt38681811/img",
+      "background": "https://images.metahub.space/background/medium/tt38681811/img",
+      "description": "1982. When the matriarch of a Dutch hotel empire is kidnapped for ransom, her family launches a desperate effort to free her.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.2
     },
     {
-      "id": "tt32327588",
+      "id": "tt9288030",
       "type": "series",
-      "name": "Rage (Furia)",
-      "poster": "https://images.metahub.space/poster/medium/tt32327588/img",
-      "background": "https://images.metahub.space/background/medium/tt32327588/img",
-      "description": "Five women face extreme situations that will unleash their rage.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.8
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
+      "background": "https://images.metahub.space/background/medium/tt9288030/img",
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
+      "releaseInfo": 2022,
+      "imdbRating": 8
+    },
+    {
+      "id": "tt31913505",
+      "type": "series",
+      "name": "Dil Dosti Dilemma",
+      "poster": "https://images.metahub.space/poster/medium/tt31913505/img",
+      "background": "https://images.metahub.space/background/medium/tt31913505/img",
+      "description": "Asmara's summer takes an unexpected turn when sent to her grandparents' traditional neighborhood as punishment. Pretending to be in Canada to maintain appearances with friends, she navigates struggles and learns new life lessons.",
+      "releaseInfo": 2024,
+      "imdbRating": 6.6
     },
     {
       "id": "tt11905720",
@@ -401,14 +261,134 @@
       "imdbRating": 6.4
     },
     {
-      "id": "tt1698441",
+      "id": "tt9253284",
       "type": "series",
-      "name": "The Trip",
-      "poster": "https://images.metahub.space/poster/medium/tt1698441/img",
-      "background": "https://images.metahub.space/background/medium/tt1698441/img",
-      "description": "Steve agrees to review six restaurants and takes Rob with him.",
-      "releaseInfo": 2010,
-      "imdbRating": 8
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero.",
+      "releaseInfo": 2022,
+      "imdbRating": 8.6
+    },
+    {
+      "id": "tt52629807",
+      "type": "series",
+      "name": "Kiska Kasoor",
+      "poster": "https://images.metahub.space/poster/medium/tt52629807/img",
+      "background": "https://images.metahub.space/background/medium/tt52629807/img",
+      "description": "Twins Anuj and Aditya Kalra are seen as rebel and reliable. When a friend dies, Anuj takes blame for Aditya's crime and is jailed. Two years later he returns to silence, a lost love now with his brother, and a town that calls him criminal.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.8
+    },
+    {
+      "id": "tt10166622",
+      "type": "series",
+      "name": "The Dropout",
+      "poster": "https://images.metahub.space/poster/medium/tt10166622/img",
+      "background": "https://images.metahub.space/background/medium/tt10166622/img",
+      "description": "The story of Elizabeth Holmes, the enigmatic Stanford dropout who founded medical testing start-up Theranos. Lauded as a Steve Jobs for the next tech generation and once worth billions of dollars, the myth crumbled when it was revealed that none of the tech actually worked, putting thousands of people's health in grave danger.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.5
+    },
+    {
+      "id": "tt9420618",
+      "type": "series",
+      "name": "Rangbaaz",
+      "poster": "https://images.metahub.space/poster/medium/tt9420618/img",
+      "background": "https://images.metahub.space/background/medium/tt9420618/img",
+      "description": "Shiv Prakash Shukla a 25 year age boy from Gorakhpur becomes the deadliest gangster of Uttar Pradesh in 1990s. He works for powerful politicians and involves in organised crimes. The state government felt danger from him and form STF to get him killed in a police encounter by tracking his mobile phone location.",
+      "releaseInfo": 2018,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt8417266",
+      "type": "series",
+      "name": "Undercover Billionaire",
+      "poster": "https://images.metahub.space/poster/medium/tt8417266/img",
+      "background": "https://images.metahub.space/background/medium/tt8417266/img",
+      "description": "Billionaire Glenn Stearns attempts a monumental challenge that most would claim is impossible. Follow this self-made mogul to see if he can build a million-dollar company in just 90 days.",
+      "releaseInfo": 2019,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt13111078",
+      "type": "series",
+      "name": "Lioness",
+      "poster": "https://images.metahub.space/poster/medium/tt13111078/img",
+      "background": "https://images.metahub.space/background/medium/tt13111078/img",
+      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives.",
+      "releaseInfo": 2023,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "poster": "https://images.metahub.space/poster/medium/tt30796986/img",
+      "background": "https://images.metahub.space/background/medium/tt30796986/img",
+      "description": "Follows a young Leroy Jethro Gibbs as he starts his career as part of the Naval Investigative Service operating out of Camp Pendleton.",
+      "releaseInfo": 2024,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt36475261",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
+      "background": "https://images.metahub.space/background/medium/tt36475261/img",
+      "description": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.5
+    },
+    {
+      "id": "tt35949226",
+      "type": "series",
+      "name": "Youth",
+      "poster": "https://images.metahub.space/poster/medium/tt35949226/img",
+      "background": "https://images.metahub.space/background/medium/tt35949226/img",
+      "description": "A 50-year-old divorcee juggles dating life while taking care of her parents and adult son.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.8
+    },
+    {
+      "id": "tt33270224",
+      "type": "series",
+      "name": "Cupertino",
+      "poster": "https://images.metahub.space/poster/medium/tt33270224/img",
+      "background": "https://images.metahub.space/background/medium/tt33270224/img",
+      "description": "A scrappy lawyer takes on a powerful tech giant in a high-stakes legal battle, navigating the cutthroat world of Silicon Valley while fighting for justice and the little guy's rights.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt39161219",
+      "type": "series",
+      "name": "Os 12 Signos de Valentina",
+      "poster": "https://images.metahub.space/poster/medium/tt39161219/img",
+      "background": "https://images.metahub.space/background/medium/tt39161219/img",
+      "description": "Follows Valentina whose boyfriend cheats on her and she's told their problem was astronomical incompatibility, so she determines to date men of every zodiac sign and share her experiences in a videocast.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.9
+    },
+    {
+      "id": "tt47021035",
+      "type": "series",
+      "name": "Cunk on Cinema",
+      "poster": "https://images.metahub.space/poster/medium/tt47021035/img",
+      "background": "https://images.metahub.space/background/medium/tt47021035/img",
+      "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt11301642",
+      "type": "series",
+      "name": "Ethos",
+      "poster": "https://images.metahub.space/poster/medium/tt11301642/img",
+      "background": "https://images.metahub.space/background/medium/tt11301642/img",
+      "description": "A group of unique characters from dramatically different socio-cultural backgrounds meet in startling circumstances in the vibrant and colorful city of Istanbul, some by chance and some by force of will.",
+      "releaseInfo": 2020,
+      "imdbRating": 8.4
     },
     {
       "id": "tt39749939",
@@ -421,84 +401,104 @@
       "imdbRating": 5.9
     },
     {
-      "id": "tt2390334",
+      "id": "tt4406178",
       "type": "series",
-      "name": "Chosen",
-      "poster": "https://images.metahub.space/poster/medium/tt2390334/img",
-      "background": "https://images.metahub.space/background/medium/tt2390334/img",
-      "description": "Ian Mitchell is a lawyer and father who one day receives a box containing a gun and a picture of a stranger, along with instructions to kill the pictured person. He is subsequently attacked by another stranger, and discovers that he has been chosen by a mysterious organization known as The Watchers to participate in a lethal game.",
-      "releaseInfo": 2013,
-      "imdbRating": 7.3
+      "name": "The Gilded Age",
+      "poster": "https://images.metahub.space/poster/medium/tt4406178/img",
+      "background": "https://images.metahub.space/background/medium/tt4406178/img",
+      "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
+      "releaseInfo": 2022,
+      "imdbRating": 8.1
     },
     {
-      "id": "tt1600194",
+      "id": "tt37180305",
       "type": "series",
-      "name": "Hawaii Five-0",
-      "poster": "https://images.metahub.space/poster/medium/tt1600194/img",
-      "background": "https://images.metahub.space/background/medium/tt1600194/img",
-      "description": "Steve McGarrett returns home to Oahu, in order to find his father's killer. The governor offers him the chance to run his own task force (Five-0). Steve's team is joined by Chin Ho Kelly, Danny \"Danno\" Williams, and Kono Kalakaua.",
-      "releaseInfo": 2010,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt36786185",
-      "type": "series",
-      "name": "The Altruists",
-      "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
-      "background": "https://images.metahub.space/background/medium/tt36786185/img",
-      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+      "name": "Friends Sex and Games",
+      "poster": "https://images.metahub.space/poster/medium/tt37180305/img",
+      "background": "https://images.metahub.space/background/medium/tt37180305/img",
+      "description": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
       "releaseInfo": 2026,
-      "imdbRating": 6.4
+      "imdbRating": 5.4
     },
     {
-      "id": "tt7920000",
+      "id": "tt0804484",
       "type": "series",
-      "name": "Children of A Lesser God",
-      "poster": "https://images.metahub.space/poster/medium/tt7920000/img",
-      "background": "https://images.metahub.space/background/medium/tt7920000/img",
-      "description": "Kim Dan, a detective who can feel someone’s feelings, past memories and even their deepest secrets, partners with a genius detective Cheon Je-in to investigate a murder case.",
-      "releaseInfo": 2018,
-      "imdbRating": 6.9
+      "name": "Foundation",
+      "poster": "https://images.metahub.space/poster/medium/tt0804484/img",
+      "background": "https://images.metahub.space/background/medium/tt0804484/img",
+      "description": "Follow a band of exiles on their monumental journey to save humanity and rebuild civilization amid the fall of the Galactic Empire.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.6
     },
     {
-      "id": "tt0141842",
+      "id": "tt36982492",
       "type": "series",
-      "name": "The Sopranos",
-      "poster": "https://images.metahub.space/poster/medium/tt0141842/img",
-      "background": "https://images.metahub.space/background/medium/tt0141842/img",
-      "description": "The story of New Jersey-based Italian-American mobster Tony Soprano and the difficulties he faces as he tries to balance the conflicting requirements of his home life and the criminal organization he heads. Those difficulties are often highlighted through his ongoing professional relationship with psychiatrist Jennifer Melfi. The show features Tony's family members and Mafia associates in prominent roles and story arcs, most notably his wife Carmela and his cousin and protégé Christopher Moltisanti.",
-      "releaseInfo": 1999,
-      "imdbRating": 9.2
-    },
-    {
-      "id": "tt11540908",
-      "type": "series",
-      "name": "Carrie",
-      "poster": "https://images.metahub.space/poster/medium/tt11540908/img",
-      "background": "https://images.metahub.space/background/medium/tt11540908/img",
-      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence.",
+      "name": "Sunshine through the Rain",
+      "poster": "https://images.metahub.space/poster/medium/tt36982492/img",
+      "background": "https://images.metahub.space/background/medium/tt36982492/img",
+      "description": "Two struggling biology students, initially rivals for a scholarship, find mutual support and solace, transforming their relationship from competition to companionship.",
       "releaseInfo": 2026,
-      "imdbRating": 7.8
+      "imdbRating": 8.6
     },
     {
-      "id": "tt35335046",
+      "id": "tt23872886",
       "type": "series",
-      "name": "Taskaree: The Smuggler's Web",
-      "poster": "https://images.metahub.space/poster/medium/tt35335046/img",
-      "background": "https://images.metahub.space/background/medium/tt35335046/img",
-      "description": "At customs, Superintendent Meena's elite team faces a crucial mission: stop rising contraband trafficking and take down global crime boss Bada Choudhary's syndicate.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
+      "name": "Zero Day",
+      "poster": "https://images.metahub.space/poster/medium/tt23872886/img",
+      "background": "https://images.metahub.space/background/medium/tt23872886/img",
+      "description": "In the midst of crisis, how can we discover the truth when it seems the world is being destroyed by uncontrollable forces? And to what extent are conspiracy theories our own inventions or products of our imagination?",
+      "releaseInfo": 2025,
+      "imdbRating": 7
     },
     {
-      "id": "tt34385331",
+      "id": "tt8014982",
       "type": "series",
-      "name": "DTF St. Louis",
-      "poster": "https://images.metahub.space/poster/medium/tt34385331/img",
-      "background": "https://images.metahub.space/background/medium/tt34385331/img",
-      "description": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead.",
+      "name": "The Body",
+      "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
+      "background": "https://images.metahub.space/background/medium/tt8014982/img",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
       "releaseInfo": 2026,
       "imdbRating": 7.3
+    },
+    {
+      "id": "tt7263328",
+      "type": "series",
+      "name": "Classroom of the Elite",
+      "poster": "https://images.metahub.space/poster/medium/tt7263328/img",
+      "background": "https://images.metahub.space/background/medium/tt7263328/img",
+      "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system.",
+      "releaseInfo": 2017,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://images.metahub.space/poster/medium/tt38681839/img",
+      "background": "https://images.metahub.space/background/medium/tt38681839/img",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "releaseInfo": 2026,
+      "imdbRating": 0
+    },
+    {
+      "id": "tt10530900",
+      "type": "series",
+      "name": "Gullak",
+      "poster": "https://images.metahub.space/poster/medium/tt10530900/img",
+      "background": "https://images.metahub.space/background/medium/tt10530900/img",
+      "description": "Set in quaint by-lanes in the heart of India, Gullak is a collection of disarming and relatable tales of the Mishra family.",
+      "releaseInfo": 2019,
+      "imdbRating": 9
+    },
+    {
+      "id": "tt10802170",
+      "type": "series",
+      "name": "The Rehearsal",
+      "poster": "https://images.metahub.space/poster/medium/tt10802170/img",
+      "background": "https://images.metahub.space/background/medium/tt10802170/img",
+      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
+      "releaseInfo": 2022,
+      "imdbRating": 8.5
     }
   ]
 }

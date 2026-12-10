@@ -12,17 +12,6 @@
       "imdbRating": "9.4"
     },
     {
-      "id": "tt0141842",
-      "type": "series",
-      "name": "The Sopranos",
-      "poster": "https://images.metahub.space/poster/small/tt0141842/img",
-      "background": "https://images.metahub.space/background/medium/tt0141842/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0141842/img",
-      "description": "New Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling.",
-      "releaseInfo": "1999–2007",
-      "imdbRating": "9.2"
-    },
-    {
       "id": "tt5622316",
       "type": "series",
       "name": "The Chosen",
@@ -31,6 +20,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
       "description": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings.",
       "releaseInfo": "2017–",
+      "imdbRating": "9.1"
+    },
+    {
+      "id": "tt10530900",
+      "type": "series",
+      "name": "Gullak",
+      "poster": "https://images.metahub.space/poster/small/tt10530900/img",
+      "background": "https://images.metahub.space/background/medium/tt10530900/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10530900/img",
+      "description": "Set in quaint by-lanes in the heart of India, Gullak is a collection of disarming and relatable tales of the Mishra family.",
+      "releaseInfo": "2019–",
       "imdbRating": "9.1"
     },
     {
@@ -43,28 +43,6 @@
       "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh.",
       "releaseInfo": "2020–",
       "imdbRating": "9.0"
-    },
-    {
-      "id": "tt33094114",
-      "type": "series",
-      "name": "India's Got Latent",
-      "poster": "https://images.metahub.space/poster/small/tt33094114/img",
-      "background": "https://images.metahub.space/background/medium/tt33094114/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33094114/img",
-      "description": "Samay Raina and the guest judges hilariously critique the untapped, undeniably entertaining \"latent\" talents of aspiring performers, testing their self-awareness with a unique scoring system.",
-      "releaseInfo": "2024–",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tt7660850",
-      "type": "series",
-      "name": "Succession",
-      "poster": "https://images.metahub.space/poster/small/tt7660850/img",
-      "background": "https://images.metahub.space/background/medium/tt7660850/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7660850/img",
-      "description": "The Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their father steps down from the company.",
-      "releaseInfo": "2018–2023",
-      "imdbRating": "8.8"
     },
     {
       "id": "tt5753856",
@@ -89,26 +67,37 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0098936",
+      "id": "tt35495073",
       "type": "series",
-      "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
+      "name": "Heated Rivalry",
+      "poster": "https://images.metahub.space/poster/small/tt35495073/img",
+      "background": "https://images.metahub.space/background/medium/tt35495073/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
+      "description": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport's expectations.",
+      "releaseInfo": "2025–",
       "imdbRating": "8.7"
     },
     {
-      "id": "tt36982492",
+      "id": "tt0098936",
       "type": "series",
-      "name": "Sunshine Through the Rain",
-      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
-      "background": "https://images.metahub.space/background/medium/tt36982492/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
-      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
+      "name": "Twin Peaks",
+      "poster": "https://live.metahub.space/poster/small/tt0098936/img",
+      "background": "https://live.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0098936/img",
+      "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+      "releaseInfo": "1990–2017",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "name": "Ted Lasso",
+      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
+      "background": "https://images.metahub.space/background/medium/tt10986410/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
+      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
+      "releaseInfo": "2020–",
+      "imdbRating": "8.7"
     },
     {
       "id": "tt26743760",
@@ -122,6 +111,17 @@
       "imdbRating": "8.6"
     },
     {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/small/tt9253284/img",
+      "background": "https://images.metahub.space/background/medium/tt9253284/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9253284/img",
+      "description": "In an era filled with danger, deception, and intrigue, Cassian Andor embarks on a path that is destined to turn him into a Rebel hero.",
+      "releaseInfo": "2022–2025",
+      "imdbRating": "8.6"
+    },
+    {
       "id": "tt11280740",
       "type": "series",
       "name": "Severance",
@@ -130,6 +130,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
       "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt36982492",
+      "type": "series",
+      "name": "Sunshine Through the Rain",
+      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
+      "background": "https://images.metahub.space/background/medium/tt36982492/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
+      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
+      "releaseInfo": "2026",
       "imdbRating": "8.6"
     },
     {
@@ -155,17 +166,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt10802170",
-      "type": "series",
-      "name": "The Rehearsal",
-      "poster": "https://images.metahub.space/poster/small/tt10802170/img",
-      "background": "https://images.metahub.space/background/medium/tt10802170/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10802170/img",
-      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt4093826",
       "type": "series",
       "name": "Twin Peaks",
@@ -174,6 +174,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
       "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
       "releaseInfo": "2017",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt10802170",
+      "type": "series",
+      "name": "The Rehearsal",
+      "poster": "https://images.metahub.space/poster/small/tt10802170/img",
+      "background": "https://images.metahub.space/background/medium/tt10802170/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10802170/img",
+      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
+      "releaseInfo": "2022–",
       "imdbRating": "8.5"
     },
     {
@@ -188,14 +199,14 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt11301642",
+      "id": "tt5875444",
       "type": "series",
-      "name": "Ethos",
-      "poster": "https://images.metahub.space/poster/small/tt11301642/img",
-      "background": "https://images.metahub.space/background/medium/tt11301642/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11301642/img",
-      "description": "A group of unique characters from dramatically different socio-cultural backgrounds meeting in startling circumstances in the vibrant and colorful city of Istanbul, - some by chance and some by force of will.",
-      "releaseInfo": "2020",
+      "name": "Slow Horses",
+      "poster": "https://images.metahub.space/poster/small/tt5875444/img",
+      "background": "https://images.metahub.space/background/medium/tt5875444/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
+      "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
+      "releaseInfo": "2022–",
       "imdbRating": "8.4"
     },
     {
@@ -210,26 +221,26 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt5875444",
+      "id": "tt11301642",
       "type": "series",
-      "name": "Slow Horses",
-      "poster": "https://images.metahub.space/poster/small/tt5875444/img",
-      "background": "https://images.metahub.space/background/medium/tt5875444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
-      "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
-      "releaseInfo": "2022–",
+      "name": "Ethos",
+      "poster": "https://images.metahub.space/poster/small/tt11301642/img",
+      "background": "https://images.metahub.space/background/medium/tt11301642/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11301642/img",
+      "description": "A group of unique characters from dramatically different socio-cultural backgrounds meeting in startling circumstances in the vibrant and colorful city of Istanbul, - some by chance and some by force of will.",
+      "releaseInfo": "2020",
       "imdbRating": "8.4"
     },
     {
-      "id": "tt8809646",
+      "id": "tt5332206",
       "type": "series",
-      "name": "College Romance",
-      "poster": "https://images.metahub.space/poster/small/tt8809646/img",
-      "background": "https://images.metahub.space/background/medium/tt8809646/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8809646/img",
-      "description": "Three best friends look for love, laughs and some lifelong memories while attending college together.",
-      "releaseInfo": "2018–2023",
-      "imdbRating": "8.3"
+      "name": "Signal",
+      "poster": "https://images.metahub.space/poster/small/tt5332206/img",
+      "background": "https://images.metahub.space/background/medium/tt5332206/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5332206/img",
+      "description": "A cold-case profiler in 2015 and a detective in 1989 work together to solve a series of related murders spanning three decades using a special walkie-talkie to communicate with each other.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt9140554",
@@ -240,6 +251,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
       "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
       "releaseInfo": "2021–2023",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
+      "background": "https://images.metahub.space/background/medium/tt7441658/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+      "releaseInfo": "2017–2026",
       "imdbRating": "8.2"
     },
     {
@@ -265,28 +287,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt7441658",
-      "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-      "releaseInfo": "2017–2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt38504111",
-      "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
-      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
-      "releaseInfo": "2026–",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt14688458",
       "type": "series",
       "name": "Silo",
@@ -298,36 +298,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt1515193",
+      "id": "tt38504111",
       "type": "series",
-      "name": "The Big C",
-      "poster": "https://images.metahub.space/poster/small/tt1515193/img",
-      "background": "https://images.metahub.space/background/medium/tt1515193/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1515193/img",
-      "description": "A suburban mother faces her cancer diagnosis while trying to find humor and happiness as well.",
-      "releaseInfo": "2010–2013",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0092400",
-      "type": "series",
-      "name": "Married... with Children",
-      "poster": "https://images.metahub.space/poster/small/tt0092400/img",
-      "background": "https://images.metahub.space/background/medium/tt0092400/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
-      "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
-      "releaseInfo": "1987–1997",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt7203552",
-      "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
-      "background": "https://images.metahub.space/background/medium/tt7203552/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
-      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
-      "releaseInfo": "2019–2027",
+      "name": "Small Prophets",
+      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
+      "background": "https://images.metahub.space/background/medium/tt38504111/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
+      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
+      "releaseInfo": "2026–",
       "imdbRating": "8.1"
     },
     {
@@ -342,6 +320,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt0092400",
+      "type": "series",
+      "name": "Married... with Children",
+      "poster": "https://images.metahub.space/poster/small/tt0092400/img",
+      "background": "https://images.metahub.space/background/medium/tt0092400/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
+      "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
+      "releaseInfo": "1987–1997",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt4406178",
       "type": "series",
       "name": "The Gilded Age",
@@ -350,6 +339,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt4406178/img",
       "description": "The conflicts surrounding the new money Russell family and their old money neighbors, the van Rhijn family, in 1880s New York City high society.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt7203552",
+      "type": "series",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
+      "background": "https://images.metahub.space/background/medium/tt7203552/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
+      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
+      "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
     {
@@ -364,17 +364,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt20096840",
-      "type": "series",
-      "name": "The Messiah",
-      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
-      "background": "https://images.metahub.space/background/medium/tt20096840/img",
-      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
-      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt14403178",
       "type": "series",
       "name": "Beef",
@@ -382,39 +371,6 @@
       "background": "https://images.metahub.space/background/medium/tt14403178/img",
       "logo": "https://images.metahub.space/logo/medium/tt14403178/img",
       "description": "Minor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
-      "releaseInfo": "2023–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt5580664",
-      "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://images.metahub.space/poster/small/tt5580664/img",
-      "background": "https://images.metahub.space/background/medium/tt5580664/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5580664/img",
-      "description": "Five teenagers become the last line of defense for the galaxy in an intergalactic battle against the evil alien force led by King Zarkon.",
-      "releaseInfo": "2016–2018",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt1698441",
-      "type": "series",
-      "name": "The Trip",
-      "poster": "https://images.metahub.space/poster/small/tt1698441/img",
-      "background": "https://images.metahub.space/background/medium/tt1698441/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1698441/img",
-      "description": "Steve is asked to review restaurants for the UK's Observer who is joined on a working road trip by his friend Rob who fills in at the last minute when Coogan's romantic relationship falls apart.",
-      "releaseInfo": "2010–2020",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt6867482",
-      "type": "series",
-      "name": "Drops of God",
-      "poster": "https://images.metahub.space/poster/small/tt6867482/img",
-      "background": "https://images.metahub.space/background/medium/tt6867482/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6867482/img",
-      "description": "A woman discovers the world's greatest wine collection that's left by her estranged father and competes against his protege to claim her inheritance.",
       "releaseInfo": "2023–",
       "imdbRating": "8.0"
     },
@@ -430,6 +386,28 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt20096840",
+      "type": "series",
+      "name": "The Messiah",
+      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
+      "background": "https://images.metahub.space/background/medium/tt20096840/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
+      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt6867482",
+      "type": "series",
+      "name": "Drops of God",
+      "poster": "https://images.metahub.space/poster/small/tt6867482/img",
+      "background": "https://images.metahub.space/background/medium/tt6867482/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6867482/img",
+      "description": "A woman discovers the world's greatest wine collection that's left by her estranged father and competes against his protege to claim her inheritance.",
+      "releaseInfo": "2023–",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt22202452",
       "type": "series",
       "name": "Pluribus",
@@ -438,6 +416,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt22202452/img",
       "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
       "releaseInfo": "2025–",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "C.B. Strike",
+      "poster": "https://images.metahub.space/poster/small/tt4276618/img",
+      "background": "https://images.metahub.space/background/medium/tt4276618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
+      "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
+      "releaseInfo": "2017–",
       "imdbRating": "7.9"
     },
     {
@@ -452,6 +441,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt2137109",
+      "type": "series",
+      "name": "Masters of Sex",
+      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
+      "background": "https://images.metahub.space/background/medium/tt2137109/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
+      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
+      "releaseInfo": "2013–2016",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt11743610",
       "type": "series",
       "name": "The Terminal List",
@@ -461,17 +461,6 @@
       "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission.",
       "releaseInfo": "2022–",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt13111078",
-      "type": "series",
-      "name": "Lioness",
-      "poster": "https://images.metahub.space/poster/small/tt13111078/img",
-      "background": "https://images.metahub.space/background/medium/tt13111078/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
-      "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
-      "releaseInfo": "2023–",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt33546863",
@@ -485,25 +474,25 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt11540908",
+      "id": "tt13111078",
       "type": "series",
-      "name": "Carrie",
-      "poster": "https://images.metahub.space/poster/small/tt11540908/img",
-      "background": "https://images.metahub.space/background/medium/tt11540908/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11540908/img",
-      "description": "After her father's sudden death, sheltered teenager Carrie White, raised by her domineering mother, enters public high school, where she faces a viral bullying scandal and the awakening of mysterious telekinetic powers.",
-      "releaseInfo": "2026–",
+      "name": "Lioness",
+      "poster": "https://images.metahub.space/poster/small/tt13111078/img",
+      "background": "https://images.metahub.space/background/medium/tt13111078/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
+      "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
+      "releaseInfo": "2023–",
       "imdbRating": "7.8"
     },
     {
-      "id": "tt4839610",
+      "id": "tt33265765",
       "type": "series",
-      "name": "We Bare Bears",
-      "poster": "https://images.metahub.space/poster/small/tt4839610/img",
-      "background": "https://images.metahub.space/background/medium/tt4839610/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4839610/img",
-      "description": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does.",
-      "releaseInfo": "2014–2019",
+      "name": "Legends",
+      "poster": "https://images.metahub.space/poster/small/tt33265765/img",
+      "background": "https://images.metahub.space/background/medium/tt33265765/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33265765/img",
+      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation.",
+      "releaseInfo": "2026–",
       "imdbRating": "7.8"
     },
     {
@@ -529,6 +518,17 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt9420618",
+      "type": "series",
+      "name": "Rangbaaz",
+      "poster": "https://images.metahub.space/poster/small/tt9420618/img",
+      "background": "https://images.metahub.space/background/medium/tt9420618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9420618/img",
+      "description": "Traces the rise and fall of 'Saheb' Haroon Shah Ali Baig, a gangster-turned-politician, who was much loved and feared in Bihar.",
+      "releaseInfo": "2018–2022",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt14417718",
       "type": "series",
       "name": "The Crowded Room",
@@ -540,14 +540,14 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt17677860",
+      "id": "tt7263328",
       "type": "series",
-      "name": "Presumed Innocent",
-      "poster": "https://images.metahub.space/poster/small/tt17677860/img",
-      "background": "https://images.metahub.space/background/medium/tt17677860/img",
-      "logo": "https://images.metahub.space/logo/medium/tt17677860/img",
-      "description": "A horrific murder upends the Chicago Prosecuting Attorney's' office when one of its own is suspected of the crime.",
-      "releaseInfo": "2024–",
+      "name": "Classroom of the Elite",
+      "poster": "https://images.metahub.space/poster/small/tt7263328/img",
+      "background": "https://images.metahub.space/background/medium/tt7263328/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7263328/img",
+      "description": "When Kiyotaka enters government-sponsored elite high school, he finds out just how merit-based this education system is.",
+      "releaseInfo": "2017–",
       "imdbRating": "7.7"
     }
   ]
