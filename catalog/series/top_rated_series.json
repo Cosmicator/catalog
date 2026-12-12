@@ -12,6 +12,17 @@
       "imdbRating": "9.4"
     },
     {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/small/tt0944947/img",
+      "background": "https://images.metahub.space/background/medium/tt0944947/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0944947/img",
+      "description": "Nine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir.",
+      "releaseInfo": "2011–2019",
+      "imdbRating": "9.2"
+    },
+    {
       "id": "tt5622316",
       "type": "series",
       "name": "The Chosen",
@@ -20,17 +31,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt5622316/img",
       "description": "The Chosen is a historical drama based on the life of Jesus and those who knew him. Set against the backdrop of Roman oppression in first-century Israel, the series shares an authentic look at Jesus' revolutionary life and teachings.",
       "releaseInfo": "2017–",
-      "imdbRating": "9.1"
-    },
-    {
-      "id": "tt10530900",
-      "type": "series",
-      "name": "Gullak",
-      "poster": "https://images.metahub.space/poster/small/tt10530900/img",
-      "background": "https://images.metahub.space/background/medium/tt10530900/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10530900/img",
-      "description": "Set in quaint by-lanes in the heart of India, Gullak is a collection of disarming and relatable tales of the Mishra family.",
-      "releaseInfo": "2019–",
       "imdbRating": "9.1"
     },
     {
@@ -53,6 +53,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
       "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
       "releaseInfo": "2026",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "background": "https://images.metahub.space/background/medium/tt1475582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
+      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+      "releaseInfo": "2010–2017",
       "imdbRating": "9.0"
     },
     {
@@ -92,11 +103,22 @@
       "id": "tt0098936",
       "type": "series",
       "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
+      "poster": "https://live.metahub.space/poster/small/tt0098936/img",
+      "background": "https://live.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0098936/img",
+      "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+      "releaseInfo": "1990–2017",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/small/tt0412142/img",
+      "background": "https://images.metahub.space/background/medium/tt0412142/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0412142/img",
+      "description": "Using a crack team of doctors and his wits, an antisocial maverick doctor specializing in diagnostic medicine does whatever it takes to solve puzzling cases that come his way.",
+      "releaseInfo": "2004–2012",
       "imdbRating": "8.7"
     },
     {
@@ -109,6 +131,17 @@
       "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
       "releaseInfo": "2020–",
       "imdbRating": "8.7"
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt26743760",
@@ -133,14 +166,14 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt11280740",
+      "id": "tt9544034",
       "type": "series",
-      "name": "Severance",
-      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-      "background": "https://images.metahub.space/background/medium/tt11280740/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
-      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
-      "releaseInfo": "2022–",
+      "name": "The Family Man",
+      "poster": "https://images.metahub.space/poster/small/tt9544034/img",
+      "background": "https://images.metahub.space/background/medium/tt9544034/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9544034/img",
+      "description": "A working man from the National Investigation Agency tries to protect the nation from terrorism, but he also needs to keep his family safe from his secret job.",
+      "releaseInfo": "2019–",
       "imdbRating": "8.6"
     },
     {
@@ -155,14 +188,25 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt16296870",
+      "id": "tt9335498",
       "type": "series",
-      "name": "The Railway Men",
-      "poster": "https://images.metahub.space/poster/small/tt16296870/img",
-      "background": "https://images.metahub.space/background/medium/tt16296870/img",
-      "logo": "https://images.metahub.space/logo/medium/tt16296870/img",
-      "description": "Inspired by true stories, this series is a gripping tale of extraordinary heroism demonstrated by the employees of the Indian Railways in Bhopal. They rose against all odds to save their fellow citizens on the night of December 2,...",
-      "releaseInfo": "2023",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+      "background": "https://images.metahub.space/background/medium/tt9335498/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9335498/img",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "releaseInfo": "2019–2024",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
+      "description": "After swallowing a cursed relic, kindhearted teenager Yuji Itadori becomes host to the King of Curses and joins a secret school of sorcerers battling monsters born from humanity's darkest emotions.",
+      "releaseInfo": "2020–",
       "imdbRating": "8.5"
     },
     {
@@ -174,17 +218,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
       "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
       "releaseInfo": "2017",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt10802170",
-      "type": "series",
-      "name": "The Rehearsal",
-      "poster": "https://images.metahub.space/poster/small/tt10802170/img",
-      "background": "https://images.metahub.space/background/medium/tt10802170/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10802170/img",
-      "description": "Nathan Fielder gives people a chance to rehearse for their own lives in a world where nothing ever works out as expected.",
-      "releaseInfo": "2022–",
       "imdbRating": "8.5"
     },
     {
@@ -210,6 +243,17 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt9059760",
+      "type": "series",
+      "name": "Normal People",
+      "poster": "https://images.metahub.space/poster/small/tt9059760/img",
+      "background": "https://images.metahub.space/background/medium/tt9059760/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9059760/img",
+      "description": "A man and a woman embark on an on-again/off-again romance that starts at school and continues through college, testing their relationship as they explore different versions of themselves.",
+      "releaseInfo": "2020",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt8888462",
       "type": "series",
       "name": "Pachinko",
@@ -221,14 +265,14 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt11301642",
+      "id": "tt6473300",
       "type": "series",
-      "name": "Ethos",
-      "poster": "https://images.metahub.space/poster/small/tt11301642/img",
-      "background": "https://images.metahub.space/background/medium/tt11301642/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11301642/img",
-      "description": "A group of unique characters from dramatically different socio-cultural backgrounds meeting in startling circumstances in the vibrant and colorful city of Istanbul, - some by chance and some by force of will.",
-      "releaseInfo": "2020",
+      "name": "Mirzapur",
+      "poster": "https://images.metahub.space/poster/small/tt6473300/img",
+      "background": "https://images.metahub.space/background/medium/tt6473300/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6473300/img",
+      "description": "A shocking incident at a wedding procession ignites a series of events entangling the lives of two families in the lawless city of Mirzapur.",
+      "releaseInfo": "2018–",
       "imdbRating": "8.4"
     },
     {
@@ -241,6 +285,17 @@
       "description": "A cold-case profiler in 2015 and a detective in 1989 work together to solve a series of related murders spanning three decades using a special walkie-talkie to communicate with each other.",
       "releaseInfo": "2016",
       "imdbRating": "8.4"
+    },
+    {
+      "id": "tt0455275",
+      "type": "series",
+      "name": "Prison Break",
+      "poster": "https://images.metahub.space/poster/small/tt0455275/img",
+      "background": "https://images.metahub.space/background/medium/tt0455275/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0455275/img",
+      "description": "A structural engineer installs himself in a prison his company helped design, to save his falsely accused brother from a death sentence by breaking both of them out from the inside.",
+      "releaseInfo": "2005–2017",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt9140554",
@@ -265,6 +320,17 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+      "background": "https://images.metahub.space/background/medium/tt1196946/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
+      "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+      "releaseInfo": "2008–2015",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt13911628",
       "type": "series",
       "name": "Lessons in Chemistry",
@@ -276,14 +342,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt15677150",
+      "id": "tt34991493",
       "type": "series",
-      "name": "Shrinking",
-      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
-      "background": "https://images.metahub.space/background/medium/tt15677150/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
-      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
-      "releaseInfo": "2023–",
+      "name": "Dutton Ranch",
+      "poster": "https://images.metahub.space/poster/small/tt34991493/img",
+      "background": "https://images.metahub.space/background/medium/tt34991493/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34991493/img",
+      "description": "Beth Dutton and Rip Wheeler fight to survive on their cherished 7,000-acre ranch amid tough times and stiff competition, while ensuring young Carter becomes the man he's supposed to be.",
+      "releaseInfo": "2026–",
       "imdbRating": "8.2"
     },
     {
@@ -298,14 +364,25 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt38504111",
+      "id": "tt7772588",
       "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
-      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
-      "releaseInfo": "2026–",
+      "name": "For All Mankind",
+      "poster": "https://images.metahub.space/poster/small/tt7772588/img",
+      "background": "https://images.metahub.space/background/medium/tt7772588/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
+      "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
+      "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Black Bird",
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+      "background": "https://images.metahub.space/background/medium/tt4301160/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
+      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
+      "releaseInfo": "2022",
       "imdbRating": "8.1"
     },
     {
@@ -320,6 +397,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt0883772",
+      "type": "series",
+      "name": "Man vs. Wild",
+      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
+      "background": "https://images.metahub.space/background/medium/tt0883772/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
+      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
+      "releaseInfo": "2006–2020",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt4406178",
       "type": "series",
       "name": "The Gilded Age",
@@ -331,14 +419,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0883772",
+      "id": "tt0182576",
       "type": "series",
-      "name": "Man vs. Wild",
-      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
-      "background": "https://images.metahub.space/background/medium/tt0883772/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
-      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
-      "releaseInfo": "2006–2020",
+      "name": "Family Guy",
+      "poster": "https://images.metahub.space/poster/small/tt0182576/img",
+      "background": "https://images.metahub.space/background/medium/tt0182576/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0182576/img",
+      "description": "In a wacky Rhode Island town, a dysfunctional family strives to cope with everyday life as they are thrown from one crazy scenario to another.",
+      "releaseInfo": "1999–",
       "imdbRating": "8.1"
     },
     {
@@ -361,17 +449,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt4643084/img",
       "description": "A cog in a bureaucratic agency discovers his agency is guarding a crossing to a parallel dimension.",
       "releaseInfo": "2017–2019",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt14403178",
-      "type": "series",
-      "name": "Beef",
-      "poster": "https://images.metahub.space/poster/small/tt14403178/img",
-      "background": "https://images.metahub.space/background/medium/tt14403178/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14403178/img",
-      "description": "Minor conflicts spiral into consuming feuds between individuals, exposing pride, resentment, and hidden pain.",
-      "releaseInfo": "2023–",
       "imdbRating": "8.0"
     },
     {
@@ -405,17 +482,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt6867482/img",
       "description": "A woman discovers the world's greatest wine collection that's left by her estranged father and competes against his protege to claim her inheritance.",
       "releaseInfo": "2023–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt5580664",
-      "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://images.metahub.space/poster/small/tt5580664/img",
-      "background": "https://images.metahub.space/background/medium/tt5580664/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5580664/img",
-      "description": "Five teenagers become the last line of defense for the galaxy in an intergalactic battle against the evil alien force led by King Zarkon.",
-      "releaseInfo": "2016–2018",
       "imdbRating": "8.0"
     },
     {
@@ -463,17 +529,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt11743610",
-      "type": "series",
-      "name": "The Terminal List",
-      "poster": "https://images.metahub.space/poster/small/tt11743610/img",
-      "background": "https://images.metahub.space/background/medium/tt11743610/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11743610/img",
-      "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission.",
-      "releaseInfo": "2022–",
-      "imdbRating": "7.9"
-    },
-    {
       "id": "tt33546863",
       "type": "series",
       "name": "Off Campus",
@@ -494,61 +549,6 @@
       "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
       "releaseInfo": "2023–",
       "imdbRating": "7.8"
-    },
-    {
-      "id": "tt13820498",
-      "type": "series",
-      "name": "The Last Days of Ptolemy Grey",
-      "poster": "https://images.metahub.space/poster/small/tt13820498/img",
-      "background": "https://images.metahub.space/background/medium/tt13820498/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13820498/img",
-      "description": "Suddenly left without his trusted caretaker, Ptolemy Grey is assigned to the care of orphaned teenager, Robyn. When they learn about a treatment that will restore Ptolemy's memories, it begins a journey towards shocking truths.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt33265765",
-      "type": "series",
-      "name": "Legends",
-      "poster": "https://images.metahub.space/poster/small/tt33265765/img",
-      "background": "https://images.metahub.space/background/medium/tt33265765/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33265765/img",
-      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation.",
-      "releaseInfo": "2026–",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "From",
-      "poster": "https://images.metahub.space/poster/small/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9813792/img",
-      "description": "A town with a hidden secret experiences strange occurrences that intensify at night. Mysterious forces disrupt everyday routines as residents try to preserve stability and community while attempting to comprehend their surroundings.",
-      "releaseInfo": "2022–",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt11761176",
-      "type": "series",
-      "name": "Power Book III: Raising Kanan",
-      "poster": "https://images.metahub.space/poster/small/tt11761176/img",
-      "background": "https://images.metahub.space/background/medium/tt11761176/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11761176/img",
-      "description": "Power Book III: Raising Kanan is a prequel set in the 1990s that will chronicle the early years of Kanan Stark, the character first played by executive producer Curtis \"50 Cent\" Jackson.",
-      "releaseInfo": "2021–2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt9420618",
-      "type": "series",
-      "name": "Rangbaaz",
-      "poster": "https://images.metahub.space/poster/small/tt9420618/img",
-      "background": "https://images.metahub.space/background/medium/tt9420618/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9420618/img",
-      "description": "Traces the rise and fall of 'Saheb' Haroon Shah Ali Baig, a gangster-turned-politician, who was much loved and feared in Bihar.",
-      "releaseInfo": "2018–2022",
-      "imdbRating": "7.7"
     }
   ]
 }
