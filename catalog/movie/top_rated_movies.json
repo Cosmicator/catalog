@@ -7,7 +7,7 @@
       "poster": "https://live.metahub.space/poster/small/tt39131708/img",
       "background": "https://live.metahub.space/background/medium/tt39131708/img",
       "logo": "https://live.metahub.space/logo/medium/tt39131708/img",
-      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "description": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
       "releaseInfo": "2026",
       "imdbRating": "9.7"
     },
@@ -20,7 +20,7 @@
       "logo": "https://live.metahub.space/logo/medium/tt33056753/img",
       "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
       "releaseInfo": "2026",
-      "imdbRating": "9.6"
+      "imdbRating": "9.5"
     },
     {
       "id": "tt43738410",
@@ -144,17 +144,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt4991384",
-      "type": "movie",
-      "name": "Interrogation",
-      "poster": "https://images.metahub.space/poster/small/tt4991384/img",
-      "background": "https://images.metahub.space/background/medium/tt4991384/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4991384/img",
-      "description": "Four labourers are tortured by the police to confess to a theft they have not committed.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt0060345",
       "type": "movie",
       "name": "How the Grinch Stole Christmas!",
@@ -166,6 +155,50 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt0213969",
+      "type": "movie",
+      "name": "Padayappa",
+      "poster": "https://images.metahub.space/poster/small/tt0213969/img",
+      "background": "https://images.metahub.space/background/medium/tt0213969/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0213969/img",
+      "description": "The death of Padaiyappa's father destroys his family. But his luck changes, and he is able to lead a prosperous life, until his nemesis plots to ruin his happiness once more.",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt1695800",
+      "type": "movie",
+      "name": "Pranchiyettan and the Saint",
+      "poster": "https://images.metahub.space/poster/small/tt1695800/img",
+      "background": "https://images.metahub.space/background/medium/tt1695800/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1695800/img",
+      "description": "Pranchiyettan is a successful businessman who often has talks with an imaginary St. Francis of Assisi. The story deals with how he goes about changing his embarrassing image to making a name for himself using wealth and contacts.",
+      "releaseInfo": "2010",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt0316078",
+      "type": "movie",
+      "name": "Kadhalukku Mariyadhai",
+      "poster": "https://images.metahub.space/poster/small/tt0316078/img",
+      "background": "https://images.metahub.space/background/medium/tt0316078/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0316078/img",
+      "description": "Jeeva loves Mini but her three brothers end up beating him every time he meets her. The couple decides to elope against their parents' wishes.",
+      "releaseInfo": "1997",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt5005684",
+      "type": "movie",
+      "name": "Nil Battey Sannata",
+      "poster": "https://images.metahub.space/poster/small/tt5005684/img",
+      "background": "https://images.metahub.space/background/medium/tt5005684/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5005684/img",
+      "description": "A story about a single woman (a Mom) and dreams on her Daughter.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Project Hail Mary",
@@ -174,6 +207,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt12042730/img",
       "description": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key.",
       "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt0422320",
+      "type": "movie",
+      "name": "Ghilli",
+      "poster": "https://images.metahub.space/poster/small/tt0422320/img",
+      "background": "https://images.metahub.space/background/medium/tt0422320/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0422320/img",
+      "description": "Velu, an aspiring kabaddi player, goes to Madurai to participate in a regional match, where he rescues Dhanalakshmi from Muthupandi, a powerful man keen on marrying the girl against her will.",
+      "releaseInfo": "2004",
       "imdbRating": "8.2"
     },
     {
@@ -199,47 +243,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt4430212",
+      "id": "tt21261388",
       "type": "movie",
-      "name": "Drishyam",
-      "poster": "https://images.metahub.space/poster/small/tt4430212/img",
-      "background": "https://images.metahub.space/background/medium/tt4430212/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4430212/img",
-      "description": "Desperate measures are taken by a man who tries to save his family from the dark side of the law, after they commit an unexpected crime.",
-      "releaseInfo": "2015",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt3322420",
-      "type": "movie",
-      "name": "Queen",
-      "poster": "https://images.metahub.space/poster/small/tt3322420/img",
-      "background": "https://images.metahub.space/background/medium/tt3322420/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3322420/img",
-      "description": "A Delhi girl from a traditional family sets out on a solo honeymoon after her marriage gets cancelled.",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt11651550",
-      "type": "movie",
-      "name": "Operation Java",
-      "poster": "https://images.metahub.space/poster/small/tt11651550/img",
-      "background": "https://images.metahub.space/background/medium/tt11651550/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11651550/img",
-      "description": "The story revolves around a group of officers and a series of mysteries, events and cases reported before them in the Cyber Cell. It is also about how they plan and execute their operations.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt1821682",
-      "type": "movie",
-      "name": "Traffic",
-      "poster": "https://images.metahub.space/poster/small/tt1821682/img",
-      "background": "https://images.metahub.space/background/medium/tt1821682/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1821682/img",
-      "description": "The lives of some different people get intertwined when a girl is in urgent need of a heart transplant with the only heart donor being many miles of traffic away.",
-      "releaseInfo": "2011",
+      "name": "Gargi",
+      "poster": "https://images.metahub.space/poster/small/tt21261388/img",
+      "background": "https://images.metahub.space/background/medium/tt21261388/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21261388/img",
+      "description": "The journey of a young school teacher to prove her father's innocence with the help of a juvenile advocate who's never even seen the interiors of a court hall.",
+      "releaseInfo": "2022",
       "imdbRating": "8.1"
     },
     {
@@ -251,6 +262,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt2278388/img",
       "description": "The owner of an aging high-class hotel regales a writer with tales of serving as a lobby boy under an exceptional concierge in the hotel's glory years.",
       "releaseInfo": "2014",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt25405130",
+      "type": "movie",
+      "name": "Dada",
+      "poster": "https://images.metahub.space/poster/small/tt25405130/img",
+      "background": "https://images.metahub.space/background/medium/tt25405130/img",
+      "logo": "https://images.metahub.space/logo/medium/tt25405130/img",
+      "description": "A couple in love, accidentally become teenage parents. Unpleasant situations make them fall apart. Manikandan, left alone with his son, struggles as a single teenage father. Fate owns him, bringing Sindhu back into his life.",
+      "releaseInfo": "2023",
       "imdbRating": "8.1"
     },
     {
@@ -276,15 +298,48 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt1417299",
+      "id": "tt0109117",
       "type": "movie",
-      "name": "Unnaipol Oruvan",
-      "poster": "https://images.metahub.space/poster/small/tt1417299/img",
-      "background": "https://images.metahub.space/background/medium/tt1417299/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1417299/img",
-      "description": "A retiring police officer remembers a thrilling case of his life which is not recorded in any case files.",
-      "releaseInfo": "2009",
+      "name": "Andaz Apna Apna",
+      "poster": "https://images.metahub.space/poster/small/tt0109117/img",
+      "background": "https://images.metahub.space/background/medium/tt0109117/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0109117/img",
+      "description": "Two slackers competing for the affections of an heiress inadvertently become her protectors from an evil criminal.",
+      "releaseInfo": "1994",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt11235142",
+      "type": "movie",
+      "name": "Dia",
+      "poster": "https://images.metahub.space/poster/small/tt11235142/img",
+      "background": "https://images.metahub.space/background/medium/tt11235142/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11235142/img",
+      "description": "Dia takes three years to confess her feelings to Rohith but after a terrible accident, she is told he does not survive. Later, when she starts seeing Adi, she finds out that Rohith is still alive.",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt1579592",
+      "type": "movie",
+      "name": "Kick",
+      "poster": "https://images.metahub.space/poster/small/tt1579592/img",
+      "background": "https://images.metahub.space/background/medium/tt1579592/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1579592/img",
+      "description": "An adrenaline junkie's quest for kicks leads him to a life of crime.",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt7485048",
+      "type": "movie",
+      "name": "Super 30",
+      "poster": "https://images.metahub.space/poster/small/tt7485048/img",
+      "background": "https://images.metahub.space/background/medium/tt7485048/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7485048/img",
+      "description": "Based on the life of Patna-based mathematician Anand Kumar who runs the famed Super 30 program for IIT aspirants in Patna.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt0085334",
@@ -309,25 +364,14 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt30970235",
+      "id": "tt0402014",
       "type": "movie",
-      "name": "Article 370",
-      "poster": "https://images.metahub.space/poster/small/tt30970235/img",
-      "background": "https://images.metahub.space/background/medium/tt30970235/img",
-      "logo": "https://images.metahub.space/logo/medium/tt30970235/img",
-      "description": "Ahead of a major constitutional decision, special agent Zooni Haksar is tasked with a secret mission to quell violence in a conflict-ridden region.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt32284154",
-      "type": "movie",
-      "name": "Rekhachithram",
-      "poster": "https://images.metahub.space/poster/small/tt32284154/img",
-      "background": "https://images.metahub.space/background/medium/tt32284154/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32284154/img",
-      "description": "Suspended cop Vivek Gopinath rejoins after gambling scandal. Tasked with solving 40-year-old murder case with faceless victim, he seeks redemption by cracking the long-unsolved mystery.",
-      "releaseInfo": "2025",
+      "name": "Ab Tak Chhappan",
+      "poster": "https://images.metahub.space/poster/small/tt0402014/img",
+      "background": "https://images.metahub.space/background/medium/tt0402014/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0402014/img",
+      "description": "Sadhu, an encounter specialist, is armed with a personal vendetta to find and kill the gangsters responsible for his wife's death.",
+      "releaseInfo": "2004",
       "imdbRating": "7.8"
     },
     {
@@ -339,17 +383,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt28288786/img",
       "description": "Sachin's quest for love takes unexpected turns, creating a laughter-filled love triangle.",
       "releaseInfo": "2024",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt4034228",
-      "type": "movie",
-      "name": "Manchester by the Sea",
-      "poster": "https://images.metahub.space/poster/small/tt4034228/img",
-      "background": "https://images.metahub.space/background/medium/tt4034228/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4034228/img",
-      "description": "A depressed uncle is asked to take care of his teenage nephew after the boy's father dies.",
-      "releaseInfo": "2016",
       "imdbRating": "7.8"
     },
     {
@@ -375,6 +408,28 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt40415766",
+      "type": "movie",
+      "name": "Sex in the Comix",
+      "poster": "https://live.metahub.space/poster/small/tt40415766/img",
+      "background": "https://live.metahub.space/background/medium/tt40415766/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40415766/img",
+      "description": "Documentary exploring the colorful history of the erotic comic strip, including its current comeback and controversial place in society.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt14753612",
+      "type": "movie",
+      "name": "Swatantrya Veer Savarkar",
+      "poster": "https://images.metahub.space/poster/small/tt14753612/img",
+      "background": "https://images.metahub.space/background/medium/tt14753612/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14753612/img",
+      "description": "The life journey of Indian freedom fighter and reformer Vinayak Damodar Savarkar, popularly known as Veer Savarkar.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt0330373",
       "type": "movie",
       "name": "Harry Potter and the Goblet of Fire",
@@ -383,17 +438,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0330373/img",
       "description": "Harry Potter finds himself competing in a hazardous tournament between rival schools of magic, but he is distracted by recurring nightmares.",
       "releaseInfo": "2005",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0093389",
-      "type": "movie",
-      "name": "The Last Emperor",
-      "poster": "https://images.metahub.space/poster/small/tt0093389/img",
-      "background": "https://images.metahub.space/background/medium/tt0093389/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0093389/img",
-      "description": "Bernardo Bertolucci's Oscar-winning dramatization of China's eleventh and final monarch of the Qing dynasty: Emperor Puyi.",
-      "releaseInfo": "1988",
       "imdbRating": "7.7"
     },
     {
@@ -408,26 +452,48 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt13028258",
+      "id": "tt0093389",
       "type": "movie",
-      "name": "A Thursday",
-      "poster": "https://images.metahub.space/poster/small/tt13028258/img",
-      "background": "https://images.metahub.space/background/medium/tt13028258/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13028258/img",
-      "description": "Naina, a playschool teacher, takes 16 students hostage. Rattling the police and the leaders, her demands send shockwaves through the country.",
-      "releaseInfo": "2022",
+      "name": "The Last Emperor",
+      "poster": "https://images.metahub.space/poster/small/tt0093389/img",
+      "background": "https://images.metahub.space/background/medium/tt0093389/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0093389/img",
+      "description": "Bernardo Bertolucci's Oscar-winning dramatization of China's eleventh and final monarch of the Qing dynasty: Emperor Puyi.",
+      "releaseInfo": "1988",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt6452574",
+      "type": "movie",
+      "name": "Sanju",
+      "poster": "https://images.metahub.space/poster/small/tt6452574/img",
+      "background": "https://images.metahub.space/background/medium/tt6452574/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6452574/img",
+      "description": "Biopic of the controversial life of actor Sanjay Dutt: his film career, jail sentence, and personal life.",
+      "releaseInfo": "2018",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0371735",
+      "id": "tt0843328",
       "type": "movie",
-      "name": "Hungama",
-      "poster": "https://images.metahub.space/poster/small/tt0371735/img",
-      "background": "https://images.metahub.space/background/medium/tt0371735/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0371735/img",
-      "description": "The story of a bunch of misfits whose misconception about each others backgrounds end up in a series of chaotic, yet comic outcomes.",
-      "releaseInfo": "2003",
+      "name": "Chatrapathi",
+      "poster": "https://images.metahub.space/poster/small/tt0843328/img",
+      "background": "https://images.metahub.space/background/medium/tt0843328/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0843328/img",
+      "description": "Displaced Sri Lankans in a Vizag port are ruled by a local rowdy. This is the story of Chatrapati Sivaji who overcomes this oppression and how he reunites with his long lost mother and brother.",
+      "releaseInfo": "2005",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt32909364",
+      "type": "movie",
+      "name": "Mookuthi Amman 2",
+      "poster": "https://live.metahub.space/poster/small/tt32909364/img",
+      "background": "https://live.metahub.space/background/medium/tt32909364/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32909364/img",
+      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt0097958",
@@ -441,14 +507,14 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1526323",
+      "id": "tt2621000",
       "type": "movie",
-      "name": "Arya 2",
-      "poster": "https://images.metahub.space/poster/small/tt1526323/img",
-      "background": "https://images.metahub.space/background/medium/tt1526323/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1526323/img",
-      "description": "Two childhood friends grow up differently to fall in love with the same woman.",
-      "releaseInfo": "2009",
+      "name": "Jolly LLB",
+      "poster": "https://images.metahub.space/poster/small/tt2621000/img",
+      "background": "https://images.metahub.space/background/medium/tt2621000/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2621000/img",
+      "description": "Wanting to earn fame and fortune, a small time lawyer files a PIL for an infamous hit-and-run, and thus learns what it really is like to be a lawyer.",
+      "releaseInfo": "2013",
       "imdbRating": "7.5"
     },
     {
@@ -463,39 +529,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt14260836",
-      "type": "movie",
-      "name": "Better Man",
-      "poster": "https://images.metahub.space/poster/small/tt14260836/img",
-      "background": "https://images.metahub.space/background/medium/tt14260836/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14260836/img",
-      "description": "A singular profile of pop superstar Robbie Williams, chronicling his meteoric rise, dramatic fall, and remarkable resurgence.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt6485666",
-      "type": "movie",
-      "name": "Mersal",
-      "poster": "https://images.metahub.space/poster/small/tt6485666/img",
-      "background": "https://images.metahub.space/background/medium/tt6485666/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6485666/img",
-      "description": "A police officer arrests a doctor for crimes targeting medical professionals but later finds the real culprit in a tale of revenge, corruption and magic.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt19712072",
-      "type": "movie",
-      "name": "Chengiz",
-      "poster": "https://live.metahub.space/poster/small/tt19712072/img",
-      "background": "https://live.metahub.space/background/medium/tt19712072/img",
-      "logo": "https://live.metahub.space/logo/medium/tt19712072/img",
-      "description": "The movie revolves around Chengiz, an underworld mafia from the 1970s to the mid-90s that ruled the streets of Calcutta.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt34890576",
       "type": "movie",
       "name": "Clayface",
@@ -507,17 +540,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt40415766",
-      "type": "movie",
-      "name": "Sex in the Comix",
-      "poster": "https://live.metahub.space/poster/small/tt40415766/img",
-      "background": "https://live.metahub.space/background/medium/tt40415766/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40415766/img",
-      "description": "Documentary exploring the colorful history of the erotic comic strip, including its current comeback and controversial place in society.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt0095031",
       "type": "movie",
       "name": "Dirty Rotten Scoundrels",
@@ -526,28 +548,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0095031/img",
       "description": "Two con men try to settle their rivalry by betting on who can swindle a young American heiress out of fifty thousand dollars first.",
       "releaseInfo": "1988",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt13381376",
-      "type": "movie",
-      "name": "Welcome Home",
-      "poster": "https://images.metahub.space/poster/small/tt13381376/img",
-      "background": "https://images.metahub.space/background/medium/tt13381376/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13381376/img",
-      "description": "A census report leads two female government teachers to an isolated house, in which resides a family with twisted secrets they never imagined to recover.",
-      "releaseInfo": "2020",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt26675379",
-      "type": "movie",
-      "name": "Vitória",
-      "poster": "https://live.metahub.space/poster/small/tt26675379/img",
-      "background": "https://live.metahub.space/background/medium/tt26675379/img",
-      "logo": "https://live.metahub.space/logo/medium/tt26675379/img",
-      "description": "Nina is an elderly woman who lives alone and feels distressed by the increasing violence in her neighborhood. Amidst conflicts with her neighbors, she decides to film the movement of drug traffickers from her window, hoping to assist the police. After months of recording suspicious activities, her initiative attracts the attention of a journalist, who approaches Nina and offers to support her in her mission.",
-      "releaseInfo": "2025",
       "imdbRating": "7.4"
     }
   ]
