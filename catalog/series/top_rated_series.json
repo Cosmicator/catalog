@@ -34,17 +34,6 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
-      "background": "https://images.metahub.space/background/medium/tt1475582/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
-      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
-      "releaseInfo": "2010–2017",
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -56,14 +45,14 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt36982492",
+      "id": "tt1475582",
       "type": "series",
-      "name": "Sunshine Through the Rain",
-      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
-      "background": "https://images.metahub.space/background/medium/tt36982492/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
-      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
-      "releaseInfo": "2026",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "background": "https://images.metahub.space/background/medium/tt1475582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
+      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+      "releaseInfo": "2010–2017",
       "imdbRating": "9.0"
     },
     {
@@ -78,6 +67,17 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt15295490",
+      "type": "series",
+      "name": "Campus Diaries",
+      "poster": "https://images.metahub.space/poster/small/tt15295490/img",
+      "background": "https://images.metahub.space/background/medium/tt15295490/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15295490/img",
+      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.8"
+    },
+    {
       "id": "tt5753856",
       "type": "series",
       "name": "Dark",
@@ -89,14 +89,14 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0098936",
+      "id": "tt10986410",
       "type": "series",
-      "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
+      "name": "Ted Lasso",
+      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
+      "background": "https://images.metahub.space/background/medium/tt10986410/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
+      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
+      "releaseInfo": "2020–",
       "imdbRating": "8.7"
     },
     {
@@ -111,14 +111,14 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt10986410",
+      "id": "tt0098936",
       "type": "series",
-      "name": "Ted Lasso",
-      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
-      "background": "https://images.metahub.space/background/medium/tt10986410/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
-      "releaseInfo": "2020–",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
+      "background": "https://images.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
+      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
+      "releaseInfo": "1990–1991",
       "imdbRating": "8.7"
     },
     {
@@ -199,14 +199,14 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt14452776",
+      "id": "tt4093826",
       "type": "series",
-      "name": "The Bear",
-      "poster": "https://images.metahub.space/poster/small/tt14452776/img",
-      "background": "https://images.metahub.space/background/medium/tt14452776/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14452776/img",
-      "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop.",
-      "releaseInfo": "2022–2026",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/small/tt4093826/img",
+      "background": "https://images.metahub.space/background/medium/tt4093826/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
+      "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
+      "releaseInfo": "2017",
       "imdbRating": "8.5"
     },
     {
@@ -342,17 +342,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "Shrinking",
-      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
-      "background": "https://images.metahub.space/background/medium/tt15677150/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
-      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
-      "releaseInfo": "2023–",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt6468322",
       "type": "series",
       "name": "Money Heist",
@@ -364,15 +353,26 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt7772588",
+      "id": "tt15677150",
       "type": "series",
-      "name": "For All Mankind",
-      "poster": "https://images.metahub.space/poster/small/tt7772588/img",
-      "background": "https://images.metahub.space/background/medium/tt7772588/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
-      "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
-      "releaseInfo": "2019–2027",
-      "imdbRating": "8.1"
+      "name": "Shrinking",
+      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+      "background": "https://images.metahub.space/background/medium/tt15677150/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
+      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
+      "releaseInfo": "2023–",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/small/tt11198330/img",
+      "background": "https://images.metahub.space/background/medium/tt11198330/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
+      "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt14688458",
@@ -383,6 +383,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
       "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
       "releaseInfo": "2023–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt7772588",
+      "type": "series",
+      "name": "For All Mankind",
+      "poster": "https://images.metahub.space/poster/small/tt7772588/img",
+      "background": "https://images.metahub.space/background/medium/tt7772588/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
+      "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
+      "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
     {
@@ -397,14 +408,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt38504111",
+      "id": "tt0092400",
       "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
-      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
-      "releaseInfo": "2026–",
+      "name": "Married... with Children",
+      "poster": "https://images.metahub.space/poster/small/tt0092400/img",
+      "background": "https://images.metahub.space/background/medium/tt0092400/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
+      "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
+      "releaseInfo": "1987–1997",
       "imdbRating": "8.1"
     },
     {
@@ -452,6 +463,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt20096840",
+      "type": "series",
+      "name": "The Messiah",
+      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
+      "background": "https://images.metahub.space/background/medium/tt20096840/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
+      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt9288030",
       "type": "series",
       "name": "Reacher",
@@ -460,6 +482,28 @@
       "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
       "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt2261391",
+      "type": "series",
+      "name": "Chicago Fire",
+      "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+      "background": "https://images.metahub.space/background/medium/tt2261391/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+      "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+      "releaseInfo": "2012–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
+      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
+      "releaseInfo": "2025–",
       "imdbRating": "8.0"
     },
     {
@@ -474,17 +518,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt20096840",
-      "type": "series",
-      "name": "The Messiah",
-      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
-      "background": "https://images.metahub.space/background/medium/tt20096840/img",
-      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
-      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt4643084",
       "type": "series",
       "name": "Counterpart",
@@ -496,6 +529,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://images.metahub.space/poster/small/tt7587890/img",
+      "background": "https://images.metahub.space/background/medium/tt7587890/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7587890/img",
+      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
+      "releaseInfo": "2018–",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt4276618",
       "type": "series",
       "name": "C.B. Strike",
@@ -504,50 +548,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
       "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
       "releaseInfo": "2017–",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt22202452",
-      "type": "series",
-      "name": "Pluribus",
-      "poster": "https://images.metahub.space/poster/small/tt22202452/img",
-      "background": "https://images.metahub.space/background/medium/tt22202452/img",
-      "logo": "https://images.metahub.space/logo/medium/tt22202452/img",
-      "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
-      "releaseInfo": "2025–",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt4014320",
-      "type": "series",
-      "name": "Kaisi Yeh Yaariaan",
-      "poster": "https://live.metahub.space/poster/small/tt4014320/img",
-      "background": "https://live.metahub.space/background/medium/tt4014320/img",
-      "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
-      "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
-      "releaseInfo": "2014–2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt16358384",
-      "type": "series",
-      "name": "Tulsa King",
-      "poster": "https://images.metahub.space/poster/small/tt16358384/img",
-      "background": "https://images.metahub.space/background/medium/tt16358384/img",
-      "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
-      "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
-      "releaseInfo": "2022–",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt11379026",
-      "type": "series",
-      "name": "Ghosts",
-      "poster": "https://images.metahub.space/poster/small/tt11379026/img",
-      "background": "https://images.metahub.space/background/medium/tt11379026/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11379026/img",
-      "description": "A young couple, Sam and Jay, inherit a haunted mansion and, unaware of their invisible housemates, plan to turn it into a B&amp;B. Their lives become much more complicated after a fall causes Sam to see the ghosts. Based on the UK ser...",
-      "releaseInfo": "2021–",
       "imdbRating": "7.9"
     }
   ]
