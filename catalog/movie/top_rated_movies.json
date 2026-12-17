@@ -7,9 +7,20 @@
       "poster": "https://live.metahub.space/poster/small/tt39131708/img",
       "background": "https://live.metahub.space/background/medium/tt39131708/img",
       "logo": "https://live.metahub.space/logo/medium/tt39131708/img",
-      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "description": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
       "releaseInfo": "2026",
       "imdbRating": "9.7"
+    },
+    {
+      "id": "tt33056753",
+      "type": "movie",
+      "name": "Bhogi",
+      "poster": "https://live.metahub.space/poster/small/tt33056753/img",
+      "background": "https://live.metahub.space/background/medium/tt33056753/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33056753/img",
+      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.5"
     },
     {
       "id": "tt43738410",
@@ -53,15 +64,15 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt0291855",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Devasuram",
-      "poster": "https://live.metahub.space/poster/small/tt0291855/img",
-      "background": "https://live.metahub.space/background/medium/tt0291855/img",
-      "logo": "https://live.metahub.space/logo/medium/tt0291855/img",
-      "description": "Neelakanthan squanders away the inheritance left by his father. However, his life turns upside down when his mother reveals a terrible secret on her deathbed that changes the course of his life.",
-      "releaseInfo": "1993",
-      "imdbRating": "8.7"
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "poster": "https://images.metahub.space/poster/small/tt0120737/img",
+      "background": "https://images.metahub.space/background/medium/tt0120737/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0120737/img",
+      "description": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9"
     },
     {
       "id": "tt0816692",
@@ -84,6 +95,17 @@
       "description": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
       "releaseInfo": "2023",
       "imdbRating": "8.5"
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/small/tt9900782/img",
+      "background": "https://images.metahub.space/background/medium/tt9900782/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9900782/img",
+      "description": "Dilli, an ex-convict, endeavours to meet his daughter for the first time after leaving prison. However, his attempts are interrupted due to a drug raid planned by Inspector Bejoy.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt33764258",
@@ -130,6 +152,28 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/small/tt4633694/img",
+      "background": "https://images.metahub.space/background/medium/tt4633694/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4633694/img",
+      "description": "Teen Miles Morales becomes the Spider-Man of his universe and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt0057277",
+      "type": "movie",
+      "name": "The Big City",
+      "poster": "https://images.metahub.space/poster/small/tt0057277/img",
+      "background": "https://images.metahub.space/background/medium/tt0057277/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0057277/img",
+      "description": "Life at home changes when a house-wife from a middle-class, conservative family in Calcutta gets a job as a saleswoman.",
+      "releaseInfo": "1963",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt32820897",
       "type": "movie",
       "name": "Demon Slayer: Kimetsu No Yaiba Infinity Castle",
@@ -141,59 +185,26 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt1180583",
+      "id": "tt0242519",
       "type": "movie",
-      "name": "Vaaranam Aayiram",
-      "poster": "https://images.metahub.space/poster/small/tt1180583/img",
-      "background": "https://images.metahub.space/background/medium/tt1180583/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1180583/img",
-      "description": "A father and son help each other through growing up, romance, tragedy, and adventure.",
-      "releaseInfo": "2008",
+      "name": "Hera Pheri",
+      "poster": "https://images.metahub.space/poster/small/tt0242519/img",
+      "background": "https://images.metahub.space/background/medium/tt0242519/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0242519/img",
+      "description": "Two tenants and a landlord look for answers to all their money problems - but when their opportunity arrives, will they know what to do with it?",
+      "releaseInfo": "2000",
       "imdbRating": "8.2"
     },
     {
-      "id": "tt2877108",
+      "id": "tt11992424",
       "type": "movie",
-      "name": "Soodhu Kavvum",
-      "poster": "https://images.metahub.space/poster/small/tt2877108/img",
-      "background": "https://images.metahub.space/background/medium/tt2877108/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2877108/img",
-      "description": "Das, with his team, kidnap Arumai, son of a politician, who has been planning his own kidnapping to extract money from his father. Problems arise, when an insane cop is brought to handle the case.",
-      "releaseInfo": "2013",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt7019942",
-      "type": "movie",
-      "name": "Super Deluxe",
-      "poster": "https://images.metahub.space/poster/small/tt7019942/img",
-      "background": "https://images.metahub.space/background/medium/tt7019942/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7019942/img",
-      "description": "An unfaithful newly-wed wife, an estranged father, a priest and an angry son suddenly find themselves in the most unexpected predicaments, each poised to experience their destiny, all on one fateful day.",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt27719898",
-      "type": "movie",
-      "name": "Kaiva",
-      "poster": "https://images.metahub.space/poster/small/tt27719898/img",
-      "background": "https://images.metahub.space/background/medium/tt27719898/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27719898/img",
-      "description": "Inspired from the true incidents occurred in Bengaluru - 1983, Kaiva brings the visual grandeur of Old Bengaluru showing the lights of world famous Bengaluru Karaga and the dark underworld of the city as well.",
+      "name": "Saptha Sagaradaache Ello - Side A",
+      "poster": "https://images.metahub.space/poster/small/tt11992424/img",
+      "background": "https://images.metahub.space/background/medium/tt11992424/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11992424/img",
+      "description": "Manu and Priya hail from a middle-class background and fall in love. When circumstances land Manu in jail, his relationship with Priya is put in jeopardy.",
       "releaseInfo": "2023",
       "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0116630",
-      "type": "movie",
-      "name": "Indian",
-      "poster": "https://images.metahub.space/poster/small/tt0116630/img",
-      "background": "https://images.metahub.space/background/medium/tt0116630/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0116630/img",
-      "description": "A veteran freedom fighter enraged with the rising crime and corruption in the society murders all the wrong doers one by one using an ancient martial arts technique.",
-      "releaseInfo": "1996",
-      "imdbRating": "8.1"
     },
     {
       "id": "tt1392190",
@@ -207,26 +218,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt3863552",
+      "id": "tt10872600",
       "type": "movie",
-      "name": "Bajrangi Bhaijaan",
-      "poster": "https://images.metahub.space/poster/small/tt3863552/img",
-      "background": "https://images.metahub.space/background/medium/tt3863552/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3863552/img",
-      "description": "An Indian man with a magnanimous heart takes a young mute Pakistani girl back to her homeland to reunite her with her family.",
-      "releaseInfo": "2015",
+      "name": "Spider-Man: No Way Home",
+      "poster": "https://images.metahub.space/poster/small/tt10872600/img",
+      "background": "https://images.metahub.space/background/medium/tt10872600/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10872600/img",
+      "description": "Peter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
+      "releaseInfo": "2021",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0456144",
-      "type": "movie",
-      "name": "Lage Raho Munna Bhai",
-      "poster": "https://images.metahub.space/poster/small/tt0456144/img",
-      "background": "https://images.metahub.space/background/medium/tt0456144/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0456144/img",
-      "description": "Munna Bhai embarks on a journey with Mahatma Gandhi in order to fight against a corrupt property dealer.",
-      "releaseInfo": "2006",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt22084616",
@@ -251,14 +251,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt1010048",
+      "id": "tt1417299",
       "type": "movie",
-      "name": "Slumdog Millionaire",
-      "poster": "https://images.metahub.space/poster/small/tt1010048/img",
-      "background": "https://images.metahub.space/background/medium/tt1010048/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1010048/img",
-      "description": "When a teenager from the slums of Mumbai is interrogated about his suspicious performance on a quiz show, he revisits various events from his past to explain how he knew all the answers.",
-      "releaseInfo": "2008",
+      "name": "Unnaipol Oruvan",
+      "poster": "https://images.metahub.space/poster/small/tt1417299/img",
+      "background": "https://images.metahub.space/background/medium/tt1417299/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1417299/img",
+      "description": "A retiring police officer remembers a thrilling case of his life which is not recorded in any case files.",
+      "releaseInfo": "2009",
       "imdbRating": "8.0"
     },
     {
@@ -284,25 +284,36 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt33056753",
+      "id": "tt0379370",
       "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://live.metahub.space/poster/small/tt33056753/img",
-      "background": "https://live.metahub.space/background/medium/tt33056753/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33056753/img",
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "releaseInfo": "2026",
+      "name": "Maqbool",
+      "poster": "https://images.metahub.space/poster/small/tt0379370/img",
+      "background": "https://images.metahub.space/background/medium/tt0379370/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0379370/img",
+      "description": "The intrigue of the Shakespearean tragedy 'Macbeth' is transposed to the Mumbai underworld.",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt6167894",
+      "type": "movie",
+      "name": "Angamaly Diaries",
+      "poster": "https://images.metahub.space/poster/small/tt6167894/img",
+      "background": "https://images.metahub.space/background/medium/tt6167894/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6167894/img",
+      "description": "Vincent Pepe who wanted to be a powerful leader of a righteous gang that ruled the city, like his seniors. And then there's the rival clan with the malicious gangsters of Angamaly a locale on which the film is based.",
+      "releaseInfo": "2017",
       "imdbRating": "7.9"
     },
     {
-      "id": "tt3822396",
+      "id": "tt2882328",
       "type": "movie",
-      "name": "Velaiyilla Pattathari",
-      "poster": "https://images.metahub.space/poster/small/tt3822396/img",
-      "background": "https://images.metahub.space/background/medium/tt3822396/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3822396/img",
-      "description": "A jobless young man gets to redeem himself.",
-      "releaseInfo": "2014",
+      "name": "Ugly",
+      "poster": "https://images.metahub.space/poster/small/tt2882328/img",
+      "background": "https://images.metahub.space/background/medium/tt2882328/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2882328/img",
+      "description": "The case of a missing girl takes us through a journey of human greed and brushes upon the egos and repressed emotions of the characters.",
+      "releaseInfo": "2013",
       "imdbRating": "7.9"
     },
     {
@@ -314,6 +325,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt37287335/img",
       "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0291376",
+      "type": "movie",
+      "name": "Nayak: The Real Hero",
+      "poster": "https://images.metahub.space/poster/small/tt0291376/img",
+      "background": "https://images.metahub.space/background/medium/tt0291376/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0291376/img",
+      "description": "A man accepts a challenge by the chief minister of Maharashtra to run the state for one day, and makes such a success of it that soon he is embroiled in political intrigue.",
+      "releaseInfo": "2001",
       "imdbRating": "7.8"
     },
     {
@@ -350,17 +372,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0073341",
-      "type": "movie",
-      "name": "The Man Who Would Be King",
-      "poster": "https://images.metahub.space/poster/small/tt0073341/img",
-      "background": "https://images.metahub.space/background/medium/tt0073341/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0073341/img",
-      "description": "In 1880s India, two former British soldiers decide to set themselves up as Kings in Kafiristan, a land where no white man has set foot since Alexander the Great.",
-      "releaseInfo": "1975",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt0093389",
       "type": "movie",
       "name": "The Last Emperor",
@@ -370,6 +381,39 @@
       "description": "Bernardo Bertolucci's Oscar-winning dramatization of China's eleventh and final monarch of the Qing dynasty: Emperor Puyi.",
       "releaseInfo": "1988",
       "imdbRating": "7.7"
+    },
+    {
+      "id": "tt3447364",
+      "type": "movie",
+      "name": "Detective Byomkesh Bakshy!",
+      "poster": "https://images.metahub.space/poster/small/tt3447364/img",
+      "background": "https://images.metahub.space/background/medium/tt3447364/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3447364/img",
+      "description": "Detective Byomkesh Bakshy is set in the 2nd World War torn Calcutta during the 1940s. Enter a magical world of nostalgia and 'Expect the Unexpected'.",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1451409",
+      "type": "movie",
+      "name": "Pokkiri",
+      "poster": "https://images.metahub.space/poster/small/tt1451409/img",
+      "background": "https://images.metahub.space/background/medium/tt1451409/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1451409/img",
+      "description": "Thamizh is a killer for hire with no ties and who will do any dirty job for money. He has a girlfriend who loves him but also detests his violent nature. But is Thamizh really what he purports to be?",
+      "releaseInfo": "2007",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt7179784",
+      "type": "movie",
+      "name": "Irumbu Thirai",
+      "poster": "https://images.metahub.space/poster/small/tt7179784/img",
+      "background": "https://images.metahub.space/background/medium/tt7179784/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7179784/img",
+      "description": "A soldier takes on a gang of cyber criminals when money goes missing from his account.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6"
     },
     {
       "id": "tt14173636",
@@ -394,25 +438,36 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt14418234",
+      "id": "tt3495030",
       "type": "movie",
-      "name": "State of Siege: Temple Attack",
-      "poster": "https://images.metahub.space/poster/small/tt14418234/img",
-      "background": "https://images.metahub.space/background/medium/tt14418234/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14418234/img",
-      "description": "Inspired by true events, the film narrates the heroic tale of NSG commandos, who step in to save innocent people when terrorists attack a temple in Gujarat.",
-      "releaseInfo": "2021",
+      "name": "My Big Fat Bride",
+      "poster": "https://images.metahub.space/poster/small/tt3495030/img",
+      "background": "https://images.metahub.space/background/medium/tt3495030/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3495030/img",
+      "description": "Prem and his oversized wife Sandhya are supposed to spend a lifetime together. Will a regular arranged marriage turn out to be a perfect mismatch?",
+      "releaseInfo": "2015",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0075669",
+      "id": "tt6580564",
       "type": "movie",
-      "name": "Amar Akbar Anthony",
-      "poster": "https://images.metahub.space/poster/small/tt0075669/img",
-      "background": "https://images.metahub.space/background/medium/tt0075669/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0075669/img",
-      "description": "Three brothers are separated and united after many years - one is brought up a Hindu, another a Muslim and the last (and most memorable) a Christian. Hilarity and adventure ensues.",
-      "releaseInfo": "1977",
+      "name": "102 Not Out",
+      "poster": "https://images.metahub.space/poster/small/tt6580564/img",
+      "background": "https://images.metahub.space/background/medium/tt6580564/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6580564/img",
+      "description": "102 Not Out is a 2018 comedy-drama film, with legendary actor Amitabh Bachchan playing a 102-year-old wanting to break the oldest-man-alive record. Another Bollywood legend Rishi Kapoor plays his sad and grumpy 75-year-old son.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt28259207",
+      "type": "movie",
+      "name": "Kill",
+      "poster": "https://images.metahub.space/poster/small/tt28259207/img",
+      "background": "https://images.metahub.space/background/medium/tt28259207/img",
+      "logo": "https://images.metahub.space/logo/medium/tt28259207/img",
+      "description": "During a train trip to New Delhi, a pair of commandos face an army of invading bandits.",
+      "releaseInfo": "2024",
       "imdbRating": "7.4"
     },
     {
@@ -423,17 +478,6 @@
       "background": "https://images.metahub.space/background/medium/tt34890576/img",
       "logo": "https://images.metahub.space/logo/medium/tt34890576/img",
       "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt44090550",
-      "type": "movie",
-      "name": "Prem Keetanu",
-      "poster": "https://live.metahub.space/poster/small/tt44090550/img",
-      "background": "https://live.metahub.space/background/medium/tt44090550/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44090550/img",
-      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
       "releaseInfo": "2026",
       "imdbRating": "7.4"
     },
@@ -449,39 +493,6 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1395054",
-      "type": "movie",
-      "name": "Once Upon a Time in Mumbaai",
-      "poster": "https://images.metahub.space/poster/small/tt1395054/img",
-      "background": "https://images.metahub.space/background/medium/tt1395054/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1395054/img",
-      "description": "As a smuggler rises to power in in 1970s Mumbai, a younger gangster seeks to overthrow him and a police officer is caught in the middle.",
-      "releaseInfo": "2010",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0443708",
-      "type": "movie",
-      "name": "Page 3",
-      "poster": "https://images.metahub.space/poster/small/tt0443708/img",
-      "background": "https://images.metahub.space/background/medium/tt0443708/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0443708/img",
-      "description": "A look at Mumbai's socialite party circle world through the eyes of a Page 3 journalist.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt1787988",
-      "type": "movie",
-      "name": "Talaash: The Answer Lies Within",
-      "poster": "https://images.metahub.space/poster/small/tt1787988/img",
-      "background": "https://images.metahub.space/background/medium/tt1787988/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1787988/img",
-      "description": "Inspector Surjan Shekhawat, who is dealing with a depressing past, has to investigate a high profile murder case, deal with his crumbling marriage and use the help and solace of a prostitute by the name of Rosie.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3"
-    },
-    {
       "id": "tt0120903",
       "type": "movie",
       "name": "X-Men",
@@ -493,14 +504,14 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt8055888",
+      "id": "tt0443708",
       "type": "movie",
-      "name": "The Man Who Feels No Pain",
-      "poster": "https://images.metahub.space/poster/small/tt8055888/img",
-      "background": "https://images.metahub.space/background/medium/tt8055888/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8055888/img",
-      "description": "It is a story of a young boy Surya who has a rare condition of Congenital Insensitivity to pain meaning he can not feel pain, and he sets out to learn martial arts and hunt down muggers.",
-      "releaseInfo": "2018",
+      "name": "Page 3",
+      "poster": "https://images.metahub.space/poster/small/tt0443708/img",
+      "background": "https://images.metahub.space/background/medium/tt0443708/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0443708/img",
+      "description": "A look at Mumbai's socialite party circle world through the eyes of a Page 3 journalist.",
+      "releaseInfo": "2005",
       "imdbRating": "7.3"
     },
     {
@@ -515,6 +526,17 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt44090550",
+      "type": "movie",
+      "name": "Prem Keetanu",
+      "poster": "https://live.metahub.space/poster/small/tt44090550/img",
+      "background": "https://live.metahub.space/background/medium/tt44090550/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44090550/img",
+      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt9376612",
       "type": "movie",
       "name": "Shang-Chi and the Legend of the Ten Rings",
@@ -524,28 +546,6 @@
       "description": "Shang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization.",
       "releaseInfo": "2021",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0495032",
-      "type": "movie",
-      "name": "Gangster",
-      "poster": "https://images.metahub.space/poster/small/tt0495032/img",
-      "background": "https://images.metahub.space/background/medium/tt0495032/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0495032/img",
-      "description": "Simran, who relocates to Seoul, is distraught when Daya, a gangster, re-enters her life. She has to make a choice between him and her lover Akash, who is a singer at an Indian restaurant.",
-      "releaseInfo": "2006",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "Vishwanath and Sons",
-      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
-      "background": "https://images.metahub.space/background/medium/tt35836025/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
-      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
     }
   ]
 }
