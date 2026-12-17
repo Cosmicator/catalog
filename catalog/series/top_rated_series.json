@@ -92,11 +92,11 @@
       "id": "tt0098936",
       "type": "series",
       "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
+      "poster": "https://live.metahub.space/poster/small/tt0098936/img",
+      "background": "https://live.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0098936/img",
+      "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+      "releaseInfo": "1990–2017",
       "imdbRating": "8.7"
     },
     {
@@ -408,17 +408,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0883772",
-      "type": "series",
-      "name": "Man vs. Wild",
-      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
-      "background": "https://images.metahub.space/background/medium/tt0883772/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
-      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
-      "releaseInfo": "2006–2020",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt7203552",
       "type": "series",
       "name": "The Morning Show",
@@ -427,6 +416,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
       "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
       "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0883772",
+      "type": "series",
+      "name": "Man vs. Wild",
+      "poster": "https://images.metahub.space/poster/small/tt0883772/img",
+      "background": "https://images.metahub.space/background/medium/tt0883772/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
+      "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
+      "releaseInfo": "2006–2020",
       "imdbRating": "8.1"
     },
     {
