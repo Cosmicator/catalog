@@ -301,16 +301,6 @@
       "imdbRating": 8.6
     },
     {
-      "id": "tt15295490",
-      "type": "series",
-      "name": "Campus Diaries",
-      "poster": "https://images.metahub.space/poster/medium/tt15295490/img",
-      "background": "https://images.metahub.space/background/medium/tt15295490/img",
-      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University. But this one is so-not-your-regular-college-drama because it goes beyond the routine frolic and friendship plots that quintessential youth dramas portray and tackles relevant yet lesser discussed issues like ragging, discrimination based on societal biases, one sided love stories, rampant drug abuse and toxic relationships that mould your personality and ready you to face the real world.",
-      "releaseInfo": 2022,
-      "imdbRating": 8.6
-    },
-    {
       "id": "tt2261391",
       "type": "series",
       "name": "Chicago Fire",
@@ -409,6 +399,16 @@
       "description": "Kiyotaka Ayanokouji enrolls at the prestigious Tokyo Koudo Ikusei Academy, but is assigned to Class 1-D, where students with behavioral problems are housed. The school awards points equivalent to 100,000 yen per month and allows unusual freedom in classes, masking a more complex system.",
       "releaseInfo": 2017,
       "imdbRating": 7.7
+    },
+    {
+      "id": "tt15295490",
+      "type": "series",
+      "name": "Campus Diaries",
+      "poster": "https://images.metahub.space/poster/medium/tt15295490/img",
+      "background": "https://images.metahub.space/background/medium/tt15295490/img",
+      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University. But this one is so-not-your-regular-college-drama because it goes beyond the routine frolic and friendship plots that quintessential youth dramas portray and tackles relevant yet lesser discussed issues like ragging, discrimination based on societal biases, one sided love stories, rampant drug abuse and toxic relationships that mould your personality and ready you to face the real world.",
+      "releaseInfo": 2022,
+      "imdbRating": 8.6
     },
     {
       "id": "tt13111078",
