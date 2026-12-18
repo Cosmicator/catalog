@@ -188,17 +188,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt4093826",
-      "type": "series",
-      "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt4093826/img",
-      "background": "https://images.metahub.space/background/medium/tt4093826/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
-      "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt1442449",
       "type": "series",
       "name": "Spartacus",
@@ -540,14 +529,25 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt4014320",
+      "id": "tt16358384",
       "type": "series",
-      "name": "Kaisi Yeh Yaariaan",
-      "poster": "https://live.metahub.space/poster/small/tt4014320/img",
-      "background": "https://live.metahub.space/background/medium/tt4014320/img",
-      "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
-      "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
-      "releaseInfo": "2014–2023",
+      "name": "Tulsa King",
+      "poster": "https://images.metahub.space/poster/small/tt16358384/img",
+      "background": "https://images.metahub.space/background/medium/tt16358384/img",
+      "logo": "https://images.metahub.space/logo/medium/tt16358384/img",
+      "description": "After being released from prison after 25 years, New York Mafia capo Dwight \"The General\" Manfredi is exiled to Tulsa, Oklahoma.",
+      "releaseInfo": "2022–",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt13111078",
+      "type": "series",
+      "name": "Lioness",
+      "poster": "https://images.metahub.space/poster/small/tt13111078/img",
+      "background": "https://images.metahub.space/background/medium/tt13111078/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13111078/img",
+      "description": "CIA operative Joe McNamara and her team attempt to balance their personal and professional lives as the tip of the spear in the agency's war on terror.",
+      "releaseInfo": "2023–",
       "imdbRating": "7.9"
     }
   ]

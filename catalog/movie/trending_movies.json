@@ -91,16 +91,6 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
-      "background": "https://images.metahub.space/background/medium/tt33318732/img",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.6
-    },
-    {
       "id": "tt39131708",
       "type": "movie",
       "name": "Itllu Arjuna",
@@ -141,6 +131,16 @@
       "imdbRating": 7.4
     },
     {
+      "id": "tt33318732",
+      "type": "movie",
+      "name": "Jailer 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
+      "background": "https://images.metahub.space/background/medium/tt33318732/img",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.6
+    },
+    {
       "id": "tt37593192",
       "type": "movie",
       "name": "Bad Day",
@@ -149,16 +149,6 @@
       "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "releaseInfo": 2026,
       "imdbRating": 5.7
-    },
-    {
-      "id": "tt33056753",
-      "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://images.metahub.space/poster/medium/tt33056753/img",
-      "background": "https://images.metahub.space/background/medium/tt33056753/img",
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.6
     },
     {
       "id": "tt33764258",
@@ -199,6 +189,16 @@
       "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
       "releaseInfo": 1989,
       "imdbRating": 7.5
+    },
+    {
+      "id": "tt33056753",
+      "type": "movie",
+      "name": "Bhogi",
+      "poster": "https://images.metahub.space/poster/medium/tt33056753/img",
+      "background": "https://images.metahub.space/background/medium/tt33056753/img",
+      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.6
     },
     {
       "id": "tt15239678",
@@ -279,6 +279,16 @@
       "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
       "releaseInfo": 2026,
       "imdbRating": 8.5
+    },
+    {
+      "id": "tt0497465",
+      "type": "movie",
+      "name": "Vicky Cristina Barcelona",
+      "poster": "https://images.metahub.space/poster/medium/tt0497465/img",
+      "background": "https://images.metahub.space/background/medium/tt0497465/img",
+      "description": "Two girlfriends on a summer holiday in Spain become enamored with the same painter, unaware that his ex-wife, with whom he has a tempestuous relationship, is about to re-enter the picture.",
+      "releaseInfo": 2008,
+      "imdbRating": 7.1
     },
     {
       "id": "tt0033045",
@@ -401,14 +411,14 @@
       "imdbRating": 7.3
     },
     {
-      "id": "tt11311958",
+      "id": "tt38354266",
       "type": "movie",
-      "name": "Mookuthi Amman",
-      "poster": "https://images.metahub.space/poster/medium/tt11311958/img",
-      "background": "https://images.metahub.space/background/medium/tt11311958/img",
-      "description": "Goddess Mookuthi Amman descends on Earth and uses a television reporter to expose fake godmen.",
-      "releaseInfo": 2020,
-      "imdbRating": 6.5
+      "name": "Chor Nikal Ke Bhaga 2",
+      "poster": "https://images.metahub.space/poster/medium/tt38354266/img",
+      "background": "https://images.metahub.space/background/medium/tt38354266/img",
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "releaseInfo": 2026,
+      "imdbRating": 0
     },
     {
       "id": "tt43738544",
@@ -421,16 +431,6 @@
       "imdbRating": 9.2
     },
     {
-      "id": "tt38354266",
-      "type": "movie",
-      "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://images.metahub.space/poster/medium/tt38354266/img",
-      "background": "https://images.metahub.space/background/medium/tt38354266/img",
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-      "releaseInfo": 2026,
-      "imdbRating": 0
-    },
-    {
       "id": "tt9362722",
       "type": "movie",
       "name": "Spider-Man: Across the Spider-Verse",
@@ -439,36 +439,6 @@
       "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
       "releaseInfo": 2023,
       "imdbRating": 8.5
-    },
-    {
-      "id": "tt30332302",
-      "type": "movie",
-      "name": "Kill Me Again",
-      "poster": "https://images.metahub.space/poster/medium/tt30332302/img",
-      "background": "https://images.metahub.space/background/medium/tt30332302/img",
-      "description": "Charlie, a notorious serial killer known as the Midnight Mangler finds himself trapped, reliving the same violent night over and over. Initially embracing his grisly urges, Charlie soon becomes desperate to escape the endless nightmare.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.7
-    },
-    {
-      "id": "tt1392190",
-      "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
-      "background": "https://images.metahub.space/background/medium/tt1392190/img",
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
-      "releaseInfo": 2015,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt32324552",
-      "type": "movie",
-      "name": "Ranabaali",
-      "poster": "https://images.metahub.space/poster/medium/tt32324552/img",
-      "background": "https://images.metahub.space/background/medium/tt32324552/img",
-      "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.6
     },
     {
       "id": "tt28037987",
@@ -481,14 +451,24 @@
       "imdbRating": 6.3
     },
     {
-      "id": "tt13751694",
+      "id": "tt30332302",
       "type": "movie",
-      "name": "Animal",
-      "poster": "https://images.metahub.space/poster/medium/tt13751694/img",
-      "background": "https://images.metahub.space/background/medium/tt13751694/img",
-      "description": "The hardened son of a powerful industrialist returns home after years abroad and vows to take bloody revenge on those threatening his father's life.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.2
+      "name": "Kill Me Again",
+      "poster": "https://images.metahub.space/poster/medium/tt30332302/img",
+      "background": "https://images.metahub.space/background/medium/tt30332302/img",
+      "description": "Charlie, a notorious serial killer known as the Midnight Mangler finds himself trapped, reliving the same violent night over and over. Initially embracing his grisly urges, Charlie soon becomes desperate to escape the endless nightmare.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.7
+    },
+    {
+      "id": "tt32324552",
+      "type": "movie",
+      "name": "Ranabaali",
+      "poster": "https://images.metahub.space/poster/medium/tt32324552/img",
+      "background": "https://images.metahub.space/background/medium/tt32324552/img",
+      "description": "Set in 19th-century British India, a fierce leader rises from a drought-stricken land to fight colonial oppression and atrocities.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.6
     },
     {
       "id": "tt2408040",
@@ -499,6 +479,26 @@
       "description": "After losing his parents in a car accident, Mukesh stays at his Aunt's house in Delhi. Enrolled in a good for nothing course in college he finds peace by playing chess at the local cemetery, the rest of the times he worries over ways to make a living and taking care of his sisters. 'B.A.Pass' is a story looking at the fatal promise of a new life. When Mukesh meets Sarika 'auntie' at a kitty party, little does he know of the city and it's ways and means to survive. Sarika seduces Mukesh, shy and inexperienced he falls for her. What follows is a twist of destiny, a kind of story that appears in the tabloids as 'heinous acts of crime'",
       "releaseInfo": 2012,
       "imdbRating": 6.4
+    },
+    {
+      "id": "tt3530002",
+      "type": "movie",
+      "name": "The Night Before",
+      "poster": "https://images.metahub.space/poster/medium/tt3530002/img",
+      "background": "https://images.metahub.space/background/medium/tt3530002/img",
+      "description": "In New York City for their annual tradition of Christmas Eve debauchery, three lifelong best friends set out to find the Holy Grail of Christmas parties since their yearly reunion might be coming to an end.",
+      "releaseInfo": 2015,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "poster": "https://images.metahub.space/poster/medium/tt34890576/img",
+      "background": "https://images.metahub.space/background/medium/tt34890576/img",
+      "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.3
     }
   ]
 }
