@@ -81,16 +81,6 @@
       "imdbRating": 7
     },
     {
-      "id": "tt39131708",
-      "type": "movie",
-      "name": "Itllu Arjuna",
-      "poster": "https://images.metahub.space/poster/medium/tt39131708/img",
-      "background": "https://images.metahub.space/background/medium/tt39131708/img",
-      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.3
-    },
-    {
       "id": "tt27050858",
       "type": "movie",
       "name": "Drishyam: The Conclusion",
@@ -139,6 +129,16 @@
       "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
       "releaseInfo": 1984,
       "imdbRating": 7.3
+    },
+    {
+      "id": "tt39131708",
+      "type": "movie",
+      "name": "Itllu Arjuna",
+      "poster": "https://images.metahub.space/poster/medium/tt39131708/img",
+      "background": "https://images.metahub.space/background/medium/tt39131708/img",
+      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.3
     },
     {
       "id": "tt37593192",
@@ -361,16 +361,6 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt44090550",
-      "type": "movie",
-      "name": "Prem Keetanu",
-      "poster": "https://images.metahub.space/poster/medium/tt44090550/img",
-      "background": "https://images.metahub.space/background/medium/tt44090550/img",
-      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.3
-    },
-    {
       "id": "tt35836025",
       "type": "movie",
       "name": "Vishwanath & Sons",
@@ -389,6 +379,16 @@
       "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "releaseInfo": 2026,
       "imdbRating": 7.8
+    },
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+      "releaseInfo": 2015,
+      "imdbRating": 8.1
     },
     {
       "id": "tt14173636",

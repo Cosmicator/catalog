@@ -147,11 +147,11 @@
       "id": "tt0098936",
       "type": "series",
       "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
+      "poster": "https://live.metahub.space/poster/small/tt0098936/img",
+      "background": "https://live.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0098936/img",
+      "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul.",
+      "releaseInfo": "1990–2017",
       "imdbRating": "8.7"
     },
     {
@@ -485,6 +485,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt26915338",
+      "type": "series",
+      "name": "Gyaarah Gyaarah",
+      "poster": "https://images.metahub.space/poster/small/tt26915338/img",
+      "background": "https://images.metahub.space/background/medium/tt26915338/img",
+      "logo": "https://images.metahub.space/logo/medium/tt26915338/img",
+      "description": "Investigative drama following events in 1990, 2001, 2016. Intertwining storylines blending mysticism, science and mystery across the decades.",
+      "releaseInfo": "2024–",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt9288030",
       "type": "series",
       "name": "Reacher",
@@ -538,17 +549,6 @@
       "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
       "releaseInfo": "2012–",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "C.B. Strike",
-      "poster": "https://images.metahub.space/poster/small/tt4276618/img",
-      "background": "https://images.metahub.space/background/medium/tt4276618/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
-      "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
-      "releaseInfo": "2017–",
-      "imdbRating": "7.9"
     }
   ]
 }
