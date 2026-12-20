@@ -281,6 +281,16 @@
       "imdbRating": 6.8
     },
     {
+      "id": "tt51000136",
+      "type": "movie",
+      "name": "The Chosen: The Three Kings",
+      "poster": "https://images.metahub.space/poster/medium/tt51000136/img",
+      "background": "https://images.metahub.space/background/medium/tt51000136/img",
+      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.8
+    },
+    {
       "id": "tt7888964",
       "type": "movie",
       "name": "Nobody",
@@ -461,6 +471,16 @@
       "imdbRating": 6
     },
     {
+      "id": "tt0120655",
+      "type": "movie",
+      "name": "Dogma",
+      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
+      "background": "https://images.metahub.space/background/medium/tt0120655/img",
+      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
+      "releaseInfo": 1999,
+      "imdbRating": 7.3
+    },
+    {
       "id": "tt0107688",
       "type": "movie",
       "name": "The Nightmare Before Christmas",
@@ -479,26 +499,6 @@
       "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
       "releaseInfo": 1989,
       "imdbRating": 7.5
-    },
-    {
-      "id": "tt33056753",
-      "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://images.metahub.space/poster/medium/tt33056753/img",
-      "background": "https://images.metahub.space/background/medium/tt33056753/img",
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "The Avengers",
-      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
-      "background": "https://images.metahub.space/background/medium/tt0848228/img",
-      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
-      "releaseInfo": 2012,
-      "imdbRating": 8
     }
   ]
 }
