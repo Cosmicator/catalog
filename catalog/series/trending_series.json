@@ -63,7 +63,7 @@
     {
       "id": "tt50276390",
       "type": "series",
-      "name": "Мегавсесвіт Чирандживі",
+      "name": "Mega-Verse：巨星時空對談",
       "poster": "https://images.metahub.space/poster/medium/tt50276390/img",
       "background": "https://images.metahub.space/background/medium/tt50276390/img",
       "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
@@ -161,6 +161,16 @@
       "imdbRating": 6.6
     },
     {
+      "id": "tt14650074",
+      "type": "series",
+      "name": "Dhindora",
+      "poster": "https://images.metahub.space/poster/medium/tt14650074/img",
+      "background": "https://images.metahub.space/background/medium/tt14650074/img",
+      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
+      "releaseInfo": 2021,
+      "imdbRating": 8.7
+    },
+    {
       "id": "tt5332206",
       "type": "series",
       "name": "Signal",
@@ -231,16 +241,6 @@
       "imdbRating": 7.3
     },
     {
-      "id": "tt14650074",
-      "type": "series",
-      "name": "Dhindora",
-      "poster": "https://images.metahub.space/poster/medium/tt14650074/img",
-      "background": "https://images.metahub.space/background/medium/tt14650074/img",
-      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
-      "releaseInfo": 2021,
-      "imdbRating": 8.7
-    },
-    {
       "id": "tt14016500",
       "type": "series",
       "name": "The Summer I Turned Pretty",
@@ -251,16 +251,6 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt30003786",
-      "type": "series",
-      "name": "The Great Indian Kapil Show",
-      "poster": "https://images.metahub.space/poster/medium/tt30003786/img",
-      "background": "https://images.metahub.space/background/medium/tt30003786/img",
-      "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
-      "releaseInfo": 2024,
-      "imdbRating": 6.5
-    },
-    {
       "id": "tt7587890",
       "type": "series",
       "name": "The Rookie",
@@ -269,6 +259,16 @@
       "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis.",
       "releaseInfo": 2018,
       "imdbRating": 8
+    },
+    {
+      "id": "tt30003786",
+      "type": "series",
+      "name": "The Great Indian Kapil Show",
+      "poster": "https://images.metahub.space/poster/medium/tt30003786/img",
+      "background": "https://images.metahub.space/background/medium/tt30003786/img",
+      "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
+      "releaseInfo": 2024,
+      "imdbRating": 6.5
     },
     {
       "id": "tt8417266",

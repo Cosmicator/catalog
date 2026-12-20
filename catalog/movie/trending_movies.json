@@ -51,16 +51,6 @@
       "imdbRating": 7.5
     },
     {
-      "id": "tt28773062",
-      "type": "movie",
-      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
-      "poster": "https://images.metahub.space/poster/medium/tt28773062/img",
-      "background": "https://images.metahub.space/background/medium/tt28773062/img",
-      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.8
-    },
-    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Dune",
@@ -71,16 +61,6 @@
       "imdbRating": 8
     },
     {
-      "id": "tt44878818",
-      "type": "movie",
-      "name": "Bouma 2026",
-      "poster": "https://images.metahub.space/poster/medium/tt44878818/img",
-      "background": "https://images.metahub.space/background/medium/tt44878818/img",
-      "description": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
-    },
-    {
       "id": "tt33318732",
       "type": "movie",
       "name": "Jailer 2",
@@ -89,6 +69,16 @@
       "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
       "releaseInfo": 2026,
       "imdbRating": 7.6
+    },
+    {
+      "id": "tt28773062",
+      "type": "movie",
+      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "poster": "https://images.metahub.space/poster/medium/tt28773062/img",
+      "background": "https://images.metahub.space/background/medium/tt28773062/img",
+      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.8
     },
     {
       "id": "tt27050858",
@@ -171,6 +161,16 @@
       "imdbRating": 6.1
     },
     {
+      "id": "tt44878818",
+      "type": "movie",
+      "name": "Bouma 2026",
+      "poster": "https://images.metahub.space/poster/medium/tt44878818/img",
+      "background": "https://images.metahub.space/background/medium/tt44878818/img",
+      "description": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
+    },
+    {
       "id": "tt37501891",
       "type": "movie",
       "name": "ENE Repeat",
@@ -191,26 +191,6 @@
       "imdbRating": 7.1
     },
     {
-      "id": "tt39390582",
-      "type": "movie",
-      "name": "Hanuman Ansh",
-      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
-      "background": "https://images.metahub.space/background/medium/tt39390582/img",
-      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt31723358",
-      "type": "movie",
-      "name": "Tell Me What You Want",
-      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
-      "background": "https://images.metahub.space/background/medium/tt31723358/img",
-      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
-      "releaseInfo": 2024,
-      "imdbRating": 4.1
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -228,16 +208,6 @@
       "background": "https://images.metahub.space/background/medium/tt22890246/img",
       "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
       "releaseInfo": 2023,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt33056753",
-      "type": "movie",
-      "name": "Bhogi",
-      "poster": "https://images.metahub.space/poster/medium/tt33056753/img",
-      "background": "https://images.metahub.space/background/medium/tt33056753/img",
-      "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-      "releaseInfo": 2026,
       "imdbRating": 6.4
     },
     {
@@ -281,6 +251,26 @@
       "imdbRating": 5.7
     },
     {
+      "id": "tt31723358",
+      "type": "movie",
+      "name": "Tell Me What You Want",
+      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
+      "background": "https://images.metahub.space/background/medium/tt31723358/img",
+      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
+      "releaseInfo": 2024,
+      "imdbRating": 4.1
+    },
+    {
+      "id": "tt30332302",
+      "type": "movie",
+      "name": "Kill Me Again",
+      "poster": "https://images.metahub.space/poster/medium/tt30332302/img",
+      "background": "https://images.metahub.space/background/medium/tt30332302/img",
+      "description": "Charlie, a notorious serial killer known as the Midnight Mangler finds himself trapped, reliving the same violent night over and over. Initially embracing his grisly urges, Charlie soon becomes desperate to escape the endless nightmare.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.7
+    },
+    {
       "id": "tt10676052",
       "type": "movie",
       "name": "The Fantastic 4: First Steps",
@@ -291,14 +281,14 @@
       "imdbRating": 6.8
     },
     {
-      "id": "tt35836025",
+      "id": "tt1392190",
       "type": "movie",
-      "name": "Vishwanath & Sons",
-      "poster": "https://images.metahub.space/poster/medium/tt35836025/img",
-      "background": "https://images.metahub.space/background/medium/tt35836025/img",
-      "description": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+      "releaseInfo": 2015,
+      "imdbRating": 8.1
     },
     {
       "id": "tt7888964",
@@ -391,16 +381,6 @@
       "imdbRating": 4.3
     },
     {
-      "id": "tt28996126",
-      "type": "movie",
-      "name": "Nobody 2",
-      "poster": "https://images.metahub.space/poster/medium/tt28996126/img",
-      "background": "https://images.metahub.space/background/medium/tt28996126/img",
-      "description": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.3
-    },
-    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
@@ -409,6 +389,16 @@
       "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "releaseInfo": 2026,
       "imdbRating": 7.5
+    },
+    {
+      "id": "tt28996126",
+      "type": "movie",
+      "name": "Nobody 2",
+      "poster": "https://images.metahub.space/poster/medium/tt28996126/img",
+      "background": "https://images.metahub.space/background/medium/tt28996126/img",
+      "description": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss.",
+      "releaseInfo": 2025,
+      "imdbRating": 6.3
     },
     {
       "id": "tt0399146",
@@ -429,16 +419,6 @@
       "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
       "releaseInfo": 2025,
       "imdbRating": 7.1
-    },
-    {
-      "id": "tt28037987",
-      "type": "movie",
-      "name": "Saiyaara",
-      "poster": "https://images.metahub.space/poster/medium/tt28037987/img",
-      "background": "https://images.metahub.space/background/medium/tt28037987/img",
-      "description": "Plot under wraps.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.3
     },
     {
       "id": "tt7526136",
@@ -471,16 +451,6 @@
       "imdbRating": 6
     },
     {
-      "id": "tt11311958",
-      "type": "movie",
-      "name": "Mookuthi Amman",
-      "poster": "https://images.metahub.space/poster/medium/tt11311958/img",
-      "background": "https://images.metahub.space/background/medium/tt11311958/img",
-      "description": "Goddess Mookuthi Amman descends on Earth and uses a television reporter to expose fake godmen.",
-      "releaseInfo": 2020,
-      "imdbRating": 6.5
-    },
-    {
       "id": "tt4154756",
       "type": "movie",
       "name": "Avengers: Infinity War",
@@ -499,6 +469,36 @@
       "description": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
       "releaseInfo": 2017,
       "imdbRating": 6
+    },
+    {
+      "id": "tt0120655",
+      "type": "movie",
+      "name": "Dogma",
+      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
+      "background": "https://images.metahub.space/background/medium/tt0120655/img",
+      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
+      "releaseInfo": 1999,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "background": "https://images.metahub.space/background/medium/tt0107688/img",
+      "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+      "releaseInfo": 1993,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt0097958",
+      "type": "movie",
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "releaseInfo": 1989,
+      "imdbRating": 7.5
     }
   ]
 }
