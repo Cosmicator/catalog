@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39131708",
-      "type": "movie",
-      "name": "Itllu Arjuna",
-      "poster": "https://live.metahub.space/poster/small/tt39131708/img",
-      "background": "https://live.metahub.space/background/medium/tt39131708/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39131708/img",
-      "description": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.7"
-    },
-    {
       "id": "tt33056753",
       "type": "movie",
       "name": "Bhogi",
@@ -19,6 +8,17 @@
       "background": "https://live.metahub.space/background/medium/tt33056753/img",
       "logo": "https://live.metahub.space/logo/medium/tt33056753/img",
       "description": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.5"
+    },
+    {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://live.metahub.space/poster/small/tt35434009/img",
+      "background": "https://live.metahub.space/background/medium/tt35434009/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35434009/img",
+      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
       "releaseInfo": "2026",
       "imdbRating": "9.5"
     },
@@ -64,6 +64,17 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt0311594",
+      "type": "movie",
+      "name": "Nuvvu Naaku Nachchav",
+      "poster": "https://images.metahub.space/poster/small/tt0311594/img",
+      "background": "https://images.metahub.space/background/medium/tt0311594/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0311594/img",
+      "description": "Venkateswarlu, aka Venky, comes Hyderabad to his father's friend's house where he meets an engaged girl . Things turn upside down when she expresses her love for him .",
+      "releaseInfo": "2001",
+      "imdbRating": "8.8"
+    },
+    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -75,15 +86,26 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt10811166",
+      "id": "tt39131708",
       "type": "movie",
-      "name": "The Kashmir Files",
-      "poster": "https://images.metahub.space/poster/small/tt10811166/img",
-      "background": "https://images.metahub.space/background/medium/tt10811166/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10811166/img",
-      "description": "A heart-wrenching tale that captures the pain, suffering, and struggle of the Kashmiri Pandit community in 1990 and leads Krishna, a young college student, to set out on a quest to uncover the truth.",
-      "releaseInfo": "2022",
-      "imdbRating": "8.6"
+      "name": "Itllu Arjuna",
+      "poster": "https://live.metahub.space/poster/small/tt39131708/img",
+      "background": "https://live.metahub.space/background/medium/tt39131708/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39131708/img",
+      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt1496729",
+      "type": "movie",
+      "name": "Aaranya Kaandam",
+      "poster": "https://images.metahub.space/poster/small/tt1496729/img",
+      "background": "https://images.metahub.space/background/medium/tt1496729/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1496729/img",
+      "description": "A mob boss must deal with a disgruntled mistress and a vanishing bag of cocaine.",
+      "releaseInfo": "2010",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt9362722",
@@ -94,17 +116,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt9362722/img",
       "description": "Traveling across the multiverse, Miles Morales meets a new team of Spider-People, made up of heroes from different dimensions. But when the heroes clash over how to deal with a new threat, Miles finds himself at a crossroads.",
       "releaseInfo": "2023",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Back to the Future",
-      "poster": "https://images.metahub.space/poster/small/tt0088763/img",
-      "background": "https://images.metahub.space/background/medium/tt0088763/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
-      "description": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
-      "releaseInfo": "1985",
       "imdbRating": "8.5"
     },
     {
@@ -152,48 +163,48 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt7019842",
+      "id": "tt0312859",
       "type": "movie",
-      "name": "96",
-      "poster": "https://images.metahub.space/poster/small/tt7019842/img",
-      "background": "https://images.metahub.space/background/medium/tt7019842/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7019842/img",
-      "description": "Two high school sweethearts meet at a reunion after 22 years and reminisce about their past.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt0215517",
-      "type": "movie",
-      "name": "Angoor",
-      "poster": "https://images.metahub.space/poster/small/tt0215517/img",
-      "background": "https://images.metahub.space/background/medium/tt0215517/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0215517/img",
-      "description": "Based on Shakespeare's 'A Comedy of Errors', this is a story of identical twins (2 pairs) and mistaken identities.",
-      "releaseInfo": "1982",
+      "name": "Kannathil Muthamittal",
+      "poster": "https://images.metahub.space/poster/small/tt0312859/img",
+      "background": "https://images.metahub.space/background/medium/tt0312859/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0312859/img",
+      "description": "A little girl is told by her parents that she is adopted. Determined to find her real mother, she begs to be taken to Sri Lanka, where her mother works with a militant group of activists.",
+      "releaseInfo": "2002",
       "imdbRating": "8.3"
     },
     {
-      "id": "tt32820897",
+      "id": "tt3973410",
       "type": "movie",
-      "name": "Demon Slayer: Kimetsu No Yaiba Infinity Castle",
-      "poster": "https://images.metahub.space/poster/small/tt32820897/img",
-      "background": "https://images.metahub.space/background/medium/tt32820897/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32820897/img",
-      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro and the Hashira face terrifying Upper Rank Hindi mein demons in a desperate fight as the final battle against Muzan Kibutsuji begins.",
-      "releaseInfo": "2025",
+      "name": "The Crow's Egg",
+      "poster": "https://images.metahub.space/poster/small/tt3973410/img",
+      "background": "https://images.metahub.space/background/medium/tt3973410/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3973410/img",
+      "description": "Two slum kids yearn to taste a pizza after being enticed by the pizza shop that has opened near their locality. What happens when they manage to find the money to buy one?",
+      "releaseInfo": "2014",
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0316078",
+      "id": "tt10295212",
       "type": "movie",
-      "name": "Kadhalukku Mariyadhai",
-      "poster": "https://images.metahub.space/poster/small/tt0316078/img",
-      "background": "https://images.metahub.space/background/medium/tt0316078/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0316078/img",
-      "description": "Jeeva loves Mini but her three brothers end up beating him every time he meets her. The couple decides to elope against their parents' wishes.",
-      "releaseInfo": "1997",
-      "imdbRating": "8.2"
+      "name": "Shershaah",
+      "poster": "https://images.metahub.space/poster/small/tt10295212/img",
+      "background": "https://images.metahub.space/background/medium/tt10295212/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10295212/img",
+      "description": "Shershaah is the story of PVC awardee Indian soldier Capt. Vikram Batra, whose bravery and unflinching courage in chasing the Pakistani soldiers out of Indian territory contributed immensely in India finally winning the Kargil War...",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt0200087",
+      "type": "movie",
+      "name": "Sarfarosh",
+      "poster": "https://images.metahub.space/poster/small/tt0200087/img",
+      "background": "https://images.metahub.space/background/medium/tt0200087/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0200087/img",
+      "description": "After his brother is killed and father severely injured by terrorists, a young med student quits his studies to join the Indian Police Service to wipe out the terrorists.",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt1392190",
@@ -204,17 +215,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt1392190/img",
       "description": "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshipper and a drifter named Max.",
       "releaseInfo": "2015",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt10872600",
-      "type": "movie",
-      "name": "Spider-Man: No Way Home",
-      "poster": "https://images.metahub.space/poster/small/tt10872600/img",
-      "background": "https://images.metahub.space/background/medium/tt10872600/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10872600/img",
-      "description": "Peter Parker turns to Doctor Strange after his identity destroys the life he knows, but a magical mistake draws powerful outsiders into his world and forces him to confront what being Spider Man really means.",
-      "releaseInfo": "2021",
       "imdbRating": "8.1"
     },
     {
@@ -240,17 +240,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt11773308",
-      "type": "movie",
-      "name": "Rangamarthanda",
-      "poster": "https://live.metahub.space/poster/small/tt11773308/img",
-      "background": "https://live.metahub.space/background/medium/tt11773308/img",
-      "logo": "https://live.metahub.space/logo/medium/tt11773308/img",
-      "description": "After retirement, a Shakespearean theater actor, divides his property amongst his two children. However, their ungratefulness leaves him and his wife homeless during their old age.",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt0848228",
       "type": "movie",
       "name": "The Avengers",
@@ -273,15 +262,59 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt5039054",
+      "id": "tt2585562",
       "type": "movie",
-      "name": "Oopiri",
-      "poster": "https://images.metahub.space/poster/small/tt5039054/img",
-      "background": "https://images.metahub.space/background/medium/tt5039054/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5039054/img",
-      "description": "Impressed by his carefree attitude, quadriplegic multi-billionaire Vikram hires a convict out on parole as his caretaker. What follows is a string of life lessons they learn from each other.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0"
+      "name": "Pizza",
+      "poster": "https://images.metahub.space/poster/small/tt2585562/img",
+      "background": "https://images.metahub.space/background/medium/tt2585562/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2585562/img",
+      "description": "A pizza delivery boy lands in a mysterious circumstance and it works a dramatic change in his life.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt1093370",
+      "type": "movie",
+      "name": "Jab We Met",
+      "poster": "https://images.metahub.space/poster/small/tt1093370/img",
+      "background": "https://images.metahub.space/background/medium/tt1093370/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1093370/img",
+      "description": "A depressed wealthy businessman finds his life changing after he meets a spunky and care-free young woman.",
+      "releaseInfo": "2007",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/small/tt0107688/img",
+      "background": "https://images.metahub.space/background/medium/tt0107688/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0107688/img",
+      "description": "Jack Skellington, king of Halloween Town, discovers Christmas Town, but his attempts to bring Christmas to his home causes confusion.",
+      "releaseInfo": "1993",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "poster": "https://images.metahub.space/poster/small/tt0371746/img",
+      "background": "https://images.metahub.space/background/medium/tt0371746/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0371746/img",
+      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0460791",
+      "type": "movie",
+      "name": "The Fall",
+      "poster": "https://images.metahub.space/poster/small/tt0460791/img",
+      "background": "https://images.metahub.space/background/medium/tt0460791/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0460791/img",
+      "description": "In 1920s Los Angeles, a bedridden patient in a hospital captivates a young girl with a fantastic tale of heroes, myths, and villains on a desert island.",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt37287335",
@@ -306,13 +339,13 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt28362963",
+      "id": "tt28184712",
       "type": "movie",
-      "name": "Checkmate",
-      "poster": "https://images.metahub.space/poster/small/tt28362963/img",
-      "background": "https://images.metahub.space/background/medium/tt28362963/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28362963/img",
-      "description": "An assassin gets hired for a job that throws him in a murky pool of mishaps, eventually leading to a baffling secret.",
+      "name": "Parking",
+      "poster": "https://images.metahub.space/poster/small/tt28184712/img",
+      "background": "https://images.metahub.space/background/medium/tt28184712/img",
+      "logo": "https://images.metahub.space/logo/medium/tt28184712/img",
+      "description": "An elderly man and a youngster who are tenants sharing two different floors of an individual house fight over a parking space.",
       "releaseInfo": "2023",
       "imdbRating": "7.8"
     },
@@ -339,25 +372,25 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0241527",
+      "id": "tt0077451",
       "type": "movie",
-      "name": "Harry Potter and the Sorcerer's Stone",
-      "poster": "https://images.metahub.space/poster/small/tt0241527/img",
-      "background": "https://images.metahub.space/background/medium/tt0241527/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0241527/img",
-      "description": "An orphaned boy enrolls in a school of wizardry, where he learns the truth about himself, his family and the terrible evil that haunts the magical world.",
-      "releaseInfo": "2001",
+      "name": "Don",
+      "poster": "https://images.metahub.space/poster/small/tt0077451/img",
+      "background": "https://images.metahub.space/background/medium/tt0077451/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0077451/img",
+      "description": "Don, a wanted criminal, dies in a police chase. DSP D'Silva is the only one who knows about his death, and to get hold of the gang he trains Don-lookalike Vijay. But Vijay faces danger from the police and from within the gang.",
+      "releaseInfo": "1978",
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0093389",
+      "id": "tt1292703",
       "type": "movie",
-      "name": "The Last Emperor",
-      "poster": "https://images.metahub.space/poster/small/tt0093389/img",
-      "background": "https://images.metahub.space/background/medium/tt0093389/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0093389/img",
-      "description": "Bernardo Bertolucci's Oscar-winning dramatization of China's eleventh and final monarch of the Qing dynasty: Emperor Puyi.",
-      "releaseInfo": "1988",
+      "name": "Oye Lucky! Lucky Oye!",
+      "poster": "https://images.metahub.space/poster/small/tt1292703/img",
+      "background": "https://images.metahub.space/background/medium/tt1292703/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1292703/img",
+      "description": "Lovinder Singh, a thief now in custody and facing trial, reflects on his life of crime while the press reflect on how he managed to get away with so much before being arrested.",
+      "releaseInfo": "2008",
       "imdbRating": "7.7"
     },
     {
@@ -372,36 +405,69 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt8108274",
+      "id": "tt8130968",
       "type": "movie",
-      "name": "Tanhaji: The Unsung Warrior",
-      "poster": "https://images.metahub.space/poster/small/tt8108274/img",
-      "background": "https://images.metahub.space/background/medium/tt8108274/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8108274/img",
-      "description": "Tanhaji Malusare, a military chieftain in the army of the Maratha king Shivaji, leads the charge to capture the strategically important Kondhana fort guarded by the army of the fierce Rajput chieftain Udaybhan Rathod.",
+      "name": "Badla",
+      "poster": "https://images.metahub.space/poster/small/tt8130968/img",
+      "background": "https://images.metahub.space/background/medium/tt8130968/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8130968/img",
+      "description": "A dynamic young entrepreneur finds herself locked in a hotel room with the corpse of her dead lover. She hires a prestigious lawyer to defend her and they work together to figure out what actually happened.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0093389",
+      "type": "movie",
+      "name": "The Last Emperor",
+      "poster": "https://images.metahub.space/poster/small/tt0093389/img",
+      "background": "https://images.metahub.space/background/medium/tt0093389/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0093389/img",
+      "description": "Bernardo Bertolucci's Oscar-winning dramatization of China's eleventh and final monarch of the Qing dynasty: Emperor Puyi.",
+      "releaseInfo": "1988",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt8902990",
+      "type": "movie",
+      "name": "The Sky Is Pink",
+      "poster": "https://images.metahub.space/poster/small/tt8902990/img",
+      "background": "https://images.metahub.space/background/medium/tt8902990/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8902990/img",
+      "description": "Based on the love story of a couple spanning 25 years and told through the lens of their spunky teenage daughter Aisha Chaudhary, who was diagnosed with pulmonary fibrosis.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0112864",
+      "type": "movie",
+      "name": "Die Hard with a Vengeance",
+      "poster": "https://images.metahub.space/poster/small/tt0112864/img",
+      "background": "https://images.metahub.space/background/medium/tt0112864/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0112864/img",
+      "description": "John McClane is forced out of suspension to play a game of \"Simon Says\" by a terrorist who has planted bombs all around New York City and will detonate them if McClane doesn't do what he says.",
+      "releaseInfo": "1995",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt6543652",
+      "type": "movie",
+      "name": "Cold War",
+      "poster": "https://images.metahub.space/poster/small/tt6543652/img",
+      "background": "https://images.metahub.space/background/medium/tt6543652/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6543652/img",
+      "description": "In the 1950s, a music director falls in love with a singer and tries to persuade her to flee communist Poland for France.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt10515526",
+      "type": "movie",
+      "name": "Lootcase",
+      "poster": "https://images.metahub.space/poster/small/tt10515526/img",
+      "background": "https://images.metahub.space/background/medium/tt10515526/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10515526/img",
+      "description": "Nandan Kumar comes across a suitcase and discovers it is full of cash. He takes the suitcase and soon finds himself being chased by a notorious gangster, an honest cop and a minister, who want the suitcase at any cost.",
       "releaseInfo": "2020",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0299108",
-      "type": "movie",
-      "name": "Rehnaa Hai Terre Dil Mein",
-      "poster": "https://images.metahub.space/poster/small/tt0299108/img",
-      "background": "https://images.metahub.space/background/medium/tt0299108/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0299108/img",
-      "description": "Maddy impersonates Rajeev, the person his love interest, Reena, is about to marry and attempts to woo her. However, he is unprepared for the moment when the truth will be revealed.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1434447",
-      "type": "movie",
-      "name": "Rocket Singh: Salesman of the Year",
-      "poster": "https://images.metahub.space/poster/small/tt1434447/img",
-      "background": "https://images.metahub.space/background/medium/tt1434447/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1434447/img",
-      "description": "A story of a fresh graduate trying to find a balance between the maddening demands of the 'professional' way, and the way of his heart.",
-      "releaseInfo": "2009",
       "imdbRating": "7.5"
     },
     {
@@ -416,58 +482,25 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0097958",
+      "id": "tt1229238",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/small/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0097958/img",
-      "description": "The Griswold family's plans for a big family Christmas predictably turn into a big disaster.",
-      "releaseInfo": "1989",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt6263850",
-      "type": "movie",
-      "name": "Deadpool & Wolverine",
-      "poster": "https://images.metahub.space/poster/small/tt6263850/img",
-      "background": "https://images.metahub.space/background/medium/tt6263850/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6263850/img",
-      "description": "Deadpool is offered a place in the Marvel Cinematic Universe by the Time Variance Authority, but instead recruits a variant of Wolverine to save his universe from extinction.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt19712072",
-      "type": "movie",
-      "name": "Chengiz",
-      "poster": "https://live.metahub.space/poster/small/tt19712072/img",
-      "background": "https://live.metahub.space/background/medium/tt19712072/img",
-      "logo": "https://live.metahub.space/logo/medium/tt19712072/img",
-      "description": "The movie revolves around Chengiz, an underworld mafia from the 1970s to the mid-90s that ruled the streets of Calcutta.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "poster": "https://images.metahub.space/poster/small/tt0145487/img",
-      "background": "https://images.metahub.space/background/medium/tt0145487/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
-      "description": "A shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
-      "releaseInfo": "2002",
+      "name": "Mission: Impossible - Ghost Protocol",
+      "poster": "https://images.metahub.space/poster/small/tt1229238/img",
+      "background": "https://images.metahub.space/background/medium/tt1229238/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1229238/img",
+      "description": "The IMF is shut down when it's implicated in the bombing of the Kremlin, causing Ethan Hunt and his new team to go rogue to clear their organization's name.",
+      "releaseInfo": "2011",
       "imdbRating": "7.4"
     },
     {
-      "id": "tt12300742",
+      "id": "tt7888964",
       "type": "movie",
-      "name": "Bugonia",
-      "poster": "https://images.metahub.space/poster/small/tt12300742/img",
-      "background": "https://images.metahub.space/background/medium/tt12300742/img",
-      "logo": "https://images.metahub.space/logo/medium/tt12300742/img",
-      "description": "Two conspiracy-obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth.",
-      "releaseInfo": "2025",
+      "name": "Nobody",
+      "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+      "background": "https://images.metahub.space/background/medium/tt7888964/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
+      "description": "A docile family man slowly reveals his true character after his house gets burgled by two petty thieves, which, coincidentally, leads him into a bloody war with a Russian crime boss.",
+      "releaseInfo": "2021",
       "imdbRating": "7.4"
     },
     {
@@ -482,15 +515,26 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0120903",
+      "id": "tt29471573",
       "type": "movie",
-      "name": "X-Men",
-      "poster": "https://images.metahub.space/poster/small/tt0120903/img",
-      "background": "https://images.metahub.space/background/medium/tt0120903/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0120903/img",
-      "description": "In a world where mutants (evolved super-powered humans) exist and are discriminated against, two groups form for an inevitable clash: the supremacist Brotherhood, and the pacifist X-Men.",
-      "releaseInfo": "2000",
-      "imdbRating": "7.3"
+      "name": "Sitaare Zameen Par",
+      "poster": "https://images.metahub.space/poster/small/tt29471573/img",
+      "background": "https://images.metahub.space/background/medium/tt29471573/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29471573/img",
+      "description": "After a DUI, an arrogant basketball coach must train Neurodivergent adults for community service. His initial prejudice fades as his players show him a new perspective on life.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "poster": "https://images.metahub.space/poster/small/tt0145487/img",
+      "background": "https://images.metahub.space/background/medium/tt0145487/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0145487/img",
+      "description": "A shy teenager is bitten by a genetically modified spider and uses his new spider-like abilities to fight injustice as a masked superhero.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0087363",
@@ -502,50 +546,6 @@
       "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
       "releaseInfo": "1984",
       "imdbRating": "7.3"
-    },
-    {
-      "id": "tt37501891",
-      "type": "movie",
-      "name": "ENE Repeat",
-      "poster": "https://live.metahub.space/poster/small/tt37501891/img",
-      "background": "https://live.metahub.space/background/medium/tt37501891/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37501891/img",
-      "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt14428598",
-      "type": "movie",
-      "name": "Qala",
-      "poster": "https://images.metahub.space/poster/small/tt14428598/img",
-      "background": "https://images.metahub.space/background/medium/tt14428598/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14428598/img",
-      "description": "Haunted by her past, a talented singer with a rising career copes with the pressure of success, a mother's disdain and the voices of doubt within her.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt35836025",
-      "type": "movie",
-      "name": "Vishwanath and Sons",
-      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
-      "background": "https://images.metahub.space/background/medium/tt35836025/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
-      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0254481",
-      "type": "movie",
-      "name": "Koi... Mil Gaya",
-      "poster": "https://images.metahub.space/poster/small/tt0254481/img",
-      "background": "https://images.metahub.space/background/medium/tt0254481/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0254481/img",
-      "description": "A developmentally disabled young man tries to continue the work his father did in communicating with extra-terrestrials from outer space, which leads to something miraculous and wonderful.",
-      "releaseInfo": "2003",
-      "imdbRating": "7.2"
     }
   ]
 }

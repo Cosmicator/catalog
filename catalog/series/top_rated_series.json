@@ -12,17 +12,6 @@
       "imdbRating": "9.5"
     },
     {
-      "id": "tt30263074",
-      "type": "series",
-      "name": "Sapne Vs Everyone",
-      "poster": "https://images.metahub.space/poster/small/tt30263074/img",
-      "background": "https://images.metahub.space/background/medium/tt30263074/img",
-      "logo": "https://images.metahub.space/logo/medium/tt30263074/img",
-      "description": "Two obsessive dreamers collide with the resistance of expectations, morality and each other.",
-      "releaseInfo": "2023–",
-      "imdbRating": "9.3"
-    },
-    {
       "id": "tt0944947",
       "type": "series",
       "name": "Game of Thrones",
@@ -45,17 +34,6 @@
       "imdbRating": "9.2"
     },
     {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
-      "background": "https://images.metahub.space/background/medium/tt1475582/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
-      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
-      "releaseInfo": "2010–2017",
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt12004706",
       "type": "series",
       "name": "Panchayat",
@@ -64,6 +42,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt12004706/img",
       "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh.",
       "releaseInfo": "2020–",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "background": "https://images.metahub.space/background/medium/tt1475582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
+      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+      "releaseInfo": "2010–2017",
       "imdbRating": "9.0"
     },
     {
@@ -89,15 +78,15 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt33094114",
+      "id": "tt14650074",
       "type": "series",
-      "name": "India's Got Latent",
-      "poster": "https://images.metahub.space/poster/small/tt33094114/img",
-      "background": "https://images.metahub.space/background/medium/tt33094114/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33094114/img",
-      "description": "Samay Raina and the guest judges hilariously critique the untapped, undeniably entertaining \"latent\" talents of aspiring performers, testing their self-awareness with a unique scoring system.",
-      "releaseInfo": "2024–",
-      "imdbRating": "8.9"
+      "name": "Dhindora",
+      "poster": "https://images.metahub.space/poster/small/tt14650074/img",
+      "background": "https://images.metahub.space/background/medium/tt14650074/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14650074/img",
+      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
+      "releaseInfo": "2021–",
+      "imdbRating": "8.8"
     },
     {
       "id": "tt15295490",
@@ -108,17 +97,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt15295490/img",
       "description": "Campus Diaries is a coming-of-age drama of six students at Excel University.",
       "releaseInfo": "2022–",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt14650074",
-      "type": "series",
-      "name": "Dhindora",
-      "poster": "https://images.metahub.space/poster/small/tt14650074/img",
-      "background": "https://images.metahub.space/background/medium/tt14650074/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14650074/img",
-      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
-      "releaseInfo": "2021–",
       "imdbRating": "8.8"
     },
     {
@@ -144,17 +122,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0098936",
-      "type": "series",
-      "name": "Twin Peaks",
-      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
-      "background": "https://images.metahub.space/background/medium/tt0098936/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
-      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
-      "releaseInfo": "1990–1991",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt10986410",
       "type": "series",
       "name": "Ted Lasso",
@@ -163,6 +130,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
       "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
       "releaseInfo": "2020–",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0098936",
+      "type": "series",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
+      "background": "https://images.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
+      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
+      "releaseInfo": "1990–1991",
       "imdbRating": "8.7"
     },
     {
@@ -265,17 +243,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt9059760",
-      "type": "series",
-      "name": "Normal People",
-      "poster": "https://images.metahub.space/poster/small/tt9059760/img",
-      "background": "https://images.metahub.space/background/medium/tt9059760/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9059760/img",
-      "description": "A man and a woman embark on an on-again/off-again romance that starts at school and continues through college, testing their relationship as they explore different versions of themselves.",
-      "releaseInfo": "2020",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt20234568",
       "type": "series",
       "name": "Weak Hero Class 1",
@@ -309,17 +276,6 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt31510819",
-      "type": "series",
-      "name": "MobLand",
-      "poster": "https://images.metahub.space/poster/small/tt31510819/img",
-      "background": "https://images.metahub.space/background/medium/tt31510819/img",
-      "logo": "https://images.metahub.space/logo/medium/tt31510819/img",
-      "description": "Power is up for grabs as two warring crime families clash in a battle that threatens to topple empires. In the crossfire stands Harry Da Souza, a street-smart 'fixer' who knows too well where loyalties lie when opposing forces col...",
-      "releaseInfo": "2025–",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt9140554",
       "type": "series",
       "name": "Loki",
@@ -328,17 +284,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
       "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
       "releaseInfo": "2021–2023",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt1196946",
-      "type": "series",
-      "name": "The Mentalist",
-      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
-      "background": "https://images.metahub.space/background/medium/tt1196946/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
-      "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
-      "releaseInfo": "2008–2015",
       "imdbRating": "8.2"
     },
     {
@@ -353,6 +298,17 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+      "background": "https://images.metahub.space/background/medium/tt1196946/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
+      "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+      "releaseInfo": "2008–2015",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt6468322",
       "type": "series",
       "name": "Money Heist",
@@ -361,17 +317,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
       "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
       "releaseInfo": "2017–2021",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "Shrinking",
-      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
-      "background": "https://images.metahub.space/background/medium/tt15677150/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
-      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
-      "releaseInfo": "2023–",
       "imdbRating": "8.2"
     },
     {
@@ -441,6 +386,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Black Bird",
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+      "background": "https://images.metahub.space/background/medium/tt4301160/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
+      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt0092400",
       "type": "series",
       "name": "Married... with Children",
@@ -449,17 +405,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
       "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
       "releaseInfo": "1987–1997",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt29615330",
-      "type": "series",
-      "name": "The New Years",
-      "poster": "https://images.metahub.space/poster/small/tt29615330/img",
-      "background": "https://images.metahub.space/background/medium/tt29615330/img",
-      "logo": "https://images.metahub.space/logo/medium/tt29615330/img",
-      "description": "Oscar, stuck with a crappy medical contract, is still hooked on his ex. Ana, without a partner or a job, feels lost and plans to move away. Over the next ten years, they will have to face the passage of time and the decisions they...",
-      "releaseInfo": "2024",
       "imdbRating": "8.1"
     },
     {
@@ -474,6 +419,28 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt24053860",
+      "type": "series",
+      "name": "The Day of the Jackal",
+      "poster": "https://images.metahub.space/poster/small/tt24053860/img",
+      "background": "https://images.metahub.space/background/medium/tt24053860/img",
+      "logo": "https://images.metahub.space/logo/medium/tt24053860/img",
+      "description": "The Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe.",
+      "releaseInfo": "2024–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt29615330",
+      "type": "series",
+      "name": "The New Years",
+      "poster": "https://images.metahub.space/poster/small/tt29615330/img",
+      "background": "https://images.metahub.space/background/medium/tt29615330/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29615330/img",
+      "description": "Oscar, stuck with a crappy medical contract, is still hooked on his ex. Ana, without a partner or a job, feels lost and plans to move away. Over the next ten years, they will have to face the passage of time and the decisions they...",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt7203552",
       "type": "series",
       "name": "The Morning Show",
@@ -482,17 +449,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
       "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
       "releaseInfo": "2019–2027",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt4301160",
-      "type": "series",
-      "name": "Black Bird",
-      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-      "background": "https://images.metahub.space/background/medium/tt4301160/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
-      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
-      "releaseInfo": "2022",
       "imdbRating": "8.1"
     },
     {
@@ -549,6 +505,50 @@
       "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife ...",
       "releaseInfo": "2018–",
       "imdbRating": "8.0"
+    },
+    {
+      "id": "tt20096840",
+      "type": "series",
+      "name": "The Messiah",
+      "poster": "https://images.metahub.space/poster/small/tt20096840/img",
+      "background": "https://images.metahub.space/background/medium/tt20096840/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
+      "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt2261391",
+      "type": "series",
+      "name": "Chicago Fire",
+      "poster": "https://images.metahub.space/poster/small/tt2261391/img",
+      "background": "https://images.metahub.space/background/medium/tt2261391/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2261391/img",
+      "description": "Follows both the professional and personal lives of the firefighters, rescue personnel, and paramedics of the Chicago Fire Department at the fictional Firehouse 51 as they risk their lives to save and protect the city of Chicago, ...",
+      "releaseInfo": "2012–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
+      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
+      "releaseInfo": "2025–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "C.B. Strike",
+      "poster": "https://images.metahub.space/poster/small/tt4276618/img",
+      "background": "https://images.metahub.space/background/medium/tt4276618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4276618/img",
+      "description": "Private investigator and war veteran Cormoran Strike and his assistant Robin Ellacott use their unique skills to investigate complex cases that the London police are unable to solve.",
+      "releaseInfo": "2017–",
+      "imdbRating": "7.9"
     }
   ]
 }
