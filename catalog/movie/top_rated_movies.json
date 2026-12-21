@@ -31,28 +31,6 @@
       "imdbRating": "9.2"
     },
     {
-      "id": "tt0353975",
-      "type": "movie",
-      "name": "Sandhesam",
-      "poster": "https://live.metahub.space/poster/small/tt0353975/img",
-      "background": "https://live.metahub.space/background/medium/tt0353975/img",
-      "logo": "https://live.metahub.space/logo/medium/tt0353975/img",
-      "description": "After his retirement, Raghavan Nair is back at his home. His long cherished dream to spend his retired life along with his family is thwarted after seeing his two sons brawling each other over their political differences.",
-      "releaseInfo": "1991",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt49855692",
-      "type": "movie",
-      "name": "John Doe",
-      "poster": "https://images.metahub.space/poster/small/tt49855692/img",
-      "background": "https://images.metahub.space/background/medium/tt49855692/img",
-      "logo": "https://images.metahub.space/logo/medium/tt49855692/img",
-      "description": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0"
-    },
-    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -60,17 +38,6 @@
       "background": "https://live.metahub.space/background/medium/tt34515768/img",
       "logo": "https://live.metahub.space/logo/medium/tt34515768/img",
       "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt51000136",
-      "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://images.metahub.space/poster/small/tt51000136/img",
-      "background": "https://images.metahub.space/background/medium/tt51000136/img",
-      "logo": "https://images.metahub.space/logo/medium/tt51000136/img",
-      "description": "Follows the Three Kings' journey to Bethlehem following a prophetic sign, leading to their discovery of the newborn King.",
       "releaseInfo": "2026",
       "imdbRating": "8.7"
     },
@@ -119,14 +86,69 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt1954470",
+      "id": "tt0215517",
       "type": "movie",
-      "name": "Gangs of Wasseypur",
-      "poster": "https://images.metahub.space/poster/small/tt1954470/img",
-      "background": "https://images.metahub.space/background/medium/tt1954470/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1954470/img",
-      "description": "A clash between Sultan and Shahid Khan leads to the expulsion of Khan from Wasseypur, and ignites a deadly blood feud spanning three generations.",
-      "releaseInfo": "2012",
+      "name": "Angoor",
+      "poster": "https://images.metahub.space/poster/small/tt0215517/img",
+      "background": "https://images.metahub.space/background/medium/tt0215517/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0215517/img",
+      "description": "Based on Shakespeare's 'A Comedy of Errors', this is a story of identical twins (2 pairs) and mistaken identities.",
+      "releaseInfo": "1982",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt21626284",
+      "type": "movie",
+      "name": "Lost Ladies",
+      "poster": "https://images.metahub.space/poster/small/tt21626284/img",
+      "background": "https://images.metahub.space/background/medium/tt21626284/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21626284/img",
+      "description": "The misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt5312232",
+      "type": "movie",
+      "name": "Sairat",
+      "poster": "https://images.metahub.space/poster/small/tt5312232/img",
+      "background": "https://images.metahub.space/background/medium/tt5312232/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5312232/img",
+      "description": "In interior Maharashtra, a fisherman's son and a local politician's daughter fall in love against the restrictions of caste hierarchy.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt1517561",
+      "type": "movie",
+      "name": "Thulladha Manamum Thullum",
+      "poster": "https://images.metahub.space/poster/small/tt1517561/img",
+      "background": "https://images.metahub.space/background/medium/tt1517561/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1517561/img",
+      "description": "Kutty is a good-hearted soul, but unfortunate incidents tend to portray his ruffian side whenever he encounters the girl he loves. A bizarre incident brings them closer and yet keeps them apart.",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt8291224",
+      "type": "movie",
+      "name": "Uri: The Surgical Strike",
+      "poster": "https://images.metahub.space/poster/small/tt8291224/img",
+      "background": "https://images.metahub.space/background/medium/tt8291224/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8291224/img",
+      "description": "Major Vihaan Singh Shergill leads an elite Para Special Forces unit to execute a high stakes retaliatory strike across the border. He navigates personal grief and military bureaucracy to dismantle the infrastructure of a militant ...",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt6054758",
+      "type": "movie",
+      "name": "Kirik Party",
+      "poster": "https://images.metahub.space/poster/small/tt6054758/img",
+      "background": "https://images.metahub.space/background/medium/tt6054758/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6054758/img",
+      "description": "Kirik Party is the story of a gang of mischievous students, lead by the protagonist Karna (Rakshit Shetty), who has just joined an engineering college.",
+      "releaseInfo": "2016",
       "imdbRating": "8.2"
     },
     {
@@ -196,17 +218,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt5571734",
-      "type": "movie",
-      "name": "Pink",
-      "poster": "https://images.metahub.space/poster/small/tt5571734/img",
-      "background": "https://images.metahub.space/background/medium/tt5571734/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5571734/img",
-      "description": "When three young women are implicated in a crime, a retired lawyer steps forward to help them clear their names.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Dune",
@@ -215,6 +226,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt1160419/img",
       "description": "Paul Atreides arrives on Arrakis after his father accepts the stewardship of the dangerous planet. However, chaos ensues after a betrayal as forces clash to control melange, a precious resource.",
       "releaseInfo": "2021",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt51000136",
+      "type": "movie",
+      "name": "The Chosen: The Three Kings",
+      "poster": "https://images.metahub.space/poster/small/tt51000136/img",
+      "background": "https://images.metahub.space/background/medium/tt51000136/img",
+      "logo": "https://images.metahub.space/logo/medium/tt51000136/img",
+      "description": "Follows the Three Kings' journey to Bethlehem following a prophetic sign, leading to their discovery of the newborn King.",
+      "releaseInfo": "2026",
       "imdbRating": "8.0"
     },
     {
@@ -251,25 +273,47 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt5116302",
+      "id": "tt1188996",
       "type": "movie",
-      "name": "Togo",
-      "poster": "https://images.metahub.space/poster/small/tt5116302/img",
-      "background": "https://images.metahub.space/background/medium/tt5116302/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5116302/img",
-      "description": "The story of Togo, the sled dog who led the 1925 serum run despite being considered too small and weak to lead such an intense race.",
-      "releaseInfo": "2019",
+      "name": "My Name Is Khan",
+      "poster": "https://images.metahub.space/poster/small/tt1188996/img",
+      "background": "https://images.metahub.space/background/medium/tt1188996/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1188996/img",
+      "description": "Rizwan Khan is a Muslim immigrant to the US with Asperger's syndrome. After his family falls apart in the aftermath of 9/11, he begins an epic quest across the country to speak to the President of the United States and clear his n...",
+      "releaseInfo": "2010",
       "imdbRating": "7.9"
     },
     {
-      "id": "tt5052448",
+      "id": "tt2924472",
       "type": "movie",
-      "name": "Get Out",
-      "poster": "https://images.metahub.space/poster/small/tt5052448/img",
-      "background": "https://images.metahub.space/background/medium/tt5052448/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5052448/img",
-      "description": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point.",
-      "releaseInfo": "2017",
+      "name": "Mumbai Police",
+      "poster": "https://images.metahub.space/poster/small/tt2924472/img",
+      "background": "https://images.metahub.space/background/medium/tt2924472/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2924472/img",
+      "description": "ACP Antony is the only one who knows the truth behind ACP Aaryan's murder. Antony meets with an accident, losing his memory and is unable to reveal the killer. He is forced to investigate the murder again hoping that he remembers ...",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt2181931",
+      "type": "movie",
+      "name": "English Vinglish",
+      "poster": "https://images.metahub.space/poster/small/tt2181931/img",
+      "background": "https://images.metahub.space/background/medium/tt2181931/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2181931/img",
+      "description": "A quiet, sweet tempered housewife endures small slights from her well-educated husband and daughter every day because of her inability to speak and understand English.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0373856",
+      "type": "movie",
+      "name": "Gangaajal",
+      "poster": "https://images.metahub.space/poster/small/tt0373856/img",
+      "background": "https://images.metahub.space/background/medium/tt0373856/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0373856/img",
+      "description": "An IPS officer motivates and leads a dysfunctional, corrupt police force of Tezpur to fight against the corrupt politician.",
+      "releaseInfo": "2003",
       "imdbRating": "7.8"
     },
     {
@@ -284,25 +328,14 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt5600714",
+      "id": "tt5052448",
       "type": "movie",
-      "name": "Laal Rang",
-      "poster": "https://images.metahub.space/poster/small/tt5600714/img",
-      "background": "https://images.metahub.space/background/medium/tt5600714/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5600714/img",
-      "description": "The friendship of two men is tested when things go wrong in their blood theft business.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt28184712",
-      "type": "movie",
-      "name": "Parking",
-      "poster": "https://images.metahub.space/poster/small/tt28184712/img",
-      "background": "https://images.metahub.space/background/medium/tt28184712/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28184712/img",
-      "description": "An elderly man and a youngster who are tenants sharing two different floors of an individual house fight over a parking space.",
-      "releaseInfo": "2023",
+      "name": "Get Out",
+      "poster": "https://images.metahub.space/poster/small/tt5052448/img",
+      "background": "https://images.metahub.space/background/medium/tt5052448/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5052448/img",
+      "description": "A young African-American visits his white girlfriend's parents for the weekend, where his simmering uneasiness about their reception of him eventually reaches a boiling point.",
+      "releaseInfo": "2017",
       "imdbRating": "7.8"
     },
     {
@@ -328,28 +361,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0073341",
-      "type": "movie",
-      "name": "The Man Who Would Be King",
-      "poster": "https://images.metahub.space/poster/small/tt0073341/img",
-      "background": "https://images.metahub.space/background/medium/tt0073341/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0073341/img",
-      "description": "In 1880s India, two former British soldiers decide to set themselves up as Kings in Kafiristan, a land where no white man has set foot since Alexander the Great.",
-      "releaseInfo": "1975",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt3517192",
-      "type": "movie",
-      "name": "Ohm Shanthi Oshaana",
-      "poster": "https://images.metahub.space/poster/small/tt3517192/img",
-      "background": "https://images.metahub.space/background/medium/tt3517192/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3517192/img",
-      "description": "A spirited young girl would stop at nothing to get the first love of her life, even if it takes seven years and several heartbreaks.",
-      "releaseInfo": "2014",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt0093389",
       "type": "movie",
       "name": "The Last Emperor",
@@ -361,36 +372,36 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt1934231",
+      "id": "tt0073341",
       "type": "movie",
-      "name": "Delhi Belly",
-      "poster": "https://images.metahub.space/poster/small/tt1934231/img",
-      "background": "https://images.metahub.space/background/medium/tt1934231/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1934231/img",
-      "description": "Three struggling room-mates unknowingly become potential prey of a ruthless gangster.",
-      "releaseInfo": "2011",
+      "name": "The Man Who Would Be King",
+      "poster": "https://images.metahub.space/poster/small/tt0073341/img",
+      "background": "https://images.metahub.space/background/medium/tt0073341/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0073341/img",
+      "description": "In 1880s India, two former British soldiers decide to set themselves up as Kings in Kafiristan, a land where no white man has set foot since Alexander the Great.",
+      "releaseInfo": "1975",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0371735",
+      "type": "movie",
+      "name": "Hungama",
+      "poster": "https://images.metahub.space/poster/small/tt0371735/img",
+      "background": "https://images.metahub.space/background/medium/tt0371735/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0371735/img",
+      "description": "The story of a bunch of misfits whose misconception about each others backgrounds end up in a series of chaotic, yet comic outcomes.",
+      "releaseInfo": "2003",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0150433",
+      "id": "tt18951176",
       "type": "movie",
-      "name": "Earth",
-      "poster": "https://images.metahub.space/poster/small/tt0150433/img",
-      "background": "https://images.metahub.space/background/medium/tt0150433/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0150433/img",
-      "description": "It's 1947 and the borderlines between India and Pakistan are being drawn. A young girl witnesses tragedy as her ayah (nanny) is caught between the love of two men and the rising tide of political and religious violence.",
-      "releaseInfo": "1998",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt3682448",
-      "type": "movie",
-      "name": "Bridge of Spies",
-      "poster": "https://images.metahub.space/poster/small/tt3682448/img",
-      "background": "https://images.metahub.space/background/medium/tt3682448/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3682448/img",
-      "description": "During the Cold War, an American lawyer is recruited to defend an arrested Soviet spy in court, and then help the CIA facilitate an exchange of the spy for the Soviet captured American U2 spy plane pilot, Francis Gary Powers.",
-      "releaseInfo": "2015",
+      "name": "Gulmohar",
+      "poster": "https://images.metahub.space/poster/small/tt18951176/img",
+      "background": "https://images.metahub.space/background/medium/tt18951176/img",
+      "logo": "https://images.metahub.space/logo/medium/tt18951176/img",
+      "description": "Follows the final four days of the Batra family living in their 31-year-old family home as they move to a new city.",
+      "releaseInfo": "2023",
       "imdbRating": "7.6"
     },
     {
@@ -405,17 +416,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt1841542",
-      "type": "movie",
-      "name": "Children's Party",
-      "poster": "https://images.metahub.space/poster/small/tt1841542/img",
-      "background": "https://images.metahub.space/background/medium/tt1841542/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1841542/img",
-      "description": "A gang of innocent but feisty kids who lead carefree lives in Chandan Nagar colony takes on the big bad world of politics when one of their friend's life is endangered.",
-      "releaseInfo": "2011",
-      "imdbRating": "7.5"
-    },
-    {
       "id": "tt0097958",
       "type": "movie",
       "name": "National Lampoon's Christmas Vacation",
@@ -427,58 +427,25 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt8385474",
+      "id": "tt6206564",
       "type": "movie",
-      "name": "A Dog's Journey",
-      "poster": "https://images.metahub.space/poster/small/tt8385474/img",
-      "background": "https://images.metahub.space/background/medium/tt8385474/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8385474/img",
-      "description": "A dog finds the meaning of his own existence through the lives of the humans he meets.",
-      "releaseInfo": "2019",
+      "name": "Trapped",
+      "poster": "https://images.metahub.space/poster/small/tt6206564/img",
+      "background": "https://images.metahub.space/background/medium/tt6206564/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6206564/img",
+      "description": "A man struggles to survive after he unintentionally locks himself up in a high rise devoid of food, water and electricity.",
+      "releaseInfo": "2016",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt6067752",
+      "id": "tt22543326",
       "type": "movie",
-      "name": "Lucifer",
-      "poster": "https://images.metahub.space/poster/small/tt6067752/img",
-      "background": "https://images.metahub.space/background/medium/tt6067752/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6067752/img",
-      "description": "A political Godfather dies and a lot of thieves dressed up as politicians took over the rule. Question arises regarding the successor of the God, unfolding few names, along with the God's most beloved angel, Lucifer.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0449951",
-      "type": "movie",
-      "name": "Ghajini",
-      "poster": "https://images.metahub.space/poster/small/tt0449951/img",
-      "background": "https://images.metahub.space/background/medium/tt0449951/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0449951/img",
-      "description": "Sanjay Ramaswamy, who is suffering from short-term memory loss, sets out on a quest to find and eliminate the people responsible for his ladylove Kalpana's murder.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0075669",
-      "type": "movie",
-      "name": "Amar Akbar Anthony",
-      "poster": "https://images.metahub.space/poster/small/tt0075669/img",
-      "background": "https://images.metahub.space/background/medium/tt0075669/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0075669/img",
-      "description": "Three brothers are separated and united after many years - one is brought up a Hindu, another a Muslim and the last (and most memorable) a Christian. Hilarity and adventure ensues.",
-      "releaseInfo": "1977",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0114234",
-      "type": "movie",
-      "name": "Rangeela",
-      "poster": "https://images.metahub.space/poster/small/tt0114234/img",
-      "background": "https://images.metahub.space/background/medium/tt0114234/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0114234/img",
-      "description": "A middle-class young woman who dreams of Bollywood fame is caught in a love triangle between her childhood friend and a famous actor.",
-      "releaseInfo": "1995",
+      "name": "Maaveeran",
+      "poster": "https://images.metahub.space/poster/small/tt22543326/img",
+      "background": "https://images.metahub.space/background/medium/tt22543326/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22543326/img",
+      "description": "A cowardly cartoonist starts being 'controlled' by a cartoon action figure, and takes on a corrupt politician.",
+      "releaseInfo": "2023",
       "imdbRating": "7.4"
     },
     {
@@ -526,6 +493,17 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt2980648",
+      "type": "movie",
+      "name": "The Hundred-Foot Journey",
+      "poster": "https://images.metahub.space/poster/small/tt2980648/img",
+      "background": "https://images.metahub.space/background/medium/tt2980648/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2980648/img",
+      "description": "The Kadam family leaves India for France where they open a restaurant directly across the road from Madame Mallory's Michelin-starred eatery.",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt0120903",
       "type": "movie",
       "name": "X-Men",
@@ -546,6 +524,28 @@
       "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
       "releaseInfo": "1984",
       "imdbRating": "7.3"
+    },
+    {
+      "id": "tt44090550",
+      "type": "movie",
+      "name": "Prem Keetanu",
+      "poster": "https://live.metahub.space/poster/small/tt44090550/img",
+      "background": "https://live.metahub.space/background/medium/tt44090550/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44090550/img",
+      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0099423",
+      "type": "movie",
+      "name": "Die Hard 2",
+      "poster": "https://images.metahub.space/poster/small/tt0099423/img",
+      "background": "https://images.metahub.space/background/medium/tt0099423/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0099423/img",
+      "description": "One year after the Nakatomi Plaza incident, John McClane faces off against terrorists who seize control of Washington Dulles Airport's systems on Christmas Eve, endangering multiple incoming flights, including one carrying his wif...",
+      "releaseInfo": "1990",
+      "imdbRating": "7.2"
     }
   ]
 }
