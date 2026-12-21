@@ -21,16 +21,6 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt40855841",
-      "type": "movie",
-      "name": "Nayyi Navelli",
-      "poster": "https://images.metahub.space/poster/medium/tt40855841/img",
-      "background": "https://images.metahub.space/background/medium/tt40855841/img",
-      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
-      "releaseInfo": 2026,
-      "imdbRating": 5
-    },
-    {
       "id": "tt10886166",
       "type": "movie",
       "name": "365 dni",
@@ -51,6 +41,16 @@
       "imdbRating": 7.5
     },
     {
+      "id": "tt40855841",
+      "type": "movie",
+      "name": "Nayyi Navelli",
+      "poster": "https://images.metahub.space/poster/medium/tt40855841/img",
+      "background": "https://images.metahub.space/background/medium/tt40855841/img",
+      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
+      "releaseInfo": 2026,
+      "imdbRating": 5
+    },
+    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Dune",
@@ -59,36 +59,6 @@
       "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
       "releaseInfo": 2021,
       "imdbRating": 8
-    },
-    {
-      "id": "tt28773062",
-      "type": "movie",
-      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
-      "poster": "https://images.metahub.space/poster/medium/tt28773062/img",
-      "background": "https://images.metahub.space/background/medium/tt28773062/img",
-      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "name": "Drishyam: The Conclusion",
-      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
-      "background": "https://images.metahub.space/background/medium/tt27050858/img",
-      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-      "releaseInfo": 1984,
-      "imdbRating": 7.3
     },
     {
       "id": "tt31806773",
@@ -101,34 +71,24 @@
       "imdbRating": 6.6
     },
     {
-      "id": "tt33318732",
+      "id": "tt0097958",
       "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
-      "background": "https://images.metahub.space/background/medium/tt33318732/img",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.6
+      "name": "National Lampoon's Christmas Vacation",
+      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "background": "https://images.metahub.space/background/medium/tt0097958/img",
+      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "releaseInfo": 1989,
+      "imdbRating": 7.5
     },
     {
-      "id": "tt39131708",
+      "id": "tt38354266",
       "type": "movie",
-      "name": "Itllu Arjuna",
-      "poster": "https://images.metahub.space/poster/medium/tt39131708/img",
-      "background": "https://images.metahub.space/background/medium/tt39131708/img",
-      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "name": "Chor Nikal Ke Bhaga 2",
+      "poster": "https://images.metahub.space/poster/medium/tt38354266/img",
+      "background": "https://images.metahub.space/background/medium/tt38354266/img",
+      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "releaseInfo": 2026,
-      "imdbRating": 8.3
-    },
-    {
-      "id": "tt22084616",
-      "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-      "background": "https://images.metahub.space/background/medium/tt22084616/img",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.8
+      "imdbRating": 5.9
     },
     {
       "id": "tt15239678",
@@ -151,24 +111,34 @@
       "imdbRating": 6.9
     },
     {
-      "id": "tt38354266",
+      "id": "tt39131708",
       "type": "movie",
-      "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://images.metahub.space/poster/medium/tt38354266/img",
-      "background": "https://images.metahub.space/background/medium/tt38354266/img",
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "name": "Itllu Arjuna",
+      "poster": "https://images.metahub.space/poster/medium/tt39131708/img",
+      "background": "https://images.metahub.space/background/medium/tt39131708/img",
+      "description": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
       "releaseInfo": 2026,
-      "imdbRating": 5.9
+      "imdbRating": 8.3
     },
     {
-      "id": "tt44878818",
+      "id": "tt22084616",
       "type": "movie",
-      "name": "Bouma 2026",
-      "poster": "https://images.metahub.space/poster/medium/tt44878818/img",
-      "background": "https://images.metahub.space/background/medium/tt44878818/img",
-      "description": "Celine inherits Rose Villa and returns to learn she was Sunset, who survived a 1997 gathering where guests ate human flesh and then died from Datura fumes, and a present-day probe into missing women pulls her back toward the estate.",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+      "background": "https://images.metahub.space/background/medium/tt22084616/img",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "releaseInfo": 2026,
-      "imdbRating": 7
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "Drishyam: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
+      "background": "https://images.metahub.space/background/medium/tt27050858/img",
+      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
     },
     {
       "id": "tt37501891",
@@ -181,134 +151,24 @@
       "imdbRating": 6.9
     },
     {
-      "id": "tt34339725",
+      "id": "tt28773062",
       "type": "movie",
-      "name": "Mirzapur: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
-      "background": "https://images.metahub.space/background/medium/tt34339725/img",
-      "description": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "The Odyssey",
-      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
-      "background": "https://images.metahub.space/background/medium/tt33764258/img",
-      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.3
-    },
-    {
-      "id": "tt22890246",
-      "type": "movie",
-      "name": "How to Have Sex",
-      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
-      "background": "https://images.metahub.space/background/medium/tt22890246/img",
-      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt2709692",
-      "type": "movie",
-      "name": "The Grinch",
-      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
-      "background": "https://images.metahub.space/background/medium/tt2709692/img",
-      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-      "releaseInfo": 2018,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt4154796",
-      "type": "movie",
-      "name": "Avengers: Endgame",
-      "poster": "https://images.metahub.space/poster/medium/tt4154796/img",
-      "background": "https://images.metahub.space/background/medium/tt4154796/img",
-      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
-      "releaseInfo": 2019,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt0497465",
-      "type": "movie",
-      "name": "Vicky Cristina Barcelona",
-      "poster": "https://images.metahub.space/poster/medium/tt0497465/img",
-      "background": "https://images.metahub.space/background/medium/tt0497465/img",
-      "description": "Two girlfriends on a summer holiday in Spain become enamored with the same painter, unaware that his ex-wife, with whom he has a tempestuous relationship, is about to re-enter the picture.",
-      "releaseInfo": 2008,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt37593192",
-      "type": "movie",
-      "name": "Bad Day",
-      "poster": "https://images.metahub.space/poster/medium/tt37593192/img",
-      "background": "https://images.metahub.space/background/medium/tt37593192/img",
-      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.7
-    },
-    {
-      "id": "tt31723358",
-      "type": "movie",
-      "name": "Tell Me What You Want",
-      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
-      "background": "https://images.metahub.space/background/medium/tt31723358/img",
-      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
-      "releaseInfo": 2024,
-      "imdbRating": 4.1
-    },
-    {
-      "id": "tt30332302",
-      "type": "movie",
-      "name": "Kill Me Again",
-      "poster": "https://images.metahub.space/poster/medium/tt30332302/img",
-      "background": "https://images.metahub.space/background/medium/tt30332302/img",
-      "description": "Charlie, a notorious serial killer known as the Midnight Mangler finds himself trapped, reliving the same violent night over and over. Initially embracing his grisly urges, Charlie soon becomes desperate to escape the endless nightmare.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.7
-    },
-    {
-      "id": "tt10676052",
-      "type": "movie",
-      "name": "The Fantastic 4: First Steps",
-      "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
-      "background": "https://images.metahub.space/background/medium/tt10676052/img",
-      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.8
-    },
-    {
-      "id": "tt51000136",
-      "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://images.metahub.space/poster/medium/tt51000136/img",
-      "background": "https://images.metahub.space/background/medium/tt51000136/img",
-      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+      "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "poster": "https://images.metahub.space/poster/medium/tt28773062/img",
+      "background": "https://images.metahub.space/background/medium/tt28773062/img",
+      "description": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
       "releaseInfo": 2026,
       "imdbRating": 7.8
     },
     {
-      "id": "tt7888964",
+      "id": "tt33318732",
       "type": "movie",
-      "name": "Nobody",
-      "poster": "https://images.metahub.space/poster/medium/tt7888964/img",
-      "background": "https://images.metahub.space/background/medium/tt7888964/img",
-      "description": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor — a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt0073341",
-      "type": "movie",
-      "name": "The Man Who Would Be King",
-      "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
-      "background": "https://images.metahub.space/background/medium/tt0073341/img",
-      "description": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
-      "releaseInfo": 1975,
-      "imdbRating": 7.7
+      "name": "Jailer 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
+      "background": "https://images.metahub.space/background/medium/tt33318732/img",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.6
     },
     {
       "id": "tt12003946",
@@ -321,64 +181,24 @@
       "imdbRating": 6.7
     },
     {
-      "id": "tt0120903",
+      "id": "tt4729430",
       "type": "movie",
-      "name": "X-Men",
-      "poster": "https://images.metahub.space/poster/medium/tt0120903/img",
-      "background": "https://images.metahub.space/background/medium/tt0120903/img",
-      "description": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
-      "releaseInfo": 2000,
-      "imdbRating": 7.3
+      "name": "Klaus",
+      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+      "background": "https://images.metahub.space/background/medium/tt4729430/img",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "releaseInfo": 2019,
+      "imdbRating": 8.2
     },
     {
-      "id": "tt11540284",
+      "id": "tt51000136",
       "type": "movie",
-      "name": "8-Bit Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
-      "background": "https://images.metahub.space/background/medium/tt11540284/img",
-      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
-      "releaseInfo": 2021,
-      "imdbRating": 6.7
-    },
-    {
-      "id": "tt0033045",
-      "type": "movie",
-      "name": "The Shop Around the Corner",
-      "poster": "https://images.metahub.space/poster/medium/tt0033045/img",
-      "background": "https://images.metahub.space/background/medium/tt0033045/img",
-      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
-      "releaseInfo": 1940,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt15791034",
-      "type": "movie",
-      "name": "Barbarian",
-      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
-      "background": "https://images.metahub.space/background/medium/tt15791034/img",
-      "description": "In town for a job interview, a young woman arrives at her Airbnb late at night only to find that it has been mistakenly double-booked and a strange man is already staying there. Against her better judgement, she decides to stay the night anyway.",
-      "releaseInfo": 2022,
-      "imdbRating": 7
-    },
-    {
-      "id": "tt43738410",
-      "type": "movie",
-      "name": "Donga Naa Koduku",
-      "poster": "https://images.metahub.space/poster/medium/tt43738410/img",
-      "background": "https://images.metahub.space/background/medium/tt43738410/img",
-      "description": "A young man with a compulsive stealing habit brings trouble upon his family, who must deal with the consequences of his actions.",
+      "name": "The Chosen: The Three Kings",
+      "poster": "https://images.metahub.space/poster/medium/tt51000136/img",
+      "background": "https://images.metahub.space/background/medium/tt51000136/img",
+      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
       "releaseInfo": 2026,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt41944664",
-      "type": "movie",
-      "name": "Secret of Kalinga",
-      "poster": "https://images.metahub.space/poster/medium/tt41944664/img",
-      "background": "https://images.metahub.space/background/medium/tt41944664/img",
-      "description": "A college sits on ancient Kalinga kingdom land. Behind it, a forest well holds a princess's spirit, imprisoned centuries ago. Students accidentally break the seal on New Year's Eve, triggering comedic chaos.",
-      "releaseInfo": 2026,
-      "imdbRating": 4.3
+      "imdbRating": 7.8
     },
     {
       "id": "tt18270542",
@@ -391,14 +211,84 @@
       "imdbRating": 7.5
     },
     {
-      "id": "tt28996126",
+      "id": "tt4154796",
       "type": "movie",
-      "name": "Nobody 2",
-      "poster": "https://images.metahub.space/poster/medium/tt28996126/img",
-      "background": "https://images.metahub.space/background/medium/tt28996126/img",
-      "description": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss.",
-      "releaseInfo": 2025,
-      "imdbRating": 6.3
+      "name": "Avengers: Endgame",
+      "poster": "https://images.metahub.space/poster/medium/tt4154796/img",
+      "background": "https://images.metahub.space/background/medium/tt4154796/img",
+      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+      "releaseInfo": 2019,
+      "imdbRating": 8.4
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+      "background": "https://images.metahub.space/background/medium/tt33764258/img",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.3
+    },
+    {
+      "id": "tt34339725",
+      "type": "movie",
+      "name": "Mirzapur: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt34339725/img",
+      "background": "https://images.metahub.space/background/medium/tt34339725/img",
+      "description": "Akhandanand Tripathi sits on the throne of Mirzapur. Munna Tripathi is heir apparent. Rati Shankar Shukla is the rival from Jaunpur. And, Guddu and Bablu are the two brothers who came like a tornado and changed things irreversibly. And now comes a new claimant in town. Babban Babua, from the desert of Jaisalmer. A ruthless man who is power hungry.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt15791034",
+      "type": "movie",
+      "name": "Barbarian",
+      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
+      "background": "https://images.metahub.space/background/medium/tt15791034/img",
+      "description": "In town for a job interview, a young woman arrives at her Airbnb late at night only to find that it has been mistakenly double-booked and a strange man is already staying there. Against her better judgement, she decides to stay the night anyway.",
+      "releaseInfo": 2022,
+      "imdbRating": 7
+    },
+    {
+      "id": "tt0073341",
+      "type": "movie",
+      "name": "The Man Who Would Be King",
+      "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
+      "background": "https://images.metahub.space/background/medium/tt0073341/img",
+      "description": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+      "releaseInfo": 1975,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
+      "background": "https://images.metahub.space/background/medium/tt0371746/img",
+      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "releaseInfo": 2008,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt0099423",
+      "type": "movie",
+      "name": "Die Hard 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0099423/img",
+      "background": "https://images.metahub.space/background/medium/tt0099423/img",
+      "description": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
+      "releaseInfo": 1990,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt22297828",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga",
+      "poster": "https://images.metahub.space/poster/medium/tt22297828/img",
+      "background": "https://images.metahub.space/background/medium/tt22297828/img",
+      "description": "A flight attendant and her boyfriend must steal a cache of diamonds to clear an old debt — but the plan spins into a mayhem when the plane gets hijacked.",
+      "releaseInfo": 2023,
+      "imdbRating": 7.2
     },
     {
       "id": "tt0399146",
@@ -411,34 +301,54 @@
       "imdbRating": 7.4
     },
     {
-      "id": "tt20969586",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "Thunderbolts*",
-      "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
-      "background": "https://images.metahub.space/background/medium/tt20969586/img",
-      "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "background": "https://images.metahub.space/background/medium/tt0087363/img",
+      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
+      "releaseInfo": 1984,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt22890246",
+      "type": "movie",
+      "name": "How to Have Sex",
+      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
+      "background": "https://images.metahub.space/background/medium/tt22890246/img",
+      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
+      "releaseInfo": 2023,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt41944664",
+      "type": "movie",
+      "name": "Secret of Kalinga",
+      "poster": "https://images.metahub.space/poster/medium/tt41944664/img",
+      "background": "https://images.metahub.space/background/medium/tt41944664/img",
+      "description": "A college sits on ancient Kalinga kingdom land. Behind it, a forest well holds a princess's spirit, imprisoned centuries ago. Students accidentally break the seal on New Year's Eve, triggering comedic chaos.",
+      "releaseInfo": 2026,
+      "imdbRating": 4.3
+    },
+    {
+      "id": "tt10676052",
+      "type": "movie",
+      "name": "The Fantastic 4: First Steps",
+      "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
+      "background": "https://images.metahub.space/background/medium/tt10676052/img",
+      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
       "releaseInfo": 2025,
-      "imdbRating": 7.1
+      "imdbRating": 6.8
     },
     {
-      "id": "tt7526136",
+      "id": "tt0059026",
       "type": "movie",
-      "name": "Heart of the Beast",
-      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
-      "background": "https://images.metahub.space/background/medium/tt7526136/img",
-      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
-      "releaseInfo": 2026,
-      "imdbRating": 7
-    },
-    {
-      "id": "tt43738544",
-      "type": "movie",
-      "name": "Maya Lady",
-      "poster": "https://images.metahub.space/poster/medium/tt43738544/img",
-      "background": "https://images.metahub.space/background/medium/tt43738544/img",
-      "description": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
-      "releaseInfo": 2026,
-      "imdbRating": 9.2
+      "name": "A Charlie Brown Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0059026/img",
+      "background": "https://images.metahub.space/background/medium/tt0059026/img",
+      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas.",
+      "releaseInfo": 1965,
+      "imdbRating": 8.3
     },
     {
       "id": "tt32273171",
@@ -451,34 +361,74 @@
       "imdbRating": 6
     },
     {
-      "id": "tt4154756",
+      "id": "tt2347285",
       "type": "movie",
-      "name": "Avengers: Infinity War",
-      "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
-      "background": "https://images.metahub.space/background/medium/tt4154756/img",
-      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+      "name": "The Best Christmas Pageant Ever",
+      "poster": "https://images.metahub.space/poster/medium/tt2347285/img",
+      "background": "https://images.metahub.space/background/medium/tt2347285/img",
+      "description": "The Herdman kids are undeniably the worst kids in the history of the world. They lie, steal, cheat, bully and overall terrorize their small community. But this Christmas, they're taking over their local church Pageant – and they just might unwittingly teach a shocked little town the true meaning of Christmas.",
+      "releaseInfo": 2024,
+      "imdbRating": 6.8
+    },
+    {
+      "id": "tt11540284",
+      "type": "movie",
+      "name": "8-Bit Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
+      "background": "https://images.metahub.space/background/medium/tt11540284/img",
+      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
+      "releaseInfo": 2021,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt43738544",
+      "type": "movie",
+      "name": "Maya Lady",
+      "poster": "https://images.metahub.space/poster/medium/tt43738544/img",
+      "background": "https://images.metahub.space/background/medium/tt43738544/img",
+      "description": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+      "releaseInfo": 2026,
+      "imdbRating": 9.2
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
+      "background": "https://images.metahub.space/background/medium/tt7784604/img",
+      "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
       "releaseInfo": 2018,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt5657846",
-      "type": "movie",
-      "name": "Daddy's Home 2",
-      "poster": "https://images.metahub.space/poster/medium/tt5657846/img",
-      "background": "https://images.metahub.space/background/medium/tt5657846/img",
-      "description": "Father and stepfather Dusty and Brad join forces to make Christmastime perfect for the children. Their newfound partnership soon gets put to the test when Dusty's old-school, macho dad and Brad's gentle father arrive to turn the holiday upside down. After a sudden change in plans, the four men decide to take the kids to a luxury resort for a fun-filled getaway that turns into a hilarious and chaotic adventure.",
-      "releaseInfo": 2017,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt0120655",
-      "type": "movie",
-      "name": "Dogma",
-      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
-      "background": "https://images.metahub.space/background/medium/tt0120655/img",
-      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
-      "releaseInfo": 1999,
       "imdbRating": 7.3
+    },
+    {
+      "id": "tt31723358",
+      "type": "movie",
+      "name": "Tell Me What You Want",
+      "poster": "https://images.metahub.space/poster/medium/tt31723358/img",
+      "background": "https://images.metahub.space/background/medium/tt31723358/img",
+      "description": "After his father's death, Eric Zimmerman travels to Spain to oversee his company's branches. In Madrid, he falls for Judith and engage in an intense, erotic relationship full of exploration. However, Eric fears his secret may end their affair.",
+      "releaseInfo": 2024,
+      "imdbRating": 4.1
+    },
+    {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://images.metahub.space/poster/medium/tt35434009/img",
+      "background": "https://images.metahub.space/background/medium/tt35434009/img",
+      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+      "background": "https://images.metahub.space/background/medium/tt20969586/img",
+      "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.1
     },
     {
       "id": "tt0107688",
@@ -491,14 +441,64 @@
       "imdbRating": 7.9
     },
     {
-      "id": "tt0097958",
+      "id": "tt30332302",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
-      "releaseInfo": 1989,
-      "imdbRating": 7.5
+      "name": "Kill Me Again",
+      "poster": "https://images.metahub.space/poster/medium/tt30332302/img",
+      "background": "https://images.metahub.space/background/medium/tt30332302/img",
+      "description": "Charlie, a notorious serial killer known as the Midnight Mangler finds himself trapped, reliving the same violent night over and over. Initially embracing his grisly urges, Charlie soon becomes desperate to escape the endless nightmare.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.7
+    },
+    {
+      "id": "tt6166392",
+      "type": "movie",
+      "name": "Wonka",
+      "poster": "https://images.metahub.space/poster/medium/tt6166392/img",
+      "background": "https://images.metahub.space/background/medium/tt6166392/img",
+      "description": "Willy Wonka – chock-full of ideas and determined to change the world one delectable bite at a time – is proof that the best things in life begin with a dream, and if you’re lucky enough to meet Willy Wonka, anything is possible.",
+      "releaseInfo": 2023,
+      "imdbRating": 6.9
+    },
+    {
+      "id": "tt3525168",
+      "type": "movie",
+      "name": "Dead in a Week (Or Your Money Back)",
+      "poster": "https://images.metahub.space/poster/medium/tt3525168/img",
+      "background": "https://images.metahub.space/background/medium/tt3525168/img",
+      "description": "William has failed to kill himself so many times that he outsources his suicide to aging assassin Leslie. But with the contract signed and death assured within a week (or his money back), William suddenly discovers reasons to live... However Leslie is under pressure from his boss to make sure the contract is completed.",
+      "releaseInfo": 2018,
+      "imdbRating": 6.3
+    },
+    {
+      "id": "tt5052448",
+      "type": "movie",
+      "name": "Get Out",
+      "poster": "https://images.metahub.space/poster/medium/tt5052448/img",
+      "background": "https://images.metahub.space/background/medium/tt5052448/img",
+      "description": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined.",
+      "releaseInfo": 2017,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt0095031",
+      "type": "movie",
+      "name": "Dirty Rotten Scoundrels",
+      "poster": "https://images.metahub.space/poster/medium/tt0095031/img",
+      "background": "https://images.metahub.space/background/medium/tt0095031/img",
+      "description": "Con artist Lawrence Jamieson is a longtime resident of a luxurious coastal resort, where he enjoys the lavish fruits of his deceptions -- that is, until a competitor, Freddy Benson, shows up. When the new guy's lowbrow tactics impinge on his own sophisticated work and believing him to be the infamous conman 'The Jackal', Lawrence resolves to get rid of him. Confident of his own duplicitous talents, he challenges Freddy to a winner-takes-all competition: whoever swindles their latest mark, American heiress Janet Colgate, out of $50,000 first can stay, while the other must leave town.",
+      "releaseInfo": 1988,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Secrets",
+      "poster": "https://images.metahub.space/poster/medium/tt39370903/img",
+      "background": "https://images.metahub.space/background/medium/tt39370903/img",
+      "description": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.1
     }
   ]
 }
