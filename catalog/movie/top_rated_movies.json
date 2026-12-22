@@ -1,17 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39131708",
-      "type": "movie",
-      "name": "Itllu Arjuna",
-      "poster": "https://live.metahub.space/poster/small/tt39131708/img",
-      "background": "https://live.metahub.space/background/medium/tt39131708/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39131708/img",
-      "description": "A mute man with exceptional skills falls in love, proving that true feelings do not always need words.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.7"
-    },
-    {
       "id": "tt35434009",
       "type": "movie",
       "name": "Delivery Boy",
@@ -31,6 +20,39 @@
       "imdbRating": "9.2"
     },
     {
+      "id": "tt27051027",
+      "type": "movie",
+      "name": "Love Li",
+      "poster": "https://images.metahub.space/poster/small/tt27051027/img",
+      "background": "https://images.metahub.space/background/medium/tt27051027/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27051027/img",
+      "description": "Follows an Orphan who later becomes a gangster when he grows up",
+      "releaseInfo": "2024",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt0105575",
+      "type": "movie",
+      "name": "Thevar Magan",
+      "poster": "https://images.metahub.space/poster/small/tt0105575/img",
+      "background": "https://images.metahub.space/background/medium/tt0105575/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0105575/img",
+      "description": "The urbane son of a village chieftain struggles between his personal aspirations and those of his family.",
+      "releaseInfo": "1992",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0230597",
+      "type": "movie",
+      "name": "Oru Vadakkan Veeragatha",
+      "poster": "https://live.metahub.space/poster/small/tt0230597/img",
+      "background": "https://live.metahub.space/background/medium/tt0230597/img",
+      "logo": "https://live.metahub.space/logo/medium/tt0230597/img",
+      "description": "Chanthu, a poor orphan and Aromal are cousins and belong to the Chekavar clan, a warrior clan who hire themselves out as duellers to settle disputes among the rich and powerful. Aromal, jealous of the much more talented Chanthu, makes life miserable for him and Chanthu decides to leave and live with Aringodar, a rival chekavan, as his pupil. When the two sons of a local landlord have a property dispute and decide to hire Aromal and Aringodar to duel it out, Chanthu has to decide where his loyalty lies - with the family of the uncle who brought him up or with Aringodar who provided him with sanctuary.",
+      "releaseInfo": "1989",
+      "imdbRating": "8.7"
+    },
+    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -39,7 +61,7 @@
       "logo": "https://live.metahub.space/logo/medium/tt34515768/img",
       "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "releaseInfo": "2026",
-      "imdbRating": "8.7"
+      "imdbRating": "8.5"
     },
     {
       "id": "tt4154796",
@@ -75,6 +97,17 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/small/tt9900782/img",
+      "background": "https://images.metahub.space/background/medium/tt9900782/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9900782/img",
+      "description": "Dilli, an ex-convict, endeavours to meet his daughter for the first time after leaving prison. However, his attempts are interrupted due to a drug raid planned by Inspector Bejoy.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt0059026",
       "type": "movie",
       "name": "A Charlie Brown Christmas",
@@ -84,72 +117,6 @@
       "description": "Repelled by the commercialism he sees around him, Charlie Brown tries to find the true meaning of Christmas.",
       "releaseInfo": "1965",
       "imdbRating": "8.4"
-    },
-    {
-      "id": "tt0215517",
-      "type": "movie",
-      "name": "Angoor",
-      "poster": "https://images.metahub.space/poster/small/tt0215517/img",
-      "background": "https://images.metahub.space/background/medium/tt0215517/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0215517/img",
-      "description": "Based on Shakespeare's 'A Comedy of Errors', this is a story of identical twins (2 pairs) and mistaken identities.",
-      "releaseInfo": "1982",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt21626284",
-      "type": "movie",
-      "name": "Lost Ladies",
-      "poster": "https://images.metahub.space/poster/small/tt21626284/img",
-      "background": "https://images.metahub.space/background/medium/tt21626284/img",
-      "logo": "https://images.metahub.space/logo/medium/tt21626284/img",
-      "description": "The misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments.",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt5312232",
-      "type": "movie",
-      "name": "Sairat",
-      "poster": "https://images.metahub.space/poster/small/tt5312232/img",
-      "background": "https://images.metahub.space/background/medium/tt5312232/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5312232/img",
-      "description": "In interior Maharashtra, a fisherman's son and a local politician's daughter fall in love against the restrictions of caste hierarchy.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt1517561",
-      "type": "movie",
-      "name": "Thulladha Manamum Thullum",
-      "poster": "https://images.metahub.space/poster/small/tt1517561/img",
-      "background": "https://images.metahub.space/background/medium/tt1517561/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1517561/img",
-      "description": "Kutty is a good-hearted soul, but unfortunate incidents tend to portray his ruffian side whenever he encounters the girl he loves. A bizarre incident brings them closer and yet keeps them apart.",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt8291224",
-      "type": "movie",
-      "name": "Uri: The Surgical Strike",
-      "poster": "https://images.metahub.space/poster/small/tt8291224/img",
-      "background": "https://images.metahub.space/background/medium/tt8291224/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8291224/img",
-      "description": "Major Vihaan Singh Shergill leads an elite Para Special Forces unit to execute a high stakes retaliatory strike across the border. He navigates personal grief and military bureaucracy to dismantle the infrastructure of a militant ...",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt6054758",
-      "type": "movie",
-      "name": "Kirik Party",
-      "poster": "https://images.metahub.space/poster/small/tt6054758/img",
-      "background": "https://images.metahub.space/background/medium/tt6054758/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6054758/img",
-      "description": "Kirik Party is the story of a gang of mischievous students, lead by the protagonist Karna (Rakshit Shetty), who has just joined an engineering college.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt4729430",
@@ -273,50 +240,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt1188996",
-      "type": "movie",
-      "name": "My Name Is Khan",
-      "poster": "https://images.metahub.space/poster/small/tt1188996/img",
-      "background": "https://images.metahub.space/background/medium/tt1188996/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1188996/img",
-      "description": "Rizwan Khan is a Muslim immigrant to the US with Asperger's syndrome. After his family falls apart in the aftermath of 9/11, he begins an epic quest across the country to speak to the President of the United States and clear his n...",
-      "releaseInfo": "2010",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt2924472",
-      "type": "movie",
-      "name": "Mumbai Police",
-      "poster": "https://images.metahub.space/poster/small/tt2924472/img",
-      "background": "https://images.metahub.space/background/medium/tt2924472/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2924472/img",
-      "description": "ACP Antony is the only one who knows the truth behind ACP Aaryan's murder. Antony meets with an accident, losing his memory and is unable to reveal the killer. He is forced to investigate the murder again hoping that he remembers ...",
-      "releaseInfo": "2013",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt2181931",
-      "type": "movie",
-      "name": "English Vinglish",
-      "poster": "https://images.metahub.space/poster/small/tt2181931/img",
-      "background": "https://images.metahub.space/background/medium/tt2181931/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2181931/img",
-      "description": "A quiet, sweet tempered housewife endures small slights from her well-educated husband and daughter every day because of her inability to speak and understand English.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0373856",
-      "type": "movie",
-      "name": "Gangaajal",
-      "poster": "https://images.metahub.space/poster/small/tt0373856/img",
-      "background": "https://images.metahub.space/background/medium/tt0373856/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0373856/img",
-      "description": "An IPS officer motivates and leads a dysfunctional, corrupt police force of Tezpur to fight against the corrupt politician.",
-      "releaseInfo": "2003",
-      "imdbRating": "7.8"
-    },
-    {
       "id": "tt0099785",
       "type": "movie",
       "name": "Home Alone",
@@ -361,6 +284,28 @@
       "imdbRating": "7.8"
     },
     {
+      "id": "tt32495687",
+      "type": "movie",
+      "name": "Sookshma Darshini",
+      "poster": "https://images.metahub.space/poster/small/tt32495687/img",
+      "background": "https://images.metahub.space/background/medium/tt32495687/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32495687/img",
+      "description": "Manuel returns with his mother to their former home in a middle-class neighbourhood. Suspicious of his intentions, Priyadarshini and her friends begin gathering clues, convinced he may be hiding something sinister.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt1070874",
+      "type": "movie",
+      "name": "The Trial of the Chicago 7",
+      "poster": "https://images.metahub.space/poster/small/tt1070874/img",
+      "background": "https://images.metahub.space/background/medium/tt1070874/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1070874/img",
+      "description": "The story of 7 people on trial stemming from various charges surrounding the uprising at the 1968 Democratic National Convention in Chicago, Illinois.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt0093389",
       "type": "movie",
       "name": "The Last Emperor",
@@ -383,26 +328,15 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0371735",
+      "id": "tt0099652",
       "type": "movie",
-      "name": "Hungama",
-      "poster": "https://images.metahub.space/poster/small/tt0371735/img",
-      "background": "https://images.metahub.space/background/medium/tt0371735/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0371735/img",
-      "description": "The story of a bunch of misfits whose misconception about each others backgrounds end up in a series of chaotic, yet comic outcomes.",
-      "releaseInfo": "2003",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt18951176",
-      "type": "movie",
-      "name": "Gulmohar",
-      "poster": "https://images.metahub.space/poster/small/tt18951176/img",
-      "background": "https://images.metahub.space/background/medium/tt18951176/img",
-      "logo": "https://images.metahub.space/logo/medium/tt18951176/img",
-      "description": "Follows the final four days of the Batra family living in their 31-year-old family home as they move to a new city.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6"
+      "name": "Ghayal",
+      "poster": "https://images.metahub.space/poster/small/tt0099652/img",
+      "background": "https://images.metahub.space/background/medium/tt0099652/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0099652/img",
+      "description": "A fiery young boxer's world shatters when his brother is murdered by a ruthless industrialist. Framed for the crime, the wounded fighter breaks free to unleash raw revenge.",
+      "releaseInfo": "1990",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt0112864",
@@ -427,25 +361,36 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt6206564",
+      "id": "tt19712072",
       "type": "movie",
-      "name": "Trapped",
-      "poster": "https://images.metahub.space/poster/small/tt6206564/img",
-      "background": "https://images.metahub.space/background/medium/tt6206564/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6206564/img",
-      "description": "A man struggles to survive after he unintentionally locks himself up in a high rise devoid of food, water and electricity.",
-      "releaseInfo": "2016",
+      "name": "Chengiz",
+      "poster": "https://live.metahub.space/poster/small/tt19712072/img",
+      "background": "https://live.metahub.space/background/medium/tt19712072/img",
+      "logo": "https://live.metahub.space/logo/medium/tt19712072/img",
+      "description": "The movie revolves around Chengiz, an underworld mafia from the 1970s to the mid-90s that ruled the streets of Calcutta.",
+      "releaseInfo": "2023",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt22543326",
+      "id": "tt0248126",
       "type": "movie",
-      "name": "Maaveeran",
-      "poster": "https://images.metahub.space/poster/small/tt22543326/img",
-      "background": "https://images.metahub.space/background/medium/tt22543326/img",
-      "logo": "https://images.metahub.space/logo/medium/tt22543326/img",
-      "description": "A cowardly cartoonist starts being 'controlled' by a cartoon action figure, and takes on a corrupt politician.",
-      "releaseInfo": "2023",
+      "name": "Kabhi Khushi Kabhie Gham...",
+      "poster": "https://images.metahub.space/poster/small/tt0248126/img",
+      "background": "https://images.metahub.space/background/medium/tt0248126/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0248126/img",
+      "description": "After marrying a poor woman, rich Rahul is disowned by his father and moves to London to build a new life. Years later, his now-grown younger brother Rohan embarks on a mission to bring Rahul back home and reunite the family.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1274295",
+      "type": "movie",
+      "name": "Kaminey",
+      "poster": "https://images.metahub.space/poster/small/tt1274295/img",
+      "background": "https://images.metahub.space/background/medium/tt1274295/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1274295/img",
+      "description": "The desperate lives of two estranged twin brothers converge over missing drugs, politics, racial prejudice, corrupt cops and an unplanned pregnancy.",
+      "releaseInfo": "2009",
       "imdbRating": "7.4"
     },
     {
@@ -471,15 +416,15 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt37501891",
+      "id": "tt44090550",
       "type": "movie",
-      "name": "ENE Repeat",
-      "poster": "https://live.metahub.space/poster/small/tt37501891/img",
-      "background": "https://live.metahub.space/background/medium/tt37501891/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37501891/img",
-      "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+      "name": "Prem Keetanu",
+      "poster": "https://live.metahub.space/poster/small/tt44090550/img",
+      "background": "https://live.metahub.space/background/medium/tt44090550/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44090550/img",
+      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
       "releaseInfo": "2026",
-      "imdbRating": "7.3"
+      "imdbRating": "7.4"
     },
     {
       "id": "tt7784604",
@@ -490,17 +435,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt7784604/img",
       "description": "A grieving family is haunted by tragic and disturbing occurrences.",
       "releaseInfo": "2018",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt2980648",
-      "type": "movie",
-      "name": "The Hundred-Foot Journey",
-      "poster": "https://images.metahub.space/poster/small/tt2980648/img",
-      "background": "https://images.metahub.space/background/medium/tt2980648/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2980648/img",
-      "description": "The Kadam family leaves India for France where they open a restaurant directly across the road from Madame Mallory's Michelin-starred eatery.",
-      "releaseInfo": "2014",
       "imdbRating": "7.3"
     },
     {
@@ -526,14 +460,14 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt44090550",
+      "id": "tt14598754",
       "type": "movie",
-      "name": "Prem Keetanu",
-      "poster": "https://live.metahub.space/poster/small/tt44090550/img",
-      "background": "https://live.metahub.space/background/medium/tt44090550/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44090550/img",
-      "description": "A group of young men and their turbulent college life, where bad grades and hopelessness remain in the driver's seat. Even as they pursue love, friendship and aspirations, the film promises to capture the current generation's struggles and dreams in a light-hearted yet heartfelt manner.",
-      "releaseInfo": "2026",
+      "name": "Honsla Rakh",
+      "poster": "https://images.metahub.space/poster/small/tt14598754/img",
+      "background": "https://images.metahub.space/background/medium/tt14598754/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14598754/img",
+      "description": "A lovable, rooted, desi and punjabi young single father of a 7-year-old boy attempts to find love again.",
+      "releaseInfo": "2021",
       "imdbRating": "7.3"
     },
     {
@@ -545,6 +479,72 @@
       "logo": "https://images.metahub.space/logo/medium/tt0099423/img",
       "description": "One year after the Nakatomi Plaza incident, John McClane faces off against terrorists who seize control of Washington Dulles Airport's systems on Christmas Eve, endangering multiple incoming flights, including one carrying his wif...",
       "releaseInfo": "1990",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt37501891",
+      "type": "movie",
+      "name": "ENE Repeat",
+      "poster": "https://live.metahub.space/poster/small/tt37501891/img",
+      "background": "https://live.metahub.space/background/medium/tt37501891/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37501891/img",
+      "description": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt22297828",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga",
+      "poster": "https://images.metahub.space/poster/small/tt22297828/img",
+      "background": "https://images.metahub.space/background/medium/tt22297828/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22297828/img",
+      "description": "A flight attendant and her business partner on a mission to steal diamonds and free themselves from the clutches of a loan shark.At 40,000 feet in the air, the heist goes horribly wrong and turns into a hostage situation.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt8488126",
+      "type": "movie",
+      "name": "The Inventor: Out for Blood in Silicon Valley",
+      "poster": "https://images.metahub.space/poster/small/tt8488126/img",
+      "background": "https://images.metahub.space/background/medium/tt8488126/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8488126/img",
+      "description": "The story of Theranos, a multi-billion dollar tech company, its founder Elizabeth Holmes, the youngest self-made female billionaire, and the massive fraud that collapsed the company.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt8333978",
+      "type": "movie",
+      "name": "Maharshi",
+      "poster": "https://images.metahub.space/poster/small/tt8333978/img",
+      "background": "https://images.metahub.space/background/medium/tt8333978/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8333978/img",
+      "description": "A story about Rishi and his quest for success in different stages of life from being a US-based businessman to being a champion for the poor downtrodden farmers.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1446192",
+      "type": "movie",
+      "name": "Rise of the Guardians",
+      "poster": "https://images.metahub.space/poster/small/tt1446192/img",
+      "background": "https://images.metahub.space/background/medium/tt1446192/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1446192/img",
+      "description": "When the evil spirit Pitch launches an assault on Earth, the Immortal Guardians team up to protect the innocence of children all around the world.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "Vishwanath and Sons",
+      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
+      "background": "https://images.metahub.space/background/medium/tt35836025/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
+      "releaseInfo": "2026",
       "imdbRating": "7.2"
     }
   ]
