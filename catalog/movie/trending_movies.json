@@ -68,7 +68,7 @@
       "background": "https://images.metahub.space/background/medium/tt38354266/img",
       "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "releaseInfo": 2026,
-      "imdbRating": 5.9
+      "imdbRating": 7.8
     },
     {
       "id": "tt40855841",
@@ -108,7 +108,7 @@
       "background": "https://images.metahub.space/background/medium/tt37501891/img",
       "description": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
       "releaseInfo": 2026,
-      "imdbRating": 6.9
+      "imdbRating": 6.8
     },
     {
       "id": "tt2709692",
@@ -141,11 +141,11 @@
       "imdbRating": 7.5
     },
     {
-      "id": "tt37853455",
+      "id": "tt37887501",
       "type": "movie",
       "name": "One Night Only",
-      "poster": "https://images.metahub.space/poster/medium/tt37853455/img",
-      "background": "https://images.metahub.space/background/medium/tt37853455/img",
+      "poster": "https://images.metahub.space/poster/medium/tt37887501/img",
+      "background": "https://images.metahub.space/background/medium/tt37887501/img",
       "description": "Two New Yorkers search for love on the one night of the year when pre-marital sex is legal.",
       "releaseInfo": 2026,
       "imdbRating": 6
@@ -218,7 +218,7 @@
       "background": "https://images.metahub.space/background/medium/tt30827810/img",
       "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing her clothes and reselling them at a lower price, what they call \"fashion-forward philanthropy.\"",
       "releaseInfo": 2026,
-      "imdbRating": 6.5
+      "imdbRating": 6.6
     },
     {
       "id": "tt0497465",
@@ -351,6 +351,16 @@
       "imdbRating": 4.7
     },
     {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
+      "background": "https://images.metahub.space/background/medium/tt7784604/img",
+      "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
+      "releaseInfo": 2018,
+      "imdbRating": 7.3
+    },
+    {
       "id": "tt43738544",
       "type": "movie",
       "name": "Maya Lady",
@@ -401,16 +411,6 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt39370903",
-      "type": "movie",
-      "name": "Secrets",
-      "poster": "https://images.metahub.space/poster/medium/tt39370903/img",
-      "background": "https://images.metahub.space/background/medium/tt39370903/img",
-      "description": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.1
-    },
-    {
       "id": "tt0213847",
       "type": "movie",
       "name": "Malena",
@@ -419,16 +419,6 @@
       "description": "12-year-old Renato experiences three significant events on the same day: the beginning of the Second World War, getting a bike, and witnessing the arrival of the gorgeous Malèna. Through his eyes, we see the curse of beauty and loneliness of Malena, whose husband is presumed dead, and, through his soul, we see his love for her.",
       "releaseInfo": 2000,
       "imdbRating": 7.4
-    },
-    {
-      "id": "tt3563262",
-      "type": "movie",
-      "name": "Submergence",
-      "poster": "https://images.metahub.space/poster/medium/tt3563262/img",
-      "background": "https://images.metahub.space/background/medium/tt3563262/img",
-      "description": "While James More is held captive by terrorists in Somalia, thousands of miles away on the Greenland Sea, his lover Danny Flinders prepares to dive herself in a submersible into the deep bottom of the ocean, tormented by the memories of their brief encounter in France and her inability to know his whereabouts.",
-      "releaseInfo": 2018,
-      "imdbRating": 5.4
     },
     {
       "id": "tt0059026",
@@ -499,6 +489,16 @@
       "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
       "releaseInfo": 1999,
       "imdbRating": 7.3
+    },
+    {
+      "id": "tt11314148",
+      "type": "movie",
+      "name": "Shiddat",
+      "poster": "https://images.metahub.space/poster/medium/tt11314148/img",
+      "background": "https://images.metahub.space/background/medium/tt11314148/img",
+      "description": "Love-struck Jaggi can cross the seven seas for his dream girl, Kartika. Even if it means stopping her wedding as he doesn't want to be friend-zoned.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.6
     }
   ]
 }
