@@ -471,16 +471,6 @@
       "imdbRating": 5.2
     },
     {
-      "id": "tt10147644",
-      "type": "series",
-      "name": "The Innocent",
-      "poster": "https://images.metahub.space/poster/medium/tt10147644/img",
-      "background": "https://images.metahub.space/background/medium/tt10147644/img",
-      "description": "An accidental killing leads a man down a dark hole of intrigue and murder. Just as he finds love and freedom, one phone call brings back the nightmare.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.8
-    },
-    {
       "id": "tt6151526",
       "type": "series",
       "name": "The Rainmaker",
@@ -499,6 +489,16 @@
       "description": "A GEN Z girl uncovers her hidden dance talents and in the process experiences the true meaning of friendship, love, freedom and justice in a modern dance academy sharply divided by socio-economic class.",
       "releaseInfo": 2023,
       "imdbRating": 6.6
+    },
+    {
+      "id": "tt15295490",
+      "type": "series",
+      "name": "Campus Diaries",
+      "poster": "https://images.metahub.space/poster/medium/tt15295490/img",
+      "background": "https://images.metahub.space/background/medium/tt15295490/img",
+      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University. But this one is so-not-your-regular-college-drama because it goes beyond the routine frolic and friendship plots that quintessential youth dramas portray and tackles relevant yet lesser discussed issues like ragging, discrimination based on societal biases, one sided love stories, rampant drug abuse and toxic relationships that mould your personality and ready you to face the real world.",
+      "releaseInfo": 2022,
+      "imdbRating": 8.6
     }
   ]
 }

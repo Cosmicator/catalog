@@ -201,6 +201,16 @@
       "imdbRating": 7.9
     },
     {
+      "id": "tt38123579",
+      "type": "movie",
+      "name": "Sathyavan Savithiri",
+      "poster": "https://images.metahub.space/poster/medium/tt38123579/img",
+      "background": "https://images.metahub.space/background/medium/tt38123579/img",
+      "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.7
+    },
+    {
       "id": "tt0099423",
       "type": "movie",
       "name": "Die Hard 2",
@@ -341,26 +351,6 @@
       "imdbRating": 6
     },
     {
-      "id": "tt32304349",
-      "type": "movie",
-      "name": "The Carpenter's Son",
-      "poster": "https://images.metahub.space/poster/medium/tt32304349/img",
-      "background": "https://images.metahub.space/background/medium/tt32304349/img",
-      "description": "Family hiding in Roman Egypt. Son known as 'the Boy' doubts guardian 'the Carpenter', rebelling with mysterious powers. As he uses abilities, they face natural and divine horrors.",
-      "releaseInfo": 2025,
-      "imdbRating": 4.7
-    },
-    {
-      "id": "tt7784604",
-      "type": "movie",
-      "name": "Hereditary",
-      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
-      "background": "https://images.metahub.space/background/medium/tt7784604/img",
-      "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
-      "releaseInfo": 2018,
-      "imdbRating": 7.3
-    },
-    {
       "id": "tt43738544",
       "type": "movie",
       "name": "Maya Lady",
@@ -419,6 +409,26 @@
       "description": "12-year-old Renato experiences three significant events on the same day: the beginning of the Second World War, getting a bike, and witnessing the arrival of the gorgeous Malèna. Through his eyes, we see the curse of beauty and loneliness of Malena, whose husband is presumed dead, and, through his soul, we see his love for her.",
       "releaseInfo": 2000,
       "imdbRating": 7.4
+    },
+    {
+      "id": "tt3563262",
+      "type": "movie",
+      "name": "Submergence",
+      "poster": "https://images.metahub.space/poster/medium/tt3563262/img",
+      "background": "https://images.metahub.space/background/medium/tt3563262/img",
+      "description": "While James More is held captive by terrorists in Somalia, thousands of miles away on the Greenland Sea, his lover Danny Flinders prepares to dive herself in a submersible into the deep bottom of the ocean, tormented by the memories of their brief encounter in France and her inability to know his whereabouts.",
+      "releaseInfo": 2018,
+      "imdbRating": 5.4
+    },
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "background": "https://images.metahub.space/background/medium/tt1392190/img",
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
+      "releaseInfo": 2015,
+      "imdbRating": 8.1
     },
     {
       "id": "tt0059026",
@@ -489,16 +499,6 @@
       "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
       "releaseInfo": 1999,
       "imdbRating": 7.3
-    },
-    {
-      "id": "tt11314148",
-      "type": "movie",
-      "name": "Shiddat",
-      "poster": "https://images.metahub.space/poster/medium/tt11314148/img",
-      "background": "https://images.metahub.space/background/medium/tt11314148/img",
-      "description": "Love-struck Jaggi can cross the seven seas for his dream girl, Kartika. Even if it means stopping her wedding as he doesn't want to be friend-zoned.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.6
     }
   ]
 }
