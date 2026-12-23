@@ -301,16 +301,6 @@
       "imdbRating": 5.6
     },
     {
-      "id": "tt15477488",
-      "type": "series",
-      "name": "Farzi",
-      "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
-      "background": "https://images.metahub.space/background/medium/tt15477488/img",
-      "description": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
-      "releaseInfo": 2023,
-      "imdbRating": 8.3
-    },
-    {
       "id": "tt0758790",
       "type": "series",
       "name": "The Tudors",
@@ -491,14 +481,24 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt10147644",
+      "id": "tt35685457",
       "type": "series",
-      "name": "The Innocent",
-      "poster": "https://images.metahub.space/poster/medium/tt10147644/img",
-      "background": "https://images.metahub.space/background/medium/tt10147644/img",
-      "description": "An accidental killing leads a man down a dark hole of intrigue and murder. Just as he finds love and freedom, one phone call brings back the nightmare.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.8
+      "name": "Tantara",
+      "poster": "https://images.metahub.space/poster/medium/tt35685457/img",
+      "background": "https://images.metahub.space/background/medium/tt35685457/img",
+      "description": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt29625288",
+      "type": "series",
+      "name": "Akka",
+      "poster": "https://images.metahub.space/poster/medium/tt29625288/img",
+      "background": "https://images.metahub.space/background/medium/tt29625288/img",
+      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.2
     }
   ]
 }
