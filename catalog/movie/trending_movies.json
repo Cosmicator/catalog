@@ -21,6 +21,16 @@
       "imdbRating": 8.1
     },
     {
+      "id": "tt31806773",
+      "type": "movie",
+      "name": "Udta Teer",
+      "poster": "https://images.metahub.space/poster/medium/tt31806773/img",
+      "background": "https://images.metahub.space/background/medium/tt31806773/img",
+      "description": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.6
+    },
+    {
       "id": "tt10886166",
       "type": "movie",
       "name": "365 dni",
@@ -41,26 +51,6 @@
       "imdbRating": 8
     },
     {
-      "id": "tt31806773",
-      "type": "movie",
-      "name": "Udta Teer",
-      "poster": "https://images.metahub.space/poster/medium/tt31806773/img",
-      "background": "https://images.metahub.space/background/medium/tt31806773/img",
-      "description": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.6
-    },
-    {
-      "id": "tt38973703",
-      "type": "movie",
-      "name": "Proxies",
-      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
-      "background": "https://images.metahub.space/background/medium/tt38973703/img",
-      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.5
-    },
-    {
       "id": "tt38354266",
       "type": "movie",
       "name": "Chor Nikal Ke Bhaga 2",
@@ -69,56 +59,6 @@
       "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
       "releaseInfo": 2026,
       "imdbRating": 7.8
-    },
-    {
-      "id": "tt40855841",
-      "type": "movie",
-      "name": "Nayyi Navelli",
-      "poster": "https://images.metahub.space/poster/medium/tt40855841/img",
-      "background": "https://images.metahub.space/background/medium/tt40855841/img",
-      "description": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
-      "releaseInfo": 2026,
-      "imdbRating": 5
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
-      "background": "https://images.metahub.space/background/medium/tt15239678/img",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "releaseInfo": 2024,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "name": "Drishyam: The Conclusion",
-      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
-      "background": "https://images.metahub.space/background/medium/tt27050858/img",
-      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt37501891",
-      "type": "movie",
-      "name": "ENE Repeat",
-      "poster": "https://images.metahub.space/poster/medium/tt37501891/img",
-      "background": "https://images.metahub.space/background/medium/tt37501891/img",
-      "description": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
-      "releaseInfo": 2026,
-      "imdbRating": 6.8
-    },
-    {
-      "id": "tt2709692",
-      "type": "movie",
-      "name": "The Grinch",
-      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
-      "background": "https://images.metahub.space/background/medium/tt2709692/img",
-      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-      "releaseInfo": 2018,
-      "imdbRating": 6.4
     },
     {
       "id": "tt22084616",
@@ -131,14 +71,14 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt18270542",
+      "id": "tt15239678",
       "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
-      "background": "https://images.metahub.space/background/medium/tt18270542/img",
-      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.5
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "background": "https://images.metahub.space/background/medium/tt15239678/img",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "releaseInfo": 2024,
+      "imdbRating": 8.4
     },
     {
       "id": "tt37887501",
@@ -151,34 +91,24 @@
       "imdbRating": 6
     },
     {
-      "id": "tt0107688",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "The Nightmare Before Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
-      "background": "https://images.metahub.space/background/medium/tt0107688/img",
-      "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
-      "releaseInfo": 1993,
-      "imdbRating": 7.9
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
+      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.5
     },
     {
-      "id": "tt15791034",
+      "id": "tt37501891",
       "type": "movie",
-      "name": "Barbarian",
-      "poster": "https://images.metahub.space/poster/medium/tt15791034/img",
-      "background": "https://images.metahub.space/background/medium/tt15791034/img",
-      "description": "In town for a job interview, a young woman arrives at her Airbnb late at night only to find that it has been mistakenly double-booked and a strange man is already staying there. Against her better judgement, she decides to stay the night anyway.",
-      "releaseInfo": 2022,
-      "imdbRating": 7
-    },
-    {
-      "id": "tt0033045",
-      "type": "movie",
-      "name": "The Shop Around the Corner",
-      "poster": "https://images.metahub.space/poster/medium/tt0033045/img",
-      "background": "https://images.metahub.space/background/medium/tt0033045/img",
-      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal.",
-      "releaseInfo": 1940,
-      "imdbRating": 8
+      "name": "ENE Repeat",
+      "poster": "https://images.metahub.space/poster/medium/tt37501891/img",
+      "background": "https://images.metahub.space/background/medium/tt37501891/img",
+      "description": "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.8
     },
     {
       "id": "tt22297828",
@@ -201,6 +131,26 @@
       "imdbRating": 7.9
     },
     {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+      "background": "https://images.metahub.space/background/medium/tt4729430/img",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "releaseInfo": 2019,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "poster": "https://images.metahub.space/poster/medium/tt38973703/img",
+      "background": "https://images.metahub.space/background/medium/tt38973703/img",
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.5
+    },
+    {
       "id": "tt38123579",
       "type": "movie",
       "name": "Sathyavan Savithiri",
@@ -208,17 +158,17 @@
       "background": "https://images.metahub.space/background/medium/tt38123579/img",
       "description": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.",
       "releaseInfo": 2026,
-      "imdbRating": 8.7
+      "imdbRating": 8.6
     },
     {
-      "id": "tt0099423",
+      "id": "tt0107688",
       "type": "movie",
-      "name": "Die Hard 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0099423/img",
-      "background": "https://images.metahub.space/background/medium/tt0099423/img",
-      "description": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
-      "releaseInfo": 1990,
-      "imdbRating": 7.2
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "background": "https://images.metahub.space/background/medium/tt0107688/img",
+      "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans.",
+      "releaseInfo": 1993,
+      "imdbRating": 7.9
     },
     {
       "id": "tt30827810",
@@ -241,194 +191,14 @@
       "imdbRating": 7.1
     },
     {
-      "id": "tt0085334",
+      "id": "tt1742044",
       "type": "movie",
-      "name": "A Christmas Story",
-      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
-      "background": "https://images.metahub.space/background/medium/tt0085334/img",
-      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
-      "releaseInfo": 1983,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt35434009",
-      "type": "movie",
-      "name": "Delivery Boy",
-      "poster": "https://images.metahub.space/poster/medium/tt35434009/img",
-      "background": "https://images.metahub.space/background/medium/tt35434009/img",
-      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt0073341",
-      "type": "movie",
-      "name": "The Man Who Would Be King",
-      "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
-      "background": "https://images.metahub.space/background/medium/tt0073341/img",
-      "description": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
-      "releaseInfo": 1975,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt11540284",
-      "type": "movie",
-      "name": "8-Bit Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
-      "background": "https://images.metahub.space/background/medium/tt11540284/img",
-      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
-      "releaseInfo": 2021,
-      "imdbRating": 6.7
-    },
-    {
-      "id": "tt2347285",
-      "type": "movie",
-      "name": "The Best Christmas Pageant Ever",
-      "poster": "https://images.metahub.space/poster/medium/tt2347285/img",
-      "background": "https://images.metahub.space/background/medium/tt2347285/img",
-      "description": "The Herdman kids are undeniably the worst kids in the history of the world. They lie, steal, cheat, bully and overall terrorize their small community. But this Christmas, they're taking over their local church Pageant – and they just might unwittingly teach a shocked little town the true meaning of Christmas.",
-      "releaseInfo": 2024,
+      "name": "Jersey Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1742044/img",
+      "background": "https://images.metahub.space/background/medium/tt1742044/img",
+      "description": "A musical biopic of the Four Seasons—the rise, the tough times and personal clashes, and the ultimate triumph of a group of friends whose music became symbolic of a generation. Far from a mere tribute concert, it gets to the heart of the relationships at the centre of the group, with a special focus on frontman Frankie Valli, the small kid with the big falsetto.",
+      "releaseInfo": 2014,
       "imdbRating": 6.8
-    },
-    {
-      "id": "tt0097958",
-      "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
-      "background": "https://images.metahub.space/background/medium/tt0097958/img",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
-      "releaseInfo": 1989,
-      "imdbRating": 7.5
-    },
-    {
-      "id": "tt27847051",
-      "type": "movie",
-      "name": "The Secret Agent",
-      "poster": "https://images.metahub.space/poster/medium/tt27847051/img",
-      "background": "https://images.metahub.space/background/medium/tt27847051/img",
-      "description": "Amid the political turmoil of Brazil in 1977, a technology expert is forced into hiding and seeks help from the underground resistance as he tries to flee the country with his young son.",
-      "releaseInfo": 2025,
-      "imdbRating": 7.1
-    },
-    {
-      "id": "tt1446192",
-      "type": "movie",
-      "name": "Rise of the Guardians",
-      "poster": "https://images.metahub.space/poster/medium/tt1446192/img",
-      "background": "https://images.metahub.space/background/medium/tt1446192/img",
-      "description": "Generation after generation, immortal Guardians have protected the world's children from darkness and despair. But when the malicious boogeyman Pitch Black schemes to overthrow the Guardians by obliterating children’s innocent beliefs in them, the Guardians must join forces for the first time to protect the hopes and imagination of children all over the earth.",
-      "releaseInfo": 2012,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt4729430",
-      "type": "movie",
-      "name": "Klaus",
-      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
-      "background": "https://images.metahub.space/background/medium/tt4729430/img",
-      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
-      "releaseInfo": 2019,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt52803144",
-      "type": "movie",
-      "name": "Lupin: Fireplace",
-      "poster": "https://images.metahub.space/poster/medium/tt52803144/img",
-      "background": "https://images.metahub.space/background/medium/tt52803144/img",
-      "description": "Curl up by the flames in Lupin's lair, where his schemes come alive and every log fuels another elegantly crafted plan.",
-      "releaseInfo": 2026,
-      "imdbRating": 0
-    },
-    {
-      "id": "tt32273171",
-      "type": "movie",
-      "name": "The Death of Robin Hood",
-      "poster": "https://images.metahub.space/poster/medium/tt32273171/img",
-      "background": "https://images.metahub.space/background/medium/tt32273171/img",
-      "description": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
-      "releaseInfo": 2026,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt43738544",
-      "type": "movie",
-      "name": "Maya Lady",
-      "poster": "https://images.metahub.space/poster/medium/tt43738544/img",
-      "background": "https://images.metahub.space/background/medium/tt43738544/img",
-      "description": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
-      "releaseInfo": 2026,
-      "imdbRating": 9.2
-    },
-    {
-      "id": "tt8522006",
-      "type": "movie",
-      "name": "Happiest Season",
-      "poster": "https://images.metahub.space/poster/medium/tt8522006/img",
-      "background": "https://images.metahub.space/background/medium/tt8522006/img",
-      "description": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
-      "releaseInfo": 2020,
-      "imdbRating": 6.6
-    },
-    {
-      "id": "tt0399146",
-      "type": "movie",
-      "name": "A History of Violence",
-      "poster": "https://images.metahub.space/poster/medium/tt0399146/img",
-      "background": "https://images.metahub.space/background/medium/tt0399146/img",
-      "description": "An average family is thrust into the spotlight after the father commits a seemingly self-defense murder at his diner.",
-      "releaseInfo": 2005,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
-      "releaseInfo": 1984,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt0099785",
-      "type": "movie",
-      "name": "Home Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-      "background": "https://images.metahub.space/background/medium/tt0099785/img",
-      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-      "releaseInfo": 1990,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt0213847",
-      "type": "movie",
-      "name": "Malena",
-      "poster": "https://images.metahub.space/poster/medium/tt0213847/img",
-      "background": "https://images.metahub.space/background/medium/tt0213847/img",
-      "description": "12-year-old Renato experiences three significant events on the same day: the beginning of the Second World War, getting a bike, and witnessing the arrival of the gorgeous Malèna. Through his eyes, we see the curse of beauty and loneliness of Malena, whose husband is presumed dead, and, through his soul, we see his love for her.",
-      "releaseInfo": 2000,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt3563262",
-      "type": "movie",
-      "name": "Submergence",
-      "poster": "https://images.metahub.space/poster/medium/tt3563262/img",
-      "background": "https://images.metahub.space/background/medium/tt3563262/img",
-      "description": "While James More is held captive by terrorists in Somalia, thousands of miles away on the Greenland Sea, his lover Danny Flinders prepares to dive herself in a submersible into the deep bottom of the ocean, tormented by the memories of their brief encounter in France and her inability to know his whereabouts.",
-      "releaseInfo": 2018,
-      "imdbRating": 5.4
-    },
-    {
-      "id": "tt1392190",
-      "type": "movie",
-      "name": "Mad Max: Fury Road",
-      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
-      "background": "https://images.metahub.space/background/medium/tt1392190/img",
-      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
-      "releaseInfo": 2015,
-      "imdbRating": 8.1
     },
     {
       "id": "tt0059026",
@@ -441,24 +211,124 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt1742044",
+      "id": "tt2347285",
       "type": "movie",
-      "name": "Jersey Boys",
-      "poster": "https://images.metahub.space/poster/medium/tt1742044/img",
-      "background": "https://images.metahub.space/background/medium/tt1742044/img",
-      "description": "A musical biopic of the Four Seasons—the rise, the tough times and personal clashes, and the ultimate triumph of a group of friends whose music became symbolic of a generation. Far from a mere tribute concert, it gets to the heart of the relationships at the centre of the group, with a special focus on frontman Frankie Valli, the small kid with the big falsetto.",
-      "releaseInfo": 2014,
+      "name": "The Best Christmas Pageant Ever",
+      "poster": "https://images.metahub.space/poster/medium/tt2347285/img",
+      "background": "https://images.metahub.space/background/medium/tt2347285/img",
+      "description": "The Herdman kids are undeniably the worst kids in the history of the world. They lie, steal, cheat, bully and overall terrorize their small community. But this Christmas, they're taking over their local church Pageant – and they just might unwittingly teach a shocked little town the true meaning of Christmas.",
+      "releaseInfo": 2024,
       "imdbRating": 6.8
     },
     {
-      "id": "tt0246578",
+      "id": "tt11540284",
       "type": "movie",
-      "name": "Donnie Darko",
-      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
-      "background": "https://images.metahub.space/background/medium/tt0246578/img",
-      "description": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes.",
-      "releaseInfo": 2001,
-      "imdbRating": 8
+      "name": "8-Bit Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
+      "background": "https://images.metahub.space/background/medium/tt11540284/img",
+      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
+      "releaseInfo": 2021,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt1446192",
+      "type": "movie",
+      "name": "Rise of the Guardians",
+      "poster": "https://images.metahub.space/poster/medium/tt1446192/img",
+      "background": "https://images.metahub.space/background/medium/tt1446192/img",
+      "description": "Generation after generation, immortal Guardians have protected the world's children from darkness and despair. But when the malicious boogeyman Pitch Black schemes to overthrow the Guardians by obliterating children’s innocent beliefs in them, the Guardians must join forces for the first time to protect the hopes and imagination of children all over the earth.",
+      "releaseInfo": 2012,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "Drishyam: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
+      "background": "https://images.metahub.space/background/medium/tt27050858/img",
+      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt0099423",
+      "type": "movie",
+      "name": "Die Hard 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0099423/img",
+      "background": "https://images.metahub.space/background/medium/tt0099423/img",
+      "description": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead.",
+      "releaseInfo": 1990,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt0085334",
+      "type": "movie",
+      "name": "A Christmas Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
+      "background": "https://images.metahub.space/background/medium/tt0085334/img",
+      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+      "releaseInfo": 1983,
+      "imdbRating": 7.9
+    },
+    {
+      "id": "tt0073341",
+      "type": "movie",
+      "name": "The Man Who Would Be King",
+      "poster": "https://images.metahub.space/poster/medium/tt0073341/img",
+      "background": "https://images.metahub.space/background/medium/tt0073341/img",
+      "description": "Tired of life as soldiers, Peachy Carnehan and Danny Dravot travel to the isolated land of Kafiristan, where they are ultimately embraced by the people and revered as rulers. After a series of misunderstandings, the natives come to believe that Dravot is a god, but he and Carnehan can't keep up their deception forever.",
+      "releaseInfo": 1975,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt52803144",
+      "type": "movie",
+      "name": "Lupin: Fireplace",
+      "poster": "https://images.metahub.space/poster/medium/tt52803144/img",
+      "background": "https://images.metahub.space/background/medium/tt52803144/img",
+      "description": "Curl up by the flames in Lupin's lair, where his schemes come alive and every log fuels another elegantly crafted plan.",
+      "releaseInfo": 2026,
+      "imdbRating": 0
+    },
+    {
+      "id": "tt0087363",
+      "type": "movie",
+      "name": "Gremlins",
+      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "background": "https://images.metahub.space/background/medium/tt0087363/img",
+      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
+      "releaseInfo": 1984,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt27847051",
+      "type": "movie",
+      "name": "The Secret Agent",
+      "poster": "https://images.metahub.space/poster/medium/tt27847051/img",
+      "background": "https://images.metahub.space/background/medium/tt27847051/img",
+      "description": "Amid the political turmoil of Brazil in 1977, a technology expert is forced into hiding and seeks help from the underground resistance as he tries to flee the country with his young son.",
+      "releaseInfo": 2025,
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt4154756",
+      "type": "movie",
+      "name": "Avengers: Infinity War",
+      "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
+      "background": "https://images.metahub.space/background/medium/tt4154756/img",
+      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+      "releaseInfo": 2018,
+      "imdbRating": 8.4
+    },
+    {
+      "id": "tt43738544",
+      "type": "movie",
+      "name": "Maya Lady",
+      "poster": "https://images.metahub.space/poster/medium/tt43738544/img",
+      "background": "https://images.metahub.space/background/medium/tt43738544/img",
+      "description": "A self-defence coach falls for a gentle girl who finds lost things, until a wild, fearless woman starts appearing at every turn. To win his love, he must face a past she wont talk about and a rival he cant fight.",
+      "releaseInfo": 2026,
+      "imdbRating": 9.2
     },
     {
       "id": "tt41296534",
@@ -468,17 +338,127 @@
       "background": "https://images.metahub.space/background/medium/tt41296534/img",
       "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
       "releaseInfo": 2026,
-      "imdbRating": 5
+      "imdbRating": 3.9
     },
     {
-      "id": "tt0093389",
+      "id": "tt47656914",
       "type": "movie",
-      "name": "The Last Emperor",
-      "poster": "https://images.metahub.space/poster/medium/tt0093389/img",
-      "background": "https://images.metahub.space/background/medium/tt0093389/img",
-      "description": "A dramatic history of Pu Yi, the last of the Emperors of China, from his lofty birth and brief reign in the Forbidden City, the object of worship by half a billion people; through his abdication, his decline and dissolute lifestyle; his exploitation by the invading Japanese, and finally to his obscure existence as just another peasant worker in the People's Republic.",
-      "releaseInfo": 1987,
-      "imdbRating": 7.7
+      "name": "Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt47656914/img",
+      "background": "https://images.metahub.space/background/medium/tt47656914/img",
+      "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.6
+    },
+    {
+      "id": "tt6723592",
+      "type": "movie",
+      "name": "Tenet",
+      "poster": "https://images.metahub.space/poster/medium/tt6723592/img",
+      "background": "https://images.metahub.space/background/medium/tt6723592/img",
+      "description": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time.",
+      "releaseInfo": 2020,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt5247302",
+      "type": "movie",
+      "name": "Die Hard: With a Vengeance",
+      "poster": "https://images.metahub.space/poster/medium/tt5247302/img",
+      "background": "https://images.metahub.space/background/medium/tt5247302/img",
+      "description": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration.",
+      "releaseInfo": 1995,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt0099785",
+      "type": "movie",
+      "name": "Home Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
+      "background": "https://images.metahub.space/background/medium/tt0099785/img",
+      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "releaseInfo": 1990,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Hereditary",
+      "poster": "https://images.metahub.space/poster/medium/tt7784604/img",
+      "background": "https://images.metahub.space/background/medium/tt7784604/img",
+      "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry.",
+      "releaseInfo": 2018,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt13229894",
+      "type": "movie",
+      "name": "God's Crooked Lines",
+      "poster": "https://images.metahub.space/poster/medium/tt13229894/img",
+      "background": "https://images.metahub.space/background/medium/tt13229894/img",
+      "description": "Alice Gould, a private investigator, pretends to be mentally ill in order to enter a psychiatric hospital and gather evidence for the case she is working on: the death of a patient in unclear circumstances.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "background": "https://images.metahub.space/background/medium/tt32261958/img",
+      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+      "releaseInfo": 2026,
+      "imdbRating": 6
+    },
+    {
+      "id": "tt32393988",
+      "type": "movie",
+      "name": "Insidious: Out of the Further",
+      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
+      "background": "https://images.metahub.space/background/medium/tt32393988/img",
+      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world.",
+      "releaseInfo": 2026,
+      "imdbRating": 6
+    },
+    {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "The Housemaid",
+      "poster": "https://images.metahub.space/poster/medium/tt27543632/img",
+      "background": "https://images.metahub.space/background/medium/tt27543632/img",
+      "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic.",
+      "releaseInfo": 2025,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt25868520",
+      "type": "movie",
+      "name": "Rise of the Conqueror",
+      "poster": "https://images.metahub.space/poster/medium/tt25868520/img",
+      "background": "https://images.metahub.space/background/medium/tt25868520/img",
+      "description": "In the 14th-century, as the Silk Road crumbles and rival factions tear the land apart, fearless warrior Timur emerges from exile. Stripped of everything, he fights to unite the fractured kingdoms, using strategy and sheer will to carve an empire from chaos. Undefeated in battle and widely regarded as one of history’s greatest military leaders and tacticians, not to mention one of its most brutal, Timur would found the Timurid Empire, which ruled over modern-day Afghanistan, Iran and Central Asia.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.7
+    },
+    {
+      "id": "tt0399146",
+      "type": "movie",
+      "name": "A History of Violence",
+      "poster": "https://images.metahub.space/poster/medium/tt0399146/img",
+      "background": "https://images.metahub.space/background/medium/tt0399146/img",
+      "description": "An average family is thrust into the spotlight after the father commits a seemingly self-defense murder at his diner.",
+      "releaseInfo": 2005,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt39370903",
+      "type": "movie",
+      "name": "Secrets",
+      "poster": "https://images.metahub.space/poster/medium/tt39370903/img",
+      "background": "https://images.metahub.space/background/medium/tt39370903/img",
+      "description": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.1
     },
     {
       "id": "tt5657846",
@@ -491,14 +471,34 @@
       "imdbRating": 6
     },
     {
-      "id": "tt0120655",
+      "id": "tt12261776",
       "type": "movie",
-      "name": "Dogma",
-      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
-      "background": "https://images.metahub.space/background/medium/tt0120655/img",
-      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven.",
-      "releaseInfo": 1999,
-      "imdbRating": 7.3
+      "name": "65",
+      "poster": "https://images.metahub.space/poster/medium/tt12261776/img",
+      "background": "https://images.metahub.space/background/medium/tt12261776/img",
+      "description": "65 million years ago, the only 2 survivors of a spaceship from Somaris that crash-landed on Earth, must fend off dinosaurs to reach the escape vessel in time before an imminent asteroid strike threatens to destroy the planet.",
+      "releaseInfo": 2023,
+      "imdbRating": 5.4
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall - Part 1: Knightfall",
+      "poster": "https://images.metahub.space/poster/medium/tt32333324/img",
+      "background": "https://images.metahub.space/background/medium/tt32333324/img",
+      "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt35434009",
+      "type": "movie",
+      "name": "Delivery Boy",
+      "poster": "https://images.metahub.space/poster/medium/tt35434009/img",
+      "background": "https://images.metahub.space/background/medium/tt35434009/img",
+      "description": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.2
     }
   ]
 }
