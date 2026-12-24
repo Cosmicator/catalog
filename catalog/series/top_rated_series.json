@@ -232,17 +232,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt31862809",
-      "type": "series",
-      "name": "Heart Beat",
-      "poster": "https://live.metahub.space/poster/small/tt31862809/img",
-      "background": "https://live.metahub.space/background/medium/tt31862809/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31862809/img",
-      "description": "RK Multispeciality Hospital is a beacon of hope and healing. Its doctors are resilient even when they have to deal with medical and personal challenges.",
-      "releaseInfo": "2024–",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt1442449",
       "type": "series",
       "name": "Spartacus",
@@ -408,17 +397,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt8772296",
-      "type": "series",
-      "name": "Euphoria",
-      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
-      "background": "https://images.metahub.space/background/medium/tt8772296/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
-      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
-      "releaseInfo": "2019–2026",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt29615330",
       "type": "series",
       "name": "The New Years",
@@ -427,6 +405,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt29615330/img",
       "description": "Oscar, stuck with a crappy medical contract, is still hooked on his ex. Ana, without a partner or a job, feels lost and plans to move away. Over the next ten years, they will have to face the passage of time and the decisions they...",
       "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt8772296",
+      "type": "series",
+      "name": "Euphoria",
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
+      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+      "releaseInfo": "2019–2026",
       "imdbRating": "8.1"
     },
     {
@@ -452,6 +441,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt7203552",
+      "type": "series",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
+      "background": "https://images.metahub.space/background/medium/tt7203552/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
+      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
+      "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt0883772",
       "type": "series",
       "name": "Man vs. Wild",
@@ -471,17 +471,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0092400/img",
       "description": "Al is the quintessential working class dad. Peggy, his wife, always wants more from him. With their children, they go through the highs and lows of ordinary life.",
       "releaseInfo": "1987–1997",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt7203552",
-      "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
-      "background": "https://images.metahub.space/background/medium/tt7203552/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
-      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
-      "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
     {
@@ -548,6 +537,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
       "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
       "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt16447750",
+      "type": "series",
+      "name": "Maestro",
+      "poster": "https://images.metahub.space/poster/small/tt16447750/img",
+      "background": "https://images.metahub.space/background/medium/tt16447750/img",
+      "logo": "https://images.metahub.space/logo/medium/tt16447750/img",
+      "description": "Orestes travels to a small island during the pandemic in order to set up a music festival from scratch. Confronted with the small society of the island, he will find himself involved in an extreme love story.",
+      "releaseInfo": "2022–2026",
       "imdbRating": "8.0"
     }
   ]
