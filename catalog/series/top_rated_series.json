@@ -23,17 +23,6 @@
       "imdbRating": "9.3"
     },
     {
-      "id": "tt43730117",
-      "type": "series",
-      "name": "Declassified: Operation Sindoor",
-      "poster": "https://live.metahub.space/poster/small/tt43730117/img",
-      "background": "https://live.metahub.space/background/medium/tt43730117/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43730117/img",
-      "description": "Following the Pahalgam terror attack in April, India's military leadership deliberates and plans Operation Sindoor, an 88-hour military operation launched on May 7, featuring accounts from operatives and experts.",
-      "releaseInfo": "2026–2026",
-      "imdbRating": "9.2"
-    },
-    {
       "id": "tt0944947",
       "type": "series",
       "name": "Game of Thrones",
@@ -42,6 +31,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt0944947/img",
       "description": "Nine noble families vie for control of Westeros and the Iron Throne, while an ancient threat beyond The Wall begins to stir.",
       "releaseInfo": "2011–2019",
+      "imdbRating": "9.2"
+    },
+    {
+      "id": "tt43730117",
+      "type": "series",
+      "name": "Declassified: Operation Sindoor",
+      "poster": "https://live.metahub.space/poster/small/tt43730117/img",
+      "background": "https://live.metahub.space/background/medium/tt43730117/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43730117/img",
+      "description": "Following the Pahalgam terror attack in April, India's military leadership deliberates and plans Operation Sindoor, an 88-hour military operation launched on May 7, featuring accounts from operatives and experts.",
+      "releaseInfo": "2026–2026",
       "imdbRating": "9.2"
     },
     {
@@ -89,17 +89,6 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt15295490",
-      "type": "series",
-      "name": "Campus Diaries",
-      "poster": "https://images.metahub.space/poster/small/tt15295490/img",
-      "background": "https://images.metahub.space/background/medium/tt15295490/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15295490/img",
-      "description": "Campus Diaries is a coming-of-age drama of six students at Excel University.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.8"
-    },
-    {
       "id": "tt14650074",
       "type": "series",
       "name": "Dhindora",
@@ -141,6 +130,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
       "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
       "releaseInfo": "2020–",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippuden",
+      "poster": "https://images.metahub.space/poster/small/tt0988824/img",
+      "background": "https://images.metahub.space/background/medium/tt0988824/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0988824/img",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
+      "releaseInfo": "2007–2017",
       "imdbRating": "8.7"
     },
     {
@@ -331,17 +331,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt19386538",
-      "type": "series",
-      "name": "Mussolini: Son of the Century",
-      "poster": "https://images.metahub.space/poster/small/tt19386538/img",
-      "background": "https://images.metahub.space/background/medium/tt19386538/img",
-      "logo": "https://images.metahub.space/logo/medium/tt19386538/img",
-      "description": "Benito Mussolini's early career from his founding of the Fasci Italiani in 1919 up to the assassination of socialist politician Giacomo Matteotti in 1924 and his speech in Parliament on 3 January 1925.",
-      "releaseInfo": "2024–2025",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt38504111",
       "type": "series",
       "name": "Small Prophets",
@@ -452,17 +441,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt29615330",
-      "type": "series",
-      "name": "The New Years",
-      "poster": "https://images.metahub.space/poster/small/tt29615330/img",
-      "background": "https://images.metahub.space/background/medium/tt29615330/img",
-      "logo": "https://images.metahub.space/logo/medium/tt29615330/img",
-      "description": "Oscar, stuck with a crappy medical contract, is still hooked on his ex. Ana, without a partner or a job, feels lost and plans to move away. Over the next ten years, they will have to face the passage of time and the decisions they...",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt13210838",
       "type": "series",
       "name": "The Gentlemen",
@@ -471,6 +449,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt13210838/img",
       "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere.",
       "releaseInfo": "2024–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt29615330",
+      "type": "series",
+      "name": "The New Years",
+      "poster": "https://images.metahub.space/poster/small/tt29615330/img",
+      "background": "https://images.metahub.space/background/medium/tt29615330/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29615330/img",
+      "description": "Oscar, stuck with a crappy medical contract, is still hooked on his ex. Ana, without a partner or a job, feels lost and plans to move away. Over the next ten years, they will have to face the passage of time and the decisions they...",
+      "releaseInfo": "2024",
       "imdbRating": "8.1"
     },
     {
@@ -537,6 +526,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
       "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt10982034",
+      "type": "series",
+      "name": "Trying",
+      "poster": "https://images.metahub.space/poster/small/tt10982034/img",
+      "background": "https://images.metahub.space/background/medium/tt10982034/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10982034/img",
+      "description": "All Jason and Nikki want is a baby, but it's the one thing they just can't have, so they decide to adopt. With their dysfunctional friends, screwball family, and chaotic lives, will the adoption panel think they're ready to be par...",
+      "releaseInfo": "2020–",
       "imdbRating": "8.0"
     },
     {
