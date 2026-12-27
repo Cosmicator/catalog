@@ -12,17 +12,6 @@
       "imdbRating": "9.3"
     },
     {
-      "id": "tt47656914",
-      "type": "movie",
-      "name": "Killer",
-      "poster": "https://live.metahub.space/poster/small/tt47656914/img",
-      "background": "https://live.metahub.space/background/medium/tt47656914/img",
-      "logo": "https://live.metahub.space/logo/medium/tt47656914/img",
-      "description": "A rogue scientist's pursuit of a groundbreaking discovery creates a world where artificial intelligence clashes with human emotions, revealing a mysterious connection between an ordinary woman and an advanced robot.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.1"
-    },
-    {
       "id": "tt40039371",
       "type": "movie",
       "name": "Love Lottery",
@@ -34,17 +23,6 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt0816692",
-      "type": "movie",
-      "name": "Interstellar",
-      "poster": "https://images.metahub.space/poster/small/tt0816692/img",
-      "background": "https://images.metahub.space/background/medium/tt0816692/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0816692/img",
-      "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity.",
-      "releaseInfo": "2014",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt34515768",
       "type": "movie",
       "name": "O.M: Operation Mole",
@@ -53,7 +31,18 @@
       "logo": "https://live.metahub.space/logo/medium/tt34515768/img",
       "description": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
       "releaseInfo": "2026",
-      "imdbRating": "8.6"
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Back to the Future",
+      "poster": "https://images.metahub.space/poster/small/tt0088763/img",
+      "background": "https://images.metahub.space/background/medium/tt0088763/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0088763/img",
+      "description": "Marty McFly, a 17-year-old high school student, is accidentally sent 30 years into the past in a time-traveling DeLorean invented by his close friend, the maverick scientist Doc Brown.",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt33764258",
@@ -63,6 +52,17 @@
       "background": "https://images.metahub.space/background/medium/tt33764258/img",
       "logo": "https://images.metahub.space/logo/medium/tt33764258/img",
       "description": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt46065968",
+      "type": "movie",
+      "name": "Pehla Pyaar Doosri Baar",
+      "poster": "https://live.metahub.space/poster/small/tt46065968/img",
+      "background": "https://live.metahub.space/background/medium/tt46065968/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46065968/img",
+      "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
       "releaseInfo": "2026",
       "imdbRating": "8.4"
     },
@@ -78,6 +78,17 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt7465992",
+      "type": "movie",
+      "name": "Mahanati",
+      "poster": "https://images.metahub.space/poster/small/tt7465992/img",
+      "background": "https://images.metahub.space/background/medium/tt7465992/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7465992/img",
+      "description": "Biography of Savitri, an actress from South India movie industry, who ruled the industry for two decades during 50s and 60s.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt4154756",
       "type": "movie",
       "name": "Avengers: Infinity War",
@@ -89,36 +100,14 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt46065968",
+      "id": "tt10295212",
       "type": "movie",
-      "name": "Pehla Pyaar Doosri Baar",
-      "poster": "https://live.metahub.space/poster/small/tt46065968/img",
-      "background": "https://live.metahub.space/background/medium/tt46065968/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46065968/img",
-      "description": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt4851630",
-      "type": "movie",
-      "name": "Maheshinte Prathikaaram",
-      "poster": "https://images.metahub.space/poster/small/tt4851630/img",
-      "background": "https://images.metahub.space/background/medium/tt4851630/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4851630/img",
-      "description": "Mahesh, a studio photographer and studio owner gets into a fight and loses. He ends up taking revenge which leads to certain realizations in his life.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt0060742",
-      "type": "movie",
-      "name": "The Hero",
-      "poster": "https://images.metahub.space/poster/small/tt0060742/img",
-      "background": "https://images.metahub.space/background/medium/tt0060742/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0060742/img",
-      "description": "En route to Delhi to receive an award, a Bengali film star reevaluates his success through his fellow passengers, dreams, and past experiences.",
-      "releaseInfo": "1966",
+      "name": "Shershaah",
+      "poster": "https://images.metahub.space/poster/small/tt10295212/img",
+      "background": "https://images.metahub.space/background/medium/tt10295212/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10295212/img",
+      "description": "Shershaah is the story of PVC awardee Indian soldier Capt. Vikram Batra, whose bravery and unflinching courage in chasing the Pakistani soldiers out of Indian territory contributed immensely in India finally winning the Kargil War...",
+      "releaseInfo": "2021",
       "imdbRating": "8.3"
     },
     {
@@ -144,17 +133,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt33014583",
-      "type": "movie",
-      "name": "Dhurandhar",
-      "poster": "https://images.metahub.space/poster/small/tt33014583/img",
-      "background": "https://images.metahub.space/background/medium/tt33014583/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33014583/img",
-      "description": "A mysterious traveler slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
-      "releaseInfo": "2025",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt41296534",
       "type": "movie",
       "name": "Melcow Pondicherry",
@@ -163,6 +141,28 @@
       "logo": "https://live.metahub.space/logo/medium/tt41296534/img",
       "description": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
       "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt0107290",
+      "type": "movie",
+      "name": "Jurassic Park",
+      "poster": "https://images.metahub.space/poster/small/tt0107290/img",
+      "background": "https://images.metahub.space/background/medium/tt0107290/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0107290/img",
+      "description": "An industrialist invites some experts to visit his theme park of cloned dinosaurs. After a power failure, the creatures run loose, putting everyone's lives, including his grandchildren's, in danger.",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "name": "Dhurandhar",
+      "poster": "https://images.metahub.space/poster/small/tt33014583/img",
+      "background": "https://images.metahub.space/background/medium/tt33014583/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33014583/img",
+      "description": "A mysterious traveler slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
+      "releaseInfo": "2025",
       "imdbRating": "8.2"
     },
     {
@@ -186,6 +186,28 @@
       "description": "Seven years after burying a dark secret, a cinema owner and his family face a renewed investigation led by a relentless new inspector and a grieving mother. New witnesses and forensic traps threaten to shatter their peaceful life.",
       "releaseInfo": "2022",
       "imdbRating": "8.2"
+    },
+    {
+      "id": "tt5559528",
+      "type": "movie",
+      "name": "Maanagaram",
+      "poster": "https://images.metahub.space/poster/small/tt5559528/img",
+      "background": "https://images.metahub.space/background/medium/tt5559528/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5559528/img",
+      "description": "Four youngsters arrive in a big city and their lives become interlinked.",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt4635372",
+      "type": "movie",
+      "name": "Masaan",
+      "poster": "https://images.metahub.space/poster/small/tt4635372/img",
+      "background": "https://images.metahub.space/background/medium/tt4635372/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4635372/img",
+      "description": "Along India's Ganges River, four people face prejudice, a strict moral code and a punishing caste system as they confront personal tragedies.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1"
     },
     {
       "id": "tt1821317",
@@ -221,25 +243,25 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt5039054",
+      "id": "tt11773308",
       "type": "movie",
-      "name": "Oopiri",
-      "poster": "https://images.metahub.space/poster/small/tt5039054/img",
-      "background": "https://images.metahub.space/background/medium/tt5039054/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5039054/img",
-      "description": "Impressed by his carefree attitude, quadriplegic multi-billionaire Vikram hires a convict out on parole as his caretaker. What follows is a string of life lessons they learn from each other.",
-      "releaseInfo": "2016",
+      "name": "Rangamarthanda",
+      "poster": "https://live.metahub.space/poster/small/tt11773308/img",
+      "background": "https://live.metahub.space/background/medium/tt11773308/img",
+      "logo": "https://live.metahub.space/logo/medium/tt11773308/img",
+      "description": "After retirement, a Shakespearean theater actor, divides his property amongst his two children. However, their ungratefulness leaves him and his wife homeless during their old age.",
+      "releaseInfo": "2023",
       "imdbRating": "8.0"
     },
     {
-      "id": "tt51000136",
+      "id": "tt4169250",
       "type": "movie",
-      "name": "The Chosen: The Three Kings",
-      "poster": "https://images.metahub.space/poster/small/tt51000136/img",
-      "background": "https://images.metahub.space/background/medium/tt51000136/img",
-      "logo": "https://images.metahub.space/logo/medium/tt51000136/img",
-      "description": "Follows the Three Kings' journey to Bethlehem following a prophetic sign, leading to their discovery of the newborn King.",
-      "releaseInfo": "2026",
+      "name": "M.S. Dhoni: The Untold Story",
+      "poster": "https://images.metahub.space/poster/small/tt4169250/img",
+      "background": "https://images.metahub.space/background/medium/tt4169250/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4169250/img",
+      "description": "The untold story of Mahendra Singh Dhoni's journey from ticket collector to trophy collector - the world-cup-winning captain of the Indian Cricket Team.",
+      "releaseInfo": "2016",
       "imdbRating": "8.0"
     },
     {
@@ -262,17 +284,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0085334/img",
       "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
       "releaseInfo": "1983",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt10717738",
-      "type": "movie",
-      "name": "Anjaam Pathiraa",
-      "poster": "https://images.metahub.space/poster/small/tt10717738/img",
-      "background": "https://images.metahub.space/background/medium/tt10717738/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10717738/img",
-      "description": "The police are on the trail of a serial killer, but with the victims being fellow officers, will they be able to catch the killer and solve the case in time?",
-      "releaseInfo": "2020",
       "imdbRating": "7.9"
     },
     {
@@ -309,25 +320,14 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt38354266",
+      "id": "tt28007064",
       "type": "movie",
-      "name": "Chor Nikal Ke Bhaga 2",
-      "poster": "https://live.metahub.space/poster/small/tt38354266/img",
-      "background": "https://live.metahub.space/background/medium/tt38354266/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38354266/img",
-      "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt2258337",
-      "type": "movie",
-      "name": "Eega",
-      "poster": "https://images.metahub.space/poster/small/tt2258337/img",
-      "background": "https://images.metahub.space/background/medium/tt2258337/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2258337/img",
-      "description": "Nani loves Bindu but is killed by a jealous Sudeep, who lusts after Bindu. Nani is reincarnated as a fly and decides to avenge his death. He teams up with Bindu to make Sudeep's life a living hell.",
-      "releaseInfo": "2012",
+      "name": "Superboys of Malegaon",
+      "poster": "https://live.metahub.space/poster/small/tt28007064/img",
+      "background": "https://live.metahub.space/background/medium/tt28007064/img",
+      "logo": "https://live.metahub.space/logo/medium/tt28007064/img",
+      "description": "The residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town.",
+      "releaseInfo": "2025",
       "imdbRating": "7.7"
     },
     {
@@ -342,14 +342,11 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt28007064",
+      "id": "tt5247302",
       "type": "movie",
-      "name": "Superboys of Malegaon",
-      "poster": "https://live.metahub.space/poster/small/tt28007064/img",
-      "background": "https://live.metahub.space/background/medium/tt28007064/img",
-      "logo": "https://live.metahub.space/logo/medium/tt28007064/img",
-      "description": "The residents of Malegaon look to Bollywood cinema for a much-needed escape from daily drudgery. Amateur filmmaker Nasir Shaikh gets inspired to make a film for the people of Malegaon, by the people of Malegaon. He bands together his ragtag group of friends to bring his vision to life, thereby bringing a fresh lease of life into the town.",
-      "releaseInfo": "2025",
+      "name": "Die Hard 3: Villains with a Vengeance",
+      "description": "The \"Villains Profile\" focused on Jeremy Irons' Simon, but it also branched into coverage of Sam Phillips' Katya as the movie's baddies. We see the normal mix of movie clips, shots from the set, and interviews snippets.",
+      "releaseInfo": "1995",
       "imdbRating": "7.7"
     },
     {
@@ -364,17 +361,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt32495687",
-      "type": "movie",
-      "name": "Sookshma Darshini",
-      "poster": "https://images.metahub.space/poster/small/tt32495687/img",
-      "background": "https://images.metahub.space/background/medium/tt32495687/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32495687/img",
-      "description": "Manuel returns with his mother to their former home in a middle-class neighbourhood. Suspicious of his intentions, Priyadarshini and her friends begin gathering clues, convinced he may be hiding something sinister.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt33321821",
       "type": "movie",
       "name": "Tu Hai Meri Kiran",
@@ -386,14 +372,14 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt9389998",
+      "id": "tt0843328",
       "type": "movie",
-      "name": "Pushpa: The Rise - Part 1",
-      "poster": "https://images.metahub.space/poster/small/tt9389998/img",
-      "background": "https://images.metahub.space/background/medium/tt9389998/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9389998/img",
-      "description": "A labourer rises through the ranks of a red sandalwood smuggling syndicate, making some powerful enemies in the process.",
-      "releaseInfo": "2021",
+      "name": "Chatrapathi",
+      "poster": "https://images.metahub.space/poster/small/tt0843328/img",
+      "background": "https://images.metahub.space/background/medium/tt0843328/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0843328/img",
+      "description": "Displaced Sri Lankans in a Vizag port are ruled by a local rowdy. This is the story of Chatrapati Sivaji who overcomes this oppression and how he reunites with his long lost mother and brother.",
+      "releaseInfo": "2005",
       "imdbRating": "7.6"
     },
     {
@@ -408,26 +394,48 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0112864",
+      "id": "tt0371735",
       "type": "movie",
-      "name": "Die Hard with a Vengeance",
-      "poster": "https://images.metahub.space/poster/small/tt0112864/img",
-      "background": "https://images.metahub.space/background/medium/tt0112864/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0112864/img",
-      "description": "John McClane is forced out of suspension to play a game of \"Simon Says\" by a terrorist who has planted bombs all around New York City and will detonate them if McClane doesn't do what he says.",
-      "releaseInfo": "1995",
+      "name": "Hungama",
+      "poster": "https://images.metahub.space/poster/small/tt0371735/img",
+      "background": "https://images.metahub.space/background/medium/tt0371735/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0371735/img",
+      "description": "The story of a bunch of misfits whose misconception about each others backgrounds end up in a series of chaotic, yet comic outcomes.",
+      "releaseInfo": "2003",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt11314148",
+      "id": "tt4916630",
       "type": "movie",
-      "name": "Shiddat",
-      "poster": "https://images.metahub.space/poster/small/tt11314148/img",
-      "background": "https://images.metahub.space/background/medium/tt11314148/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11314148/img",
-      "description": "A passionate love story involving two couples which highlights the contrast between a regular, mature yet egoistic husband and a unique, happy go lucky, enamored, overzealous boy chasing after the love of his life.",
+      "name": "Just Mercy",
+      "poster": "https://images.metahub.space/poster/small/tt4916630/img",
+      "background": "https://images.metahub.space/background/medium/tt4916630/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4916630/img",
+      "description": "World-renowned civil rights defense attorney Bryan Stevenson works to free a wrongly condemned death row prisoner.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt13349716",
+      "type": "movie",
+      "name": "Shyam Singha Roy",
+      "poster": "https://images.metahub.space/poster/small/tt13349716/img",
+      "background": "https://images.metahub.space/background/medium/tt13349716/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13349716/img",
+      "description": "Centers in the theme of reincarnation, unfolding in Kolkata and Hyderabad.",
       "releaseInfo": "2021",
       "imdbRating": "7.6"
+    },
+    {
+      "id": "tt28358950",
+      "type": "movie",
+      "name": "Neru",
+      "poster": "https://images.metahub.space/poster/small/tt28358950/img",
+      "background": "https://images.metahub.space/background/medium/tt28358950/img",
+      "logo": "https://images.metahub.space/logo/medium/tt28358950/img",
+      "description": "Sara, a blind sculptor, seeks justice after suffering trauma. She contends with the legal system and her own resilience to find resolution.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt18270542",
@@ -452,37 +460,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt15341106",
+      "id": "tt29548562",
       "type": "movie",
-      "name": "Writer Padmabhushan",
-      "poster": "https://images.metahub.space/poster/small/tt15341106/img",
-      "background": "https://images.metahub.space/background/medium/tt15341106/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15341106/img",
-      "description": "Padmabhushan, a 25-year-old aspiring writer based out of Vijayawada and his middle class family take us on a roller coaster ride packed with innocuous fun and soft emotions, with their heart in the right place.",
+      "name": "Pindam",
+      "poster": "https://images.metahub.space/poster/small/tt29548562/img",
+      "background": "https://images.metahub.space/background/medium/tt29548562/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29548562/img",
+      "description": "A speech-impaired six-year-old girl becomes the vessel for a powerful spirit hell-bent on destruction.",
       "releaseInfo": "2023",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0473367",
-      "type": "movie",
-      "name": "Jaane Tu... Ya Jaane Na",
-      "poster": "https://images.metahub.space/poster/small/tt0473367/img",
-      "background": "https://images.metahub.space/background/medium/tt0473367/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0473367/img",
-      "description": "Two best friends being convinced that they are not in love search for each other's love.",
-      "releaseInfo": "2008",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt5668770",
-      "type": "movie",
-      "name": "Mardaani 2",
-      "poster": "https://images.metahub.space/poster/small/tt5668770/img",
-      "background": "https://images.metahub.space/background/medium/tt5668770/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5668770/img",
-      "description": "A 21-year old boy Sunny has a penchant for sexually assaulting and killing girls. He's locked horns with top cop Shivani Shivaji Roy. Will she nab him?",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3"
     },
     {
       "id": "tt7690638",
@@ -493,6 +479,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt7690638/img",
       "description": "Soorma is the story of the triumph of the human spirit, about a player, who made headlines for his miraculous comeback after facing a near death experience through sheer determination, hard work and unrelenting passion for the sport.",
       "releaseInfo": "2018",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt15427980",
+      "type": "movie",
+      "name": "Vaathi",
+      "poster": "https://images.metahub.space/poster/small/tt15427980/img",
+      "background": "https://images.metahub.space/background/medium/tt15427980/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15427980/img",
+      "description": "When a private school teacher is assigned to a neglected public school, he must overcome personal and political strife in his fight for education.",
+      "releaseInfo": "2023",
       "imdbRating": "7.3"
     },
     {
@@ -507,47 +504,47 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0995740",
+      "id": "tt35836025",
       "type": "movie",
-      "name": "No Smoking",
-      "poster": "https://images.metahub.space/poster/small/tt0995740/img",
-      "background": "https://images.metahub.space/background/medium/tt0995740/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0995740/img",
-      "description": "A heavily addicted smoker is unprepared for the true price he must pay when he asks a guru's help to kick the habit.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3"
+      "name": "Vishwanath and Sons",
+      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
+      "background": "https://images.metahub.space/background/medium/tt35836025/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt0087363",
+      "id": "tt22297828",
       "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/small/tt0087363/img",
-      "background": "https://images.metahub.space/background/medium/tt0087363/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0087363/img",
-      "description": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
-      "releaseInfo": "1984",
-      "imdbRating": "7.3"
+      "name": "Chor Nikal Ke Bhaga",
+      "poster": "https://images.metahub.space/poster/small/tt22297828/img",
+      "background": "https://images.metahub.space/background/medium/tt22297828/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22297828/img",
+      "description": "A flight attendant and her business partner on a mission to steal diamonds and free themselves from the clutches of a loan shark.At 40,000 feet in the air, the heist goes horribly wrong and turns into a hostage situation.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt0419058",
+      "id": "tt7160070",
       "type": "movie",
-      "name": "Phir Hera Pheri",
-      "poster": "https://images.metahub.space/poster/small/tt0419058/img",
-      "background": "https://images.metahub.space/background/medium/tt0419058/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0419058/img",
-      "description": "A twist of fate changes the lives of Raju, Shyam and Baburao when they get cheated by a fraudster. They must now find a way to repay a loan taken from a dreaded gangster.",
-      "releaseInfo": "2006",
-      "imdbRating": "7.3"
+      "name": "Along with the Gods: The Two Worlds",
+      "poster": "https://images.metahub.space/poster/small/tt7160070/img",
+      "background": "https://images.metahub.space/background/medium/tt7160070/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7160070/img",
+      "description": "After a heroic death, a firefighter navigates the afterlife with the help of three guides.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt2330927",
+      "id": "tt24059780",
       "type": "movie",
-      "name": "Julayi",
-      "poster": "https://images.metahub.space/poster/small/tt2330927/img",
-      "background": "https://images.metahub.space/background/medium/tt2330927/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2330927/img",
-      "description": "After helping the police foil a violent heist, a sharp minded young man must evade the criminal mastermind whose plans he has thwarted.",
-      "releaseInfo": "2012",
+      "name": "Virupaksha",
+      "poster": "https://images.metahub.space/poster/small/tt24059780/img",
+      "background": "https://images.metahub.space/background/medium/tt24059780/img",
+      "logo": "https://images.metahub.space/logo/medium/tt24059780/img",
+      "description": "When a man visits his ancestral village, where terror reigns after a chain of unexplained deaths, he must unravel mystical secrets before it's too late.",
+      "releaseInfo": "2023",
       "imdbRating": "7.2"
     }
   ]

@@ -67,6 +67,17 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0388629/img",
+      "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+      "releaseInfo": "1999–",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt1475582",
       "type": "series",
       "name": "Sherlock",
@@ -78,26 +89,15 @@
       "imdbRating": "9.0"
     },
     {
-      "id": "tt26471411",
+      "id": "tt33094114",
       "type": "series",
-      "name": "When Life Gives You Tangerines",
-      "poster": "https://images.metahub.space/poster/small/tt26471411/img",
-      "background": "https://images.metahub.space/background/medium/tt26471411/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26471411/img",
-      "description": "In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs, proving love endures across time.",
-      "releaseInfo": "2025",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt14650074",
-      "type": "series",
-      "name": "Dhindora",
-      "poster": "https://images.metahub.space/poster/small/tt14650074/img",
-      "background": "https://images.metahub.space/background/medium/tt14650074/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14650074/img",
-      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
-      "releaseInfo": "2021–",
-      "imdbRating": "8.8"
+      "name": "India's Got Latent",
+      "poster": "https://images.metahub.space/poster/small/tt33094114/img",
+      "background": "https://images.metahub.space/background/medium/tt33094114/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33094114/img",
+      "description": "Samay Raina and the guest judges hilariously critique the untapped, undeniably entertaining \"latent\" talents of aspiring performers, testing their self-awareness with a unique scoring system.",
+      "releaseInfo": "2024–",
+      "imdbRating": "8.9"
     },
     {
       "id": "tt5753856",
@@ -122,14 +122,14 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt10986410",
+      "id": "tt0098936",
       "type": "series",
-      "name": "Ted Lasso",
-      "poster": "https://images.metahub.space/poster/small/tt10986410/img",
-      "background": "https://images.metahub.space/background/medium/tt10986410/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
-      "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
-      "releaseInfo": "2020–",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/small/tt0098936/img",
+      "background": "https://images.metahub.space/background/medium/tt0098936/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0098936/img",
+      "description": "An idiosyncratic FBI agent investigates the murder of a young woman in the even more idiosyncratic town of Twin Peaks.",
+      "releaseInfo": "1990–1991",
       "imdbRating": "8.7"
     },
     {
@@ -177,15 +177,26 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt1266020",
+      "id": "tt12343534",
       "type": "series",
-      "name": "Parks and Recreation",
-      "poster": "https://images.metahub.space/poster/small/tt1266020/img",
-      "background": "https://images.metahub.space/background/medium/tt1266020/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1266020/img",
-      "description": "The absurd antics of an Indiana town's public officials as they pursue sundry projects to make their city a better place.",
-      "releaseInfo": "2009–2015",
-      "imdbRating": "8.6"
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
+      "background": "https://images.metahub.space/background/medium/tt12343534/img",
+      "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
+      "description": "After swallowing a cursed relic, kindhearted teenager Yuji Itadori becomes host to the King of Curses and joins a secret school of sorcerers battling monsters born from humanity's darkest emotions.",
+      "releaseInfo": "2020–",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Demon Slayer: Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/small/tt9335498/img",
+      "background": "https://images.metahub.space/background/medium/tt9335498/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9335498/img",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "releaseInfo": "2019–2024",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt4093826",
@@ -196,17 +207,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
       "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
       "releaseInfo": "2017",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://images.metahub.space/poster/small/tt12343534/img",
-      "background": "https://images.metahub.space/background/medium/tt12343534/img",
-      "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
-      "description": "After swallowing a cursed relic, kindhearted teenager Yuji Itadori becomes host to the King of Curses and joins a secret school of sorcerers battling monsters born from humanity's darkest emotions.",
-      "releaseInfo": "2020–",
       "imdbRating": "8.5"
     },
     {
@@ -254,6 +254,17 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt5332206",
+      "type": "series",
+      "name": "Signal",
+      "poster": "https://images.metahub.space/poster/small/tt5332206/img",
+      "background": "https://images.metahub.space/background/medium/tt5332206/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5332206/img",
+      "description": "A cold-case profiler in 2015 and a detective in 1989 work together to solve a series of related murders spanning three decades using a special walkie-talkie to communicate with each other.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt31510819",
       "type": "series",
       "name": "MobLand",
@@ -276,6 +287,17 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
+      "background": "https://images.metahub.space/background/medium/tt1196946/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
+      "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
+      "releaseInfo": "2008–2015",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt6468322",
       "type": "series",
       "name": "Money Heist",
@@ -287,14 +309,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt1196946",
+      "id": "tt15677150",
       "type": "series",
-      "name": "The Mentalist",
-      "poster": "https://images.metahub.space/poster/small/tt1196946/img",
-      "background": "https://images.metahub.space/background/medium/tt1196946/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
-      "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
-      "releaseInfo": "2008–2015",
+      "name": "Shrinking",
+      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+      "background": "https://images.metahub.space/background/medium/tt15677150/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
+      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
+      "releaseInfo": "2023–",
       "imdbRating": "8.2"
     },
     {
@@ -309,26 +331,15 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt9140554",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Loki",
-      "poster": "https://images.metahub.space/poster/small/tt9140554/img",
-      "background": "https://images.metahub.space/background/medium/tt9140554/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9140554/img",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "releaseInfo": "2021–2023",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
+      "releaseInfo": "2023",
       "imdbRating": "8.2"
-    },
-    {
-      "id": "tt38504111",
-      "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
-      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
-      "releaseInfo": "2026–",
-      "imdbRating": "8.1"
     },
     {
       "id": "tt14688458",
@@ -339,6 +350,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt14688458/img",
       "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
       "releaseInfo": "2023–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt38504111",
+      "type": "series",
+      "name": "Small Prophets",
+      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
+      "background": "https://images.metahub.space/background/medium/tt38504111/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
+      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
+      "releaseInfo": "2026–",
       "imdbRating": "8.1"
     },
     {
@@ -353,17 +375,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Widow's Bay",
-      "poster": "https://images.metahub.space/poster/small/tt33332385/img",
-      "background": "https://images.metahub.space/background/medium/tt33332385/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33332385/img",
-      "description": "A skeptical mayor leads the superstitious residents of a cursed New England island.",
-      "releaseInfo": "2026–",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt8772296",
       "type": "series",
       "name": "Euphoria",
@@ -375,13 +386,24 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt7203552",
+      "id": "tt33332385",
       "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
-      "background": "https://images.metahub.space/background/medium/tt7203552/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
-      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
+      "name": "Widow's Bay",
+      "poster": "https://images.metahub.space/poster/small/tt33332385/img",
+      "background": "https://images.metahub.space/background/medium/tt33332385/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33332385/img",
+      "description": "A skeptical mayor leads the superstitious residents of a cursed New England island.",
+      "releaseInfo": "2026–",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt7772588",
+      "type": "series",
+      "name": "For All Mankind",
+      "poster": "https://images.metahub.space/poster/small/tt7772588/img",
+      "background": "https://images.metahub.space/background/medium/tt7772588/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
+      "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
       "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
@@ -397,13 +419,13 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt7772588",
+      "id": "tt7203552",
       "type": "series",
-      "name": "For All Mankind",
-      "poster": "https://images.metahub.space/poster/small/tt7772588/img",
-      "background": "https://images.metahub.space/background/medium/tt7772588/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7772588/img",
-      "description": "In an alternative version of 1969, the Soviet Union beats the United States to the Moon, and the space race continues on for decades with still grander challenges and goals.",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
+      "background": "https://images.metahub.space/background/medium/tt7203552/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
+      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
       "releaseInfo": "2019–2027",
       "imdbRating": "8.1"
     },
@@ -416,17 +438,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0883772/img",
       "description": "Bear Grylls travels the world in search of challenges to his survival skills.",
       "releaseInfo": "2006–2020",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0758790",
-      "type": "series",
-      "name": "The Tudors",
-      "poster": "https://images.metahub.space/poster/small/tt0758790/img",
-      "background": "https://images.metahub.space/background/medium/tt0758790/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0758790/img",
-      "description": "Epic series reveals the scandalous life of a young king whose affairs and obsession with producing a male heir changed marriage, the church, and the world.",
-      "releaseInfo": "2007–2010",
       "imdbRating": "8.1"
     },
     {
@@ -452,26 +463,15 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt26915338",
+      "id": "tt21097264",
       "type": "series",
-      "name": "Gyaarah Gyaarah",
-      "poster": "https://images.metahub.space/poster/small/tt26915338/img",
-      "background": "https://images.metahub.space/background/medium/tt26915338/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26915338/img",
-      "description": "Investigative drama following events in 1990, 2001, 2016. Intertwining storylines blending mysticism, science and mystery across the decades.",
-      "releaseInfo": "2024–",
+      "name": "East of Eden",
+      "poster": "https://images.metahub.space/poster/small/tt21097264/img",
+      "background": "https://images.metahub.space/background/medium/tt21097264/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21097264/img",
+      "description": "In the farmlands of the Salinas Valley in California, successive generations of two families, the Trasks and the Hamiltons, are destined to reenact the fateful story of Cain and Abel.",
+      "releaseInfo": "2026",
       "imdbRating": "8.1"
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://images.metahub.space/poster/small/tt11691774/img",
-      "background": "https://images.metahub.space/background/medium/tt11691774/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
-      "releaseInfo": "2021–",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt20096840",
@@ -482,17 +482,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt20096840/img",
       "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
       "releaseInfo": "2023",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt4643084",
-      "type": "series",
-      "name": "Counterpart",
-      "poster": "https://images.metahub.space/poster/small/tt4643084/img",
-      "background": "https://images.metahub.space/background/medium/tt4643084/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4643084/img",
-      "description": "A cog in a bureaucratic agency discovers his agency is guarding a crossing to a parallel dimension.",
-      "releaseInfo": "2017–2019",
       "imdbRating": "8.0"
     },
     {
@@ -507,6 +496,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+      "background": "https://images.metahub.space/background/medium/tt11691774/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+      "releaseInfo": "2021–",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt9288030",
       "type": "series",
       "name": "Reacher",
@@ -518,14 +518,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt10982034",
+      "id": "tt4643084",
       "type": "series",
-      "name": "Trying",
-      "poster": "https://images.metahub.space/poster/small/tt10982034/img",
-      "background": "https://images.metahub.space/background/medium/tt10982034/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10982034/img",
-      "description": "All Jason and Nikki want is a baby, but it's the one thing they just can't have, so they decide to adopt. With their dysfunctional friends, screwball family, and chaotic lives, will the adoption panel think they're ready to be par...",
-      "releaseInfo": "2020–",
+      "name": "Counterpart",
+      "poster": "https://images.metahub.space/poster/small/tt4643084/img",
+      "background": "https://images.metahub.space/background/medium/tt4643084/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4643084/img",
+      "description": "A cog in a bureaucratic agency discovers his agency is guarding a crossing to a parallel dimension.",
+      "releaseInfo": "2017–2019",
       "imdbRating": "8.0"
     },
     {
@@ -540,15 +540,15 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt4014320",
+      "id": "tt10982034",
       "type": "series",
-      "name": "Kaisi Yeh Yaariaan",
-      "poster": "https://live.metahub.space/poster/small/tt4014320/img",
-      "background": "https://live.metahub.space/background/medium/tt4014320/img",
-      "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
-      "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
-      "releaseInfo": "2014–2023",
-      "imdbRating": "7.9"
+      "name": "Trying",
+      "poster": "https://images.metahub.space/poster/small/tt10982034/img",
+      "background": "https://images.metahub.space/background/medium/tt10982034/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10982034/img",
+      "description": "All Jason and Nikki want is a baby, but it's the one thing they just can't have, so they decide to adopt. With their dysfunctional friends, screwball family, and chaotic lives, will the adoption panel think they're ready to be par...",
+      "releaseInfo": "2020–",
+      "imdbRating": "8.0"
     }
   ]
 }
