@@ -481,16 +481,6 @@
       "imdbRating": 8.2
     },
     {
-      "id": "tt32832648",
-      "type": "series",
-      "name": "Tribhuvan Mishra CA Topper",
-      "poster": "https://images.metahub.space/poster/medium/tt32832648/img",
-      "background": "https://images.metahub.space/background/medium/tt32832648/img",
-      "description": "Middle-class man seeks secret escort services during financial woes. Entangled in lies, murder and gang, he becomes what he once despised - corrupt.",
-      "releaseInfo": 2024,
-      "imdbRating": 7
-    },
-    {
       "id": "tt53126088",
       "type": "series",
       "name": "Bhedh: Sach Ki Keemat",
@@ -499,6 +489,16 @@
       "description": "Set in Bhor, Maharashtra, the series follows a seasoned police officer investigating the brutal murder of a student from an elite college. He uncovers a web of bullying, blackmail, privilege and power, while influential families and the police hierarchy threaten to bury the truth. When the case implicates those he loves, he must choose between his duty as an officer and his instinct as a father.",
       "releaseInfo": 2026,
       "imdbRating": 7.7
+    },
+    {
+      "id": "tt0096542",
+      "type": "series",
+      "name": "Baywatch",
+      "poster": "https://images.metahub.space/poster/medium/tt0096542/img",
+      "background": "https://images.metahub.space/background/medium/tt0096542/img",
+      "description": "Join the Baywatch lifeguards on their thrilling adventures filled with beautiful beaches and those iconic red swimsuits.",
+      "releaseInfo": 1989,
+      "imdbRating": 5.5
     }
   ]
 }
