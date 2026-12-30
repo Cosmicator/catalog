@@ -381,16 +381,6 @@
       "imdbRating": 8.4
     },
     {
-      "id": "tt35077054",
-      "type": "series",
-      "name": "Salakaar",
-      "poster": "https://images.metahub.space/poster/medium/tt35077054/img",
-      "background": "https://images.metahub.space/background/medium/tt35077054/img",
-      "description": "When an undercover agent discovers a plan involving a nuclear weapon, a battle-hardened spymaster must revisit his clandestine history to thwart a catastrophe.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.8
-    },
-    {
       "id": "tt50981651",
       "type": "series",
       "name": "Pyaar Ka Pressure Cooker",
@@ -419,6 +409,16 @@
       "description": "Two struggling biology students, initially rivals for a scholarship, find mutual support and solace, transforming their relationship from competition to companionship.",
       "releaseInfo": 2026,
       "imdbRating": 8.5
+    },
+    {
+      "id": "tt53126088",
+      "type": "series",
+      "name": "Bhedh: Sach Ki Keemat",
+      "poster": "https://images.metahub.space/poster/medium/tt53126088/img",
+      "background": "https://images.metahub.space/background/medium/tt53126088/img",
+      "description": "Set in Bhor, Maharashtra, the series follows a seasoned police officer investigating the brutal murder of a student from an elite college. He uncovers a web of bullying, blackmail, privilege and power, while influential families and the police hierarchy threaten to bury the truth. When the case implicates those he loves, he must choose between his duty as an officer and his instinct as a father.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.7
     },
     {
       "id": "tt11691774",
@@ -468,17 +468,7 @@
       "background": "https://images.metahub.space/background/medium/tt50135636/img",
       "description": "Mr & Mrs Office explores the comedic and chaotic worlds of work-life balance, relationships, and corporate dynamics. The plot centers around a couple navigating the daily grind, combining relatable office tropes with domestic humor and romance.",
       "releaseInfo": 2026,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt53126088",
-      "type": "series",
-      "name": "Bhedh: Sach Ki Keemat",
-      "poster": "https://images.metahub.space/poster/medium/tt53126088/img",
-      "background": "https://images.metahub.space/background/medium/tt53126088/img",
-      "description": "Set in Bhor, Maharashtra, the series follows a seasoned police officer investigating the brutal murder of a student from an elite college. He uncovers a web of bullying, blackmail, privilege and power, while influential families and the police hierarchy threaten to bury the truth. When the case implicates those he loves, he must choose between his duty as an officer and his instinct as a father.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.7
+      "imdbRating": 8
     },
     {
       "id": "tt14688458",
@@ -499,6 +489,16 @@
       "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
       "releaseInfo": 2021,
       "imdbRating": 7.7
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/medium/tt9335498/img",
+      "background": "https://images.metahub.space/background/medium/tt9335498/img",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+      "releaseInfo": 2019,
+      "imdbRating": 8.5
     }
   ]
 }
