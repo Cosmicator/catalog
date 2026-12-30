@@ -21,26 +21,6 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt9420618",
-      "type": "series",
-      "name": "Rangbaaz",
-      "poster": "https://images.metahub.space/poster/medium/tt9420618/img",
-      "background": "https://images.metahub.space/background/medium/tt9420618/img",
-      "description": "Shiv Prakash Shukla a 25 year age boy from Gorakhpur becomes the deadliest gangster of Uttar Pradesh in 1990s. He works for powerful politicians and involves in organised crimes. The state government felt danger from him and form STF to get him killed in a police encounter by tracking his mobile phone location.",
-      "releaseInfo": 2018,
-      "imdbRating": 7.9
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "name": "FROM",
-      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
-      "background": "https://images.metahub.space/background/medium/tt9813792/img",
-      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.7
-    },
-    {
       "id": "tt12004706",
       "type": "series",
       "name": "Panchayat",
@@ -61,16 +41,6 @@
       "imdbRating": 6.8
     },
     {
-      "id": "tt1196946",
-      "type": "series",
-      "name": "The Mentalist",
-      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
-      "background": "https://images.metahub.space/background/medium/tt1196946/img",
-      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
-      "releaseInfo": 2008,
-      "imdbRating": 8.2
-    },
-    {
       "id": "tt5753856",
       "type": "series",
       "name": "Dark",
@@ -81,6 +51,36 @@
       "imdbRating": 8.7
     },
     {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "background": "https://images.metahub.space/background/medium/tt9813792/img",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+      "background": "https://images.metahub.space/background/medium/tt1196946/img",
+      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation.",
+      "releaseInfo": 2008,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt9420618",
+      "type": "series",
+      "name": "Rangbaaz",
+      "poster": "https://images.metahub.space/poster/medium/tt9420618/img",
+      "background": "https://images.metahub.space/background/medium/tt9420618/img",
+      "description": "Shiv Prakash Shukla a 25 year age boy from Gorakhpur becomes the deadliest gangster of Uttar Pradesh in 1990s. He works for powerful politicians and involves in organised crimes. The state government felt danger from him and form STF to get him killed in a police encounter by tracking his mobile phone location.",
+      "releaseInfo": 2018,
+      "imdbRating": 7.9
+    },
+    {
       "id": "tt0944947",
       "type": "series",
       "name": "Game of Thrones",
@@ -89,6 +89,16 @@
       "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond.",
       "releaseInfo": 2011,
       "imdbRating": 9.2
+    },
+    {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – The World Between Us",
+      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
+      "background": "https://images.metahub.space/background/medium/tt27792190/img",
+      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
+      "releaseInfo": 2024,
+      "imdbRating": 7.5
     },
     {
       "id": "tt6473300",
@@ -111,16 +121,6 @@
       "imdbRating": 8.2
     },
     {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall – The World Between Us",
-      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
-      "background": "https://images.metahub.space/background/medium/tt27792190/img",
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark...",
-      "releaseInfo": 2024,
-      "imdbRating": 7.5
-    },
-    {
       "id": "tt29921437",
       "type": "series",
       "name": "Spartacus: House of Ashur",
@@ -128,6 +128,36 @@
       "background": "https://images.metahub.space/background/medium/tt29921437/img",
       "description": "In a world where he survived the events of Spartacus, Ashur clawed his way to power, owning the same ludus that once owned him. Allying with a fierce gladiatrix, Ashur ignites a new kind of spectacle that offends the elite.",
       "releaseInfo": 2025,
+      "imdbRating": 6.6
+    },
+    {
+      "id": "tt11905720",
+      "type": "series",
+      "name": "She",
+      "poster": "https://images.metahub.space/poster/medium/tt11905720/img",
+      "background": "https://images.metahub.space/background/medium/tt11905720/img",
+      "description": "An undercover assignment to expose a drug ring becomes a timid Mumbai constable's road to empowerment as she realizes her dormant sexuality's potential.",
+      "releaseInfo": 2020,
+      "imdbRating": 6.4
+    },
+    {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki",
+      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
+      "background": "https://images.metahub.space/background/medium/tt9140554/img",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
+      "releaseInfo": 2021,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt29261323",
+      "type": "series",
+      "name": "Campus Beats",
+      "poster": "https://images.metahub.space/poster/medium/tt29261323/img",
+      "background": "https://images.metahub.space/background/medium/tt29261323/img",
+      "description": "A GEN Z girl uncovers her hidden dance talents and in the process experiences the true meaning of friendship, love, freedom and justice in a modern dance academy sharply divided by socio-economic class.",
+      "releaseInfo": 2023,
       "imdbRating": 6.6
     },
     {
@@ -141,64 +171,14 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt9288030",
+      "id": "tt5332206",
       "type": "series",
-      "name": "Reacher",
-      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
-      "background": "https://images.metahub.space/background/medium/tt9288030/img",
-      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
-      "releaseInfo": 2022,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt11905720",
-      "type": "series",
-      "name": "She",
-      "poster": "https://images.metahub.space/poster/medium/tt11905720/img",
-      "background": "https://images.metahub.space/background/medium/tt11905720/img",
-      "description": "An undercover assignment to expose a drug ring becomes a timid Mumbai constable's road to empowerment as she realizes her dormant sexuality's potential.",
-      "releaseInfo": 2020,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt21908964",
-      "type": "series",
-      "name": "Call Me Bae",
-      "poster": "https://images.metahub.space/poster/medium/tt21908964/img",
-      "background": "https://images.metahub.space/background/medium/tt21908964/img",
-      "description": "Downsized from heiress to hustler, 'Bae' discovers her most valuable assets aren't her diamonds, but her street-smart style. Broke, but refusing to be broken, she navigates the newsrooms of Mumbai and her better self while breaking news",
-      "releaseInfo": 2024,
-      "imdbRating": 6.1
-    },
-    {
-      "id": "tt1281973",
-      "type": "series",
-      "name": "Bigg Boss",
-      "poster": "https://images.metahub.space/poster/medium/tt1281973/img",
-      "background": "https://images.metahub.space/background/medium/tt1281973/img",
-      "description": "Isolated from the outside world, the contestants live together in a house under the live cameras that monitor their every move. They perform various tasks and avoid eviction to be declared a winner.",
-      "releaseInfo": 2006,
-      "imdbRating": 3.5
-    },
-    {
-      "id": "tt9140554",
-      "type": "series",
-      "name": "Loki",
-      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
-      "background": "https://images.metahub.space/background/medium/tt9140554/img",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”",
-      "releaseInfo": 2021,
-      "imdbRating": 8.2
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "poster": "https://images.metahub.space/poster/medium/tt37196475/img",
-      "background": "https://images.metahub.space/background/medium/tt37196475/img",
-      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.1
+      "name": "Signal",
+      "poster": "https://images.metahub.space/poster/medium/tt5332206/img",
+      "background": "https://images.metahub.space/background/medium/tt5332206/img",
+      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "releaseInfo": 2016,
+      "imdbRating": 8.4
     },
     {
       "id": "tt31510819",
@@ -211,44 +191,14 @@
       "imdbRating": 8.4
     },
     {
-      "id": "tt4746820",
+      "id": "tt9288030",
       "type": "series",
-      "name": "MTV Splitsvilla",
-      "poster": "https://images.metahub.space/poster/medium/tt4746820/img",
-      "background": "https://images.metahub.space/background/medium/tt4746820/img",
-      "description": "Ready to witness the ultimate fight between the rules of science and the laws of love? 10 boys, 10 girls and an Oracle who will decide whether or not a couple makes the perfect match! It's time to 'catch your match', Splitsvilla style!",
-      "releaseInfo": 2008,
-      "imdbRating": 3.8
-    },
-    {
-      "id": "tt29261323",
-      "type": "series",
-      "name": "Campus Beats",
-      "poster": "https://images.metahub.space/poster/medium/tt29261323/img",
-      "background": "https://images.metahub.space/background/medium/tt29261323/img",
-      "description": "A GEN Z girl uncovers her hidden dance talents and in the process experiences the true meaning of friendship, love, freedom and justice in a modern dance academy sharply divided by socio-economic class.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.6
-    },
-    {
-      "id": "tt5332206",
-      "type": "series",
-      "name": "Signal",
-      "poster": "https://images.metahub.space/poster/medium/tt5332206/img",
-      "background": "https://images.metahub.space/background/medium/tt5332206/img",
-      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "releaseInfo": 2016,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
-      "background": "https://images.metahub.space/background/medium/tt33043892/img",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "releaseInfo": 2025,
-      "imdbRating": 9
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
+      "background": "https://images.metahub.space/background/medium/tt9288030/img",
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
+      "releaseInfo": 2022,
+      "imdbRating": 8
     },
     {
       "id": "tt4574334",
@@ -271,124 +221,24 @@
       "imdbRating": 6.8
     },
     {
-      "id": "tt26598805",
+      "id": "tt33043892",
       "type": "series",
-      "name": "Nocturne",
-      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-      "background": "https://images.metahub.space/background/medium/tt26598805/img",
-      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.2
-    },
-    {
-      "id": "tt33094114",
-      "type": "series",
-      "name": "India's Got Latent",
-      "poster": "https://images.metahub.space/poster/medium/tt33094114/img",
-      "background": "https://images.metahub.space/background/medium/tt33094114/img",
-      "description": "India's Got Latent is an Indian Hindi comedy talent show hosted by Samay Raina on YouTube. Inspired by the international Got Talent franchise and Kill Tony, it features a wide variety of acts including singing, dancing, magic, and comedy.",
-      "releaseInfo": 2024,
-      "imdbRating": 8.8
-    },
-    {
-      "id": "tt8014982",
-      "type": "series",
-      "name": "The Body",
-      "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
-      "background": "https://images.metahub.space/background/medium/tt8014982/img",
-      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt14412362",
-      "type": "series",
-      "name": "Chloe",
-      "poster": "https://images.metahub.space/poster/medium/tt14412362/img",
-      "background": "https://images.metahub.space/background/medium/tt14412362/img",
-      "description": "Still living with her mom and working a temporary job, Becky grapples with Instagram-perfect lives.",
-      "releaseInfo": 2022,
-      "imdbRating": 6.7
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
-      "background": "https://images.metahub.space/background/medium/tt11691774/img",
-      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
-      "releaseInfo": 2021,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt28077038",
-      "type": "series",
-      "name": "Pritam and Pedro",
-      "poster": "https://images.metahub.space/poster/medium/tt28077038/img",
-      "background": "https://images.metahub.space/background/medium/tt28077038/img",
-      "description": "When a tech-illiterate Goa cop is demoted to the cyber cell, he must team up with a quirky hacker to track down a minister's kidnapped son and win back his old job.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt50276390",
-      "type": "series",
-      "name": "Mega-Verse：巨星時空對談",
-      "poster": "https://images.metahub.space/poster/medium/tt50276390/img",
-      "background": "https://images.metahub.space/background/medium/tt50276390/img",
-      "description": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
-      "releaseInfo": 2026,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt2531336",
-      "type": "series",
-      "name": "Lupin",
-      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
-      "background": "https://images.metahub.space/background/medium/tt2531336/img",
-      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
-      "releaseInfo": 2021,
-      "imdbRating": 7.5
-    },
-    {
-      "id": "tt14169960",
-      "type": "series",
-      "name": "All of Us Are Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt14169960/img",
-      "background": "https://images.metahub.space/background/medium/tt14169960/img",
-      "description": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out — or turn into one of the rabid infected.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.6
-    },
-    {
-      "id": "tt9096108",
-      "type": "series",
-      "name": "Rasbhari",
-      "poster": "https://images.metahub.space/poster/medium/tt9096108/img",
-      "background": "https://images.metahub.space/background/medium/tt9096108/img",
-      "description": "Nand pursues Shanu, a new English teacher, but their relationship changes when he discovers her supposed alter-ego as the spirit Rasbhari. He tries to save her from accusations of being a witch.",
-      "releaseInfo": 2020,
-      "imdbRating": 2.9
-    },
-    {
-      "id": "tt0388629",
-      "type": "series",
-      "name": "One Piece",
-      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
-      "background": "https://images.metahub.space/background/medium/tt0388629/img",
-      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
-      "releaseInfo": 1999,
+      "name": "Dexter: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "background": "https://images.metahub.space/background/medium/tt33043892/img",
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "releaseInfo": 2025,
       "imdbRating": 9
     },
     {
-      "id": "tt10839422",
+      "id": "tt30003786",
       "type": "series",
-      "name": "Sex/Life",
-      "poster": "https://images.metahub.space/poster/medium/tt10839422/img",
-      "background": "https://images.metahub.space/background/medium/tt10839422/img",
-      "description": "A suburban mother of two takes a fantasy-charged trip down memory lane that sets her very married present on a collision course with her wild child past.",
-      "releaseInfo": 2021,
-      "imdbRating": 5.6
+      "name": "The Great Indian Kapil Show",
+      "poster": "https://images.metahub.space/poster/medium/tt30003786/img",
+      "background": "https://images.metahub.space/background/medium/tt30003786/img",
+      "description": "Comedian Kapil Sharma hosts this laugh-out-loud variety talk show with celebrity guests, hilarious antics and his signature supporting cast.",
+      "releaseInfo": 2024,
+      "imdbRating": 6.5
     },
     {
       "id": "tt14016500",
@@ -401,64 +251,104 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt0903747",
+      "id": "tt14412362",
       "type": "series",
-      "name": "Breaking Bad",
-      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
-      "background": "https://images.metahub.space/background/medium/tt0903747/img",
-      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
-      "releaseInfo": 2008,
-      "imdbRating": 9.5
-    },
-    {
-      "id": "tt35077054",
-      "type": "series",
-      "name": "Salakaar",
-      "poster": "https://images.metahub.space/poster/medium/tt35077054/img",
-      "background": "https://images.metahub.space/background/medium/tt35077054/img",
-      "description": "When an undercover agent discovers a plan involving a nuclear weapon, a battle-hardened spymaster must revisit his clandestine history to thwart a catastrophe.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.8
-    },
-    {
-      "id": "tt8772296",
-      "type": "series",
-      "name": "Euphoria",
-      "poster": "https://images.metahub.space/poster/medium/tt8772296/img",
-      "background": "https://images.metahub.space/background/medium/tt8772296/img",
-      "description": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
-      "releaseInfo": 2019,
-      "imdbRating": 8.1
-    },
-    {
-      "id": "tt29625288",
-      "type": "series",
-      "name": "Akka",
-      "poster": "https://images.metahub.space/poster/medium/tt29625288/img",
-      "background": "https://images.metahub.space/background/medium/tt29625288/img",
-      "description": "In a kingdom ruled by women, matriarch Bhavani faces her biggest threat in Rudra, a ruthless rebel eyeing her land and legacy.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt1442449",
-      "type": "series",
-      "name": "Spartacus",
-      "poster": "https://images.metahub.space/poster/medium/tt1442449/img",
-      "background": "https://images.metahub.space/background/medium/tt1442449/img",
-      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
-      "releaseInfo": 2010,
-      "imdbRating": 8.4
-    },
-    {
-      "id": "tt21331462",
-      "type": "series",
-      "name": "Rangbaaz: Darr Ki Rajneeti",
-      "poster": "https://images.metahub.space/poster/medium/tt21331462/img",
-      "background": "https://images.metahub.space/background/medium/tt21331462/img",
-      "description": "Traces the rise and fall of 'Saheb' Haroon Shah Ali Baig, a gangster-turned-politician, who was much loved and feared in Bihar.",
+      "name": "Chloe",
+      "poster": "https://images.metahub.space/poster/medium/tt14412362/img",
+      "background": "https://images.metahub.space/background/medium/tt14412362/img",
+      "description": "Still living with her mom and working a temporary job, Becky grapples with Instagram-perfect lives.",
       "releaseInfo": 2022,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt33094114",
+      "type": "series",
+      "name": "India's Got Latent",
+      "poster": "https://images.metahub.space/poster/medium/tt33094114/img",
+      "background": "https://images.metahub.space/background/medium/tt33094114/img",
+      "description": "India's Got Latent is an Indian Hindi comedy talent show hosted by Samay Raina on YouTube. Inspired by the international Got Talent franchise and Kill Tony, it features a wide variety of acts including singing, dancing, magic, and comedy.",
+      "releaseInfo": 2024,
+      "imdbRating": 8.8
+    },
+    {
+      "id": "tt14169960",
+      "type": "series",
+      "name": "All of Us Are Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt14169960/img",
+      "background": "https://images.metahub.space/background/medium/tt14169960/img",
+      "description": "A high school becomes ground zero for a zombie virus outbreak. Trapped students must fight their way out — or turn into one of the rabid infected.",
+      "releaseInfo": 2022,
+      "imdbRating": 7.6
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "background": "https://images.metahub.space/background/medium/tt26598805/img",
+      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.2
+    },
+    {
+      "id": "tt0096542",
+      "type": "series",
+      "name": "Baywatch",
+      "poster": "https://images.metahub.space/poster/medium/tt0096542/img",
+      "background": "https://images.metahub.space/background/medium/tt0096542/img",
+      "description": "Join the Baywatch lifeguards on their thrilling adventures filled with beautiful beaches and those iconic red swimsuits.",
+      "releaseInfo": 1989,
+      "imdbRating": 5.5
+    },
+    {
+      "id": "tt4746820",
+      "type": "series",
+      "name": "MTV Splitsvilla",
+      "poster": "https://images.metahub.space/poster/medium/tt4746820/img",
+      "background": "https://images.metahub.space/background/medium/tt4746820/img",
+      "description": "Ready to witness the ultimate fight between the rules of science and the laws of love? 10 boys, 10 girls and an Oracle who will decide whether or not a couple makes the perfect match! It's time to 'catch your match', Splitsvilla style!",
+      "releaseInfo": 2008,
+      "imdbRating": 3.8
+    },
+    {
+      "id": "tt9096108",
+      "type": "series",
+      "name": "Rasbhari",
+      "poster": "https://images.metahub.space/poster/medium/tt9096108/img",
+      "background": "https://images.metahub.space/background/medium/tt9096108/img",
+      "description": "Nand pursues Shanu, a new English teacher, but their relationship changes when he discovers her supposed alter-ego as the spirit Rasbhari. He tries to save her from accusations of being a witch.",
+      "releaseInfo": 2020,
+      "imdbRating": 2.9
+    },
+    {
+      "id": "tt28077038",
+      "type": "series",
+      "name": "Pritam and Pedro",
+      "poster": "https://images.metahub.space/poster/medium/tt28077038/img",
+      "background": "https://images.metahub.space/background/medium/tt28077038/img",
+      "description": "When a tech-illiterate Goa cop is demoted to the cyber cell, he must team up with a quirky hacker to track down a minister's kidnapped son and win back his old job.",
+      "releaseInfo": 2026,
       "imdbRating": 7.7
+    },
+    {
+      "id": "tt15477488",
+      "type": "series",
+      "name": "Farzi",
+      "poster": "https://images.metahub.space/poster/medium/tt15477488/img",
+      "background": "https://images.metahub.space/background/medium/tt15477488/img",
+      "description": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
+      "releaseInfo": 2023,
+      "imdbRating": 8.3
+    },
+    {
+      "id": "tt2531336",
+      "type": "series",
+      "name": "Lupin",
+      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
+      "background": "https://images.metahub.space/background/medium/tt2531336/img",
+      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.5
     },
     {
       "id": "tt39665097",
@@ -471,6 +361,46 @@
       "imdbRating": 7.5
     },
     {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "The Body",
+      "poster": "https://images.metahub.space/poster/medium/tt8014982/img",
+      "background": "https://images.metahub.space/background/medium/tt8014982/img",
+      "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt1442449",
+      "type": "series",
+      "name": "Spartacus",
+      "poster": "https://images.metahub.space/poster/medium/tt1442449/img",
+      "background": "https://images.metahub.space/background/medium/tt1442449/img",
+      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
+      "releaseInfo": 2010,
+      "imdbRating": 8.4
+    },
+    {
+      "id": "tt35077054",
+      "type": "series",
+      "name": "Salakaar",
+      "poster": "https://images.metahub.space/poster/medium/tt35077054/img",
+      "background": "https://images.metahub.space/background/medium/tt35077054/img",
+      "description": "When an undercover agent discovers a plan involving a nuclear weapon, a battle-hardened spymaster must revisit his clandestine history to thwart a catastrophe.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.8
+    },
+    {
+      "id": "tt50981651",
+      "type": "series",
+      "name": "Pyaar Ka Pressure Cooker",
+      "poster": "https://images.metahub.space/poster/medium/tt50981651/img",
+      "background": "https://images.metahub.space/background/medium/tt50981651/img",
+      "description": "Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges or will tensions explode?",
+      "releaseInfo": 2026,
+      "imdbRating": 5.9
+    },
+    {
       "id": "tt11198330",
       "type": "series",
       "name": "House of the Dragon",
@@ -479,6 +409,66 @@
       "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
       "releaseInfo": 2022,
       "imdbRating": 8.2
+    },
+    {
+      "id": "tt36982492",
+      "type": "series",
+      "name": "Sunshine through the Rain",
+      "poster": "https://images.metahub.space/poster/medium/tt36982492/img",
+      "background": "https://images.metahub.space/background/medium/tt36982492/img",
+      "description": "Two struggling biology students, initially rivals for a scholarship, find mutual support and solace, transforming their relationship from competition to companionship.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.5
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+      "background": "https://images.metahub.space/background/medium/tt11691774/img",
+      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief.",
+      "releaseInfo": 2021,
+      "imdbRating": 8
+    },
+    {
+      "id": "tt14650074",
+      "type": "series",
+      "name": "Dhindora",
+      "poster": "https://images.metahub.space/poster/medium/tt14650074/img",
+      "background": "https://images.metahub.space/background/medium/tt14650074/img",
+      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams.",
+      "releaseInfo": 2021,
+      "imdbRating": 8.7
+    },
+    {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The Åre Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt23664162/img",
+      "background": "https://images.metahub.space/background/medium/tt23664162/img",
+      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "releaseInfo": 2025,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+      "background": "https://images.metahub.space/background/medium/tt32375763/img",
+      "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.9
+    },
+    {
+      "id": "tt50135636",
+      "type": "series",
+      "name": "Mr & Mrs Office",
+      "poster": "https://images.metahub.space/poster/medium/tt50135636/img",
+      "background": "https://images.metahub.space/background/medium/tt50135636/img",
+      "description": "Mr & Mrs Office explores the comedic and chaotic worlds of work-life balance, relationships, and corporate dynamics. The plot centers around a couple navigating the daily grind, combining relatable office tropes with domestic humor and romance.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.9
     },
     {
       "id": "tt53126088",
@@ -491,14 +481,24 @@
       "imdbRating": 7.7
     },
     {
-      "id": "tt0096542",
+      "id": "tt14688458",
       "type": "series",
-      "name": "Baywatch",
-      "poster": "https://images.metahub.space/poster/medium/tt0096542/img",
-      "background": "https://images.metahub.space/background/medium/tt0096542/img",
-      "description": "Join the Baywatch lifeguards on their thrilling adventures filled with beautiful beaches and those iconic red swimsuits.",
-      "releaseInfo": 1989,
-      "imdbRating": 5.5
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "background": "https://images.metahub.space/background/medium/tt14688458/img",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface.",
+      "releaseInfo": 2023,
+      "imdbRating": 8.1
+    },
+    {
+      "id": "tt13196080",
+      "type": "series",
+      "name": "Tôkyô Ribenjâzu",
+      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
+      "background": "https://images.metahub.space/background/medium/tt13196080/img",
+      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future.",
+      "releaseInfo": 2021,
+      "imdbRating": 7.7
     }
   ]
 }

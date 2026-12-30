@@ -45,6 +45,17 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
+      "background": "https://images.metahub.space/background/medium/tt1475582/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
+      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
+      "releaseInfo": "2010–2017",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -64,17 +75,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0388629/img",
       "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
       "releaseInfo": "1999–",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://images.metahub.space/poster/small/tt1475582/img",
-      "background": "https://images.metahub.space/background/medium/tt1475582/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1475582/img",
-      "description": "In modern-day London, brilliant but eccentric detective Sherlock Holmes teams with war veteran Dr. John Watson to crack baffling crimes, outwit formidable foes, and aid Scotland Yard with razor-sharp deduction.",
-      "releaseInfo": "2010–2017",
       "imdbRating": "9.0"
     },
     {
@@ -111,17 +111,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt35495073",
-      "type": "series",
-      "name": "Heated Rivalry",
-      "poster": "https://images.metahub.space/poster/small/tt35495073/img",
-      "background": "https://images.metahub.space/background/medium/tt35495073/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
-      "description": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport's expectations.",
-      "releaseInfo": "2025–",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt10986410",
       "type": "series",
       "name": "Ted Lasso",
@@ -130,6 +119,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt10986410/img",
       "description": "American college football coach Ted Lasso is hired to manage AFC Richmond, a struggling English soccer club, and must win over skeptical players, staff, and fans.",
       "releaseInfo": "2020–",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt35495073",
+      "type": "series",
+      "name": "Heated Rivalry",
+      "poster": "https://images.metahub.space/poster/small/tt35495073/img",
+      "background": "https://images.metahub.space/background/medium/tt35495073/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35495073/img",
+      "description": "Two rival hockey stars at the top of their game face an unexpected challenge when they develop feelings for each other, complicating their careers and the sport's expectations.",
+      "releaseInfo": "2025–",
       "imdbRating": "8.7"
     },
     {
@@ -144,15 +144,15 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt11280740",
+      "id": "tt0988824",
       "type": "series",
-      "name": "Severance",
-      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-      "background": "https://images.metahub.space/background/medium/tt11280740/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
-      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.6"
+      "name": "Naruto: Shippuden",
+      "poster": "https://images.metahub.space/poster/small/tt0988824/img",
+      "background": "https://images.metahub.space/background/medium/tt0988824/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0988824/img",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village.",
+      "releaseInfo": "2007–2017",
+      "imdbRating": "8.7"
     },
     {
       "id": "tt4574334",
@@ -164,6 +164,39 @@
       "description": "In 1980s Indiana, a group of young friends witness supernatural forces and secret government exploits. As they search for answers, the children unravel a series of extraordinary mysteries.",
       "releaseInfo": "2016–2025",
       "imdbRating": "8.6"
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt9544034",
+      "type": "series",
+      "name": "The Family Man",
+      "poster": "https://images.metahub.space/poster/small/tt9544034/img",
+      "background": "https://images.metahub.space/background/medium/tt9544034/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9544034/img",
+      "description": "A working man from the National Investigation Agency tries to protect the nation from terrorism, but he also needs to keep his family safe from his secret job.",
+      "releaseInfo": "2019–",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt36982492",
+      "type": "series",
+      "name": "Sunshine Through the Rain",
+      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
+      "background": "https://images.metahub.space/background/medium/tt36982492/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
+      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt9335498",
@@ -185,17 +218,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt12343534/img",
       "description": "After swallowing a cursed relic, kindhearted teenager Yuji Itadori becomes host to the King of Curses and joins a secret school of sorcerers battling monsters born from humanity's darkest emotions.",
       "releaseInfo": "2020–",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt36982492",
-      "type": "series",
-      "name": "Sunshine Through the Rain",
-      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
-      "background": "https://images.metahub.space/background/medium/tt36982492/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
-      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
-      "releaseInfo": "2026",
       "imdbRating": "8.5"
     },
     {
@@ -276,6 +298,17 @@
       "imdbRating": "8.3"
     },
     {
+      "id": "tt15477488",
+      "type": "series",
+      "name": "Farzi",
+      "poster": "https://images.metahub.space/poster/small/tt15477488/img",
+      "background": "https://images.metahub.space/background/medium/tt15477488/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15477488/img",
+      "description": "Talented artist Sunny creates a flawless counterfeit bill, thrusting him into a dangerous world. Unconventional task force officer Michael is determined to eliminate counterfeiting. In this high-stakes chase, neither can afford to...",
+      "releaseInfo": "2023–",
+      "imdbRating": "8.3"
+    },
+    {
       "id": "tt1196946",
       "type": "series",
       "name": "The Mentalist",
@@ -284,39 +317,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt1196946/img",
       "description": "Famous \"psychic\" Patrick Jane outs himself as a fake, and using his heightened observational skills and impeccable knowledge of the human psyche, he works with the police so he can find \"Red John\", the madman who killed his family.",
       "releaseInfo": "2008–2015",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt6468322",
-      "type": "series",
-      "name": "Money Heist",
-      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
-      "background": "https://live.metahub.space/background/medium/tt6468322/img",
-      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
-      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
-      "releaseInfo": "2017–2021",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
-      "background": "https://images.metahub.space/background/medium/tt7441658/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
-      "releaseInfo": "2017–2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "Shrinking",
-      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
-      "background": "https://images.metahub.space/background/medium/tt15677150/img",
-      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
-      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
-      "releaseInfo": "2023–",
       "imdbRating": "8.2"
     },
     {
@@ -331,6 +331,39 @@
       "imdbRating": "8.2"
     },
     {
+      "id": "tt6468322",
+      "type": "series",
+      "name": "Money Heist",
+      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
+      "background": "https://live.metahub.space/background/medium/tt6468322/img",
+      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
+      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
+      "releaseInfo": "2017–2021",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt15677150",
+      "type": "series",
+      "name": "Shrinking",
+      "poster": "https://images.metahub.space/poster/small/tt15677150/img",
+      "background": "https://images.metahub.space/background/medium/tt15677150/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15677150/img",
+      "description": "A grieving therapist starts to tell his clients exactly what he thinks. Ignoring his training and ethics, he finds himself making huge changes to people's lives - including his own.",
+      "releaseInfo": "2023–",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/small/tt7441658/img",
+      "background": "https://images.metahub.space/background/medium/tt7441658/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7441658/img",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus.",
+      "releaseInfo": "2017–2026",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt11198330",
       "type": "series",
       "name": "House of the Dragon",
@@ -339,6 +372,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
       "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt35304338",
+      "type": "series",
+      "name": "Study Group",
+      "poster": "https://images.metahub.space/poster/small/tt35304338/img",
+      "background": "https://images.metahub.space/background/medium/tt35304338/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35304338/img",
+      "description": "A struggling student at Korea's worst high school forms a study group while protecting his classmates with his fighting skills, hoping to overcome academic challenges and secure a spot in college.",
+      "releaseInfo": "2025",
       "imdbRating": "8.2"
     },
     {
@@ -419,28 +463,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt7203552",
-      "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
-      "background": "https://images.metahub.space/background/medium/tt7203552/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
-      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
-      "releaseInfo": "2019–2027",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt8772296",
-      "type": "series",
-      "name": "Euphoria",
-      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
-      "background": "https://images.metahub.space/background/medium/tt8772296/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
-      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
-      "releaseInfo": "2019–2026",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt0883772",
       "type": "series",
       "name": "Man vs. Wild",
@@ -452,6 +474,28 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt7203552",
+      "type": "series",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/small/tt7203552/img",
+      "background": "https://images.metahub.space/background/medium/tt7203552/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7203552/img",
+      "description": "An inside look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the team.",
+      "releaseInfo": "2019–2027",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt14819828",
+      "type": "series",
+      "name": "Business Proposal",
+      "poster": "https://images.metahub.space/poster/small/tt14819828/img",
+      "background": "https://images.metahub.space/background/medium/tt14819828/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14819828/img",
+      "description": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO - and makes a proposal.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt9288030",
       "type": "series",
       "name": "Reacher",
@@ -460,17 +504,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt9288030/img",
       "description": "Itinerant former military policeman Jack Reacher solves crimes and metes out his own brand of street justice. Based on the novels by Lee Child.",
       "releaseInfo": "2022–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://images.metahub.space/poster/small/tt11691774/img",
-      "background": "https://images.metahub.space/background/medium/tt11691774/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
-      "releaseInfo": "2021–",
       "imdbRating": "8.0"
     },
     {
@@ -496,6 +529,17 @@
       "imdbRating": "8.0"
     },
     {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "poster": "https://images.metahub.space/poster/small/tt11691774/img",
+      "background": "https://images.metahub.space/background/medium/tt11691774/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
+      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
+      "releaseInfo": "2021–",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt20096840",
       "type": "series",
       "name": "The Messiah",
@@ -505,50 +549,6 @@
       "description": "It tells the story of Enric, who is heavily impacted by a viral video of a Christian pop band made up of five sisters.",
       "releaseInfo": "2023",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt10982034",
-      "type": "series",
-      "name": "Trying",
-      "poster": "https://images.metahub.space/poster/small/tt10982034/img",
-      "background": "https://images.metahub.space/background/medium/tt10982034/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10982034/img",
-      "description": "All Jason and Nikki want is a baby, but it's the one thing they just can't have, so they decide to adopt. With their dysfunctional friends, screwball family, and chaotic lives, will the adoption panel think they're ready to be par...",
-      "releaseInfo": "2020–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt2137109",
-      "type": "series",
-      "name": "Masters of Sex",
-      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
-      "background": "https://images.metahub.space/background/medium/tt2137109/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
-      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
-      "releaseInfo": "2013–2016",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt4014320",
-      "type": "series",
-      "name": "Kaisi Yeh Yaariaan",
-      "poster": "https://live.metahub.space/poster/small/tt4014320/img",
-      "background": "https://live.metahub.space/background/medium/tt4014320/img",
-      "logo": "https://live.metahub.space/logo/medium/tt4014320/img",
-      "description": "When a small-town girl , Nandini Murty, wins a scholarship to a prestigious Mumbai academy, she clashes with FAB5, the school's elite and arrogant musical clique and it's leader. What begins as a bitter rivalry soon evolves into a passionate, tumultuous romance with the band's enigmatic leader, Manik Malhotra.",
-      "releaseInfo": "2014–2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt33546863",
-      "type": "series",
-      "name": "Off Campus",
-      "poster": "https://images.metahub.space/poster/small/tt33546863/img",
-      "background": "https://images.metahub.space/background/medium/tt33546863/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33546863/img",
-      "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring b...",
-      "releaseInfo": "2026–",
-      "imdbRating": "7.8"
     }
   ]
 }
