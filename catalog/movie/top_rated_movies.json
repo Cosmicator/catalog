@@ -45,15 +45,26 @@
       "imdbRating": "9.1"
     },
     {
-      "id": "tt7391996",
+      "id": "tt27051027",
       "type": "movie",
-      "name": "C/o Kancharapalem",
-      "poster": "https://images.metahub.space/poster/small/tt7391996/img",
-      "background": "https://images.metahub.space/background/medium/tt7391996/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7391996/img",
-      "description": "Four unconventional love stories set in the town and including the people of Kancherapalem.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.8"
+      "name": "Love Li",
+      "poster": "https://images.metahub.space/poster/small/tt27051027/img",
+      "background": "https://images.metahub.space/background/medium/tt27051027/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27051027/img",
+      "description": "Follows an Orphan who later becomes a gangster when he grows up",
+      "releaseInfo": "2024",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt20850406",
+      "type": "movie",
+      "name": "Sita Ramam",
+      "poster": "https://images.metahub.space/poster/small/tt20850406/img",
+      "background": "https://images.metahub.space/background/medium/tt20850406/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20850406/img",
+      "description": "A soldier receives a life-changing letter from a woman named Sita, leading to a beautiful romance. Their love story takes an unexpected turn when he returns to his military post in Kashmir and faces imprisonment.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5"
     },
     {
       "id": "tt33764258",
@@ -67,17 +78,6 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt8110330",
-      "type": "movie",
-      "name": "Dil Bechara",
-      "poster": "https://images.metahub.space/poster/small/tt8110330/img",
-      "background": "https://images.metahub.space/background/medium/tt8110330/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8110330/img",
-      "description": "The emotional journey of two hopelessly-in-love youngsters; a young girl, Kizie, who is suffering from cancer; and Manny, a boy Kizie meets at a support group.",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt7060344",
       "type": "movie",
       "name": "Ratsasan",
@@ -89,26 +89,15 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt6148156",
+      "id": "tt10214826",
       "type": "movie",
-      "name": "Vikram Vedha",
-      "poster": "https://images.metahub.space/poster/small/tt6148156/img",
-      "background": "https://images.metahub.space/background/medium/tt6148156/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6148156/img",
-      "description": "Vikram, a no-nonsense police officer, accompanied by Simon, his partner, is on the hunt to capture Vedha, a smuggler and a murderer. Vedha tries to change Vikram's life, which leads to a conflict.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt5005684",
-      "type": "movie",
-      "name": "Nil Battey Sannata",
-      "poster": "https://images.metahub.space/poster/small/tt5005684/img",
-      "background": "https://images.metahub.space/background/medium/tt5005684/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5005684/img",
-      "description": "A story about a single woman (a Mom) and dreams on her Daughter.",
-      "releaseInfo": "2015",
-      "imdbRating": "8.2"
+      "name": "Agent Sai Srinivasa Athreya",
+      "poster": "https://images.metahub.space/poster/small/tt10214826/img",
+      "background": "https://images.metahub.space/background/medium/tt10214826/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10214826/img",
+      "description": "Agent Sai Srinivasa Athreya is an authentic humorous investigative thriller revolving around the adventures of a detective based out of Nellore.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt12042730",
@@ -118,39 +107,6 @@
       "background": "https://images.metahub.space/background/medium/tt12042730/img",
       "logo": "https://images.metahub.space/logo/medium/tt12042730/img",
       "description": "A science teacher wakes up alone on a spaceship. As his memory returns, he uncovers a mission to stop a mysterious substance killing Earth's sun, and realizes that an unexpected friendship may be the key.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0374887",
-      "type": "movie",
-      "name": "Munna Bhai M.B.B.S.",
-      "poster": "https://images.metahub.space/poster/small/tt0374887/img",
-      "background": "https://images.metahub.space/background/medium/tt0374887/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0374887/img",
-      "description": "A gangster sets out to fulfill his father's dream of becoming a doctor.",
-      "releaseInfo": "2003",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt2877108",
-      "type": "movie",
-      "name": "Soodhu Kavvum",
-      "poster": "https://images.metahub.space/poster/small/tt2877108/img",
-      "background": "https://images.metahub.space/background/medium/tt2877108/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2877108/img",
-      "description": "Das, with his team, kidnap Arumai, son of a politician, who has been planning his own kidnapping to extract money from his father. Problems arise, when an insane cop is brought to handle the case.",
-      "releaseInfo": "2013",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt42903440",
-      "type": "movie",
-      "name": "Dad, I Want to Talk...",
-      "poster": "https://live.metahub.space/poster/small/tt42903440/img",
-      "background": "https://live.metahub.space/background/medium/tt42903440/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42903440/img",
-      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot.",
       "releaseInfo": "2026",
       "imdbRating": "8.2"
     },
@@ -166,37 +122,26 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt0057935",
+      "id": "tt42903440",
       "type": "movie",
-      "name": "Charulata",
-      "poster": "https://images.metahub.space/poster/small/tt0057935/img",
-      "background": "https://images.metahub.space/background/medium/tt0057935/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0057935/img",
-      "description": "The lonely wife of a newspaper editor falls in love with her visiting cousin-in-law, who shares her love for literature.",
-      "releaseInfo": "1964",
-      "imdbRating": "8.1"
+      "name": "Dad, I Want to Talk...",
+      "poster": "https://live.metahub.space/poster/small/tt42903440/img",
+      "background": "https://live.metahub.space/background/medium/tt42903440/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42903440/img",
+      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
     },
     {
-      "id": "tt0104561",
+      "id": "tt5005684",
       "type": "movie",
-      "name": "Jo Jeeta Wohi Sikandar",
-      "poster": "https://images.metahub.space/poster/small/tt0104561/img",
-      "background": "https://images.metahub.space/background/medium/tt0104561/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0104561/img",
-      "description": "A rich brat and a poor chap try to woo a girl, with their rivalry culminating in the most prestigious college event - the marathon cycle race.",
-      "releaseInfo": "1992",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt2075108",
-      "type": "movie",
-      "name": "22 Shey Shraban",
-      "poster": "https://images.metahub.space/poster/small/tt2075108/img",
-      "background": "https://images.metahub.space/background/medium/tt2075108/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2075108/img",
-      "description": "An ex-cop is hired to track down a serial killer who carries out his killings according to Bengali poetry.",
-      "releaseInfo": "2011",
-      "imdbRating": "8.1"
+      "name": "Nil Battey Sannata",
+      "poster": "https://images.metahub.space/poster/small/tt5005684/img",
+      "background": "https://images.metahub.space/background/medium/tt5005684/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5005684/img",
+      "description": "A story about a single woman (a Mom) and dreams on her Daughter.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt29623480",
@@ -207,28 +152,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt29623480/img",
       "description": "A sentient robot stranded on an uninhabited island raises an orphaned gosling while trying to fit in with the local wildlife.",
       "releaseInfo": "2024",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0200087",
-      "type": "movie",
-      "name": "Sarfarosh",
-      "poster": "https://images.metahub.space/poster/small/tt0200087/img",
-      "background": "https://images.metahub.space/background/medium/tt0200087/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0200087/img",
-      "description": "After his brother is killed and father severely injured by terrorists, a young med student quits his studies to join the Indian Police Service to wipe out the terrorists.",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt10545484",
-      "type": "movie",
-      "name": "Evaru",
-      "poster": "https://images.metahub.space/poster/small/tt10545484/img",
-      "background": "https://images.metahub.space/background/medium/tt10545484/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10545484/img",
-      "description": "Sub-inspector Vikram Vasudev is entrusted with the task of investigating the murder of a high ranking officer who was killed by his alleged rape victim. When he delves deeper into the case he uncovers some surprising facts.",
-      "releaseInfo": "2019",
       "imdbRating": "8.1"
     },
     {
@@ -243,17 +166,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt10919240",
-      "type": "movie",
-      "name": "Malik",
-      "poster": "https://images.metahub.space/poster/small/tt10919240/img",
-      "background": "https://images.metahub.space/background/medium/tt10919240/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10919240/img",
-      "description": "A past ridden with crime, death and pain is recounted to Freddy, a juvenile criminal, who has been assigned to eliminate his estranged uncle Sulaiman, an aging patriarch, while behind bars.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt21108804",
       "type": "movie",
       "name": "Phule",
@@ -262,17 +174,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt21108804/img",
       "description": "A biopic on Jyotiba and Savitribai Phule, considered to be a pioneering couple in India’s societal history. They are often credited for underlining the importance of the girls’ education and self-dependence.",
       "releaseInfo": "2025",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0222012",
-      "type": "movie",
-      "name": "Hey Ram",
-      "poster": "https://images.metahub.space/poster/small/tt0222012/img",
-      "background": "https://images.metahub.space/background/medium/tt0222012/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0222012/img",
-      "description": "Saketh Ram's wife is raped and killed during direct action day riots in Calcutta. He is convinced that Mahatma Gandhi is responsible for all the problems happening in the country and sets out to kill him.",
-      "releaseInfo": "2000",
       "imdbRating": "8.0"
     },
     {
@@ -298,6 +199,17 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt1214961",
+      "type": "movie",
+      "name": "Happy Days",
+      "poster": "https://images.metahub.space/poster/small/tt1214961/img",
+      "background": "https://images.metahub.space/background/medium/tt1214961/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1214961/img",
+      "description": "A group of eight youngsters from an engineering college form an unbreakable friendship after going through various struggles together.",
+      "releaseInfo": "2007",
+      "imdbRating": "7.9"
+    },
+    {
       "id": "tt14849194",
       "type": "movie",
       "name": "The Holdovers",
@@ -307,17 +219,6 @@
       "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
       "releaseInfo": "2023",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt28184712",
-      "type": "movie",
-      "name": "Parking",
-      "poster": "https://images.metahub.space/poster/small/tt28184712/img",
-      "background": "https://images.metahub.space/background/medium/tt28184712/img",
-      "logo": "https://images.metahub.space/logo/medium/tt28184712/img",
-      "description": "An elderly man and a youngster who are tenants sharing two different floors of an individual house fight over a parking space.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt37287335",
@@ -339,28 +240,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
       "description": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
       "releaseInfo": "1990",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0460791",
-      "type": "movie",
-      "name": "The Fall",
-      "poster": "https://images.metahub.space/poster/small/tt0460791/img",
-      "background": "https://images.metahub.space/background/medium/tt0460791/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0460791/img",
-      "description": "In 1920s Los Angeles, a bedridden patient in a hospital captivates a young girl with a fantastic tale of heroes, myths, and villains on a desert island.",
-      "releaseInfo": "2008",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0195002",
-      "type": "movie",
-      "name": "Kaun?",
-      "poster": "https://images.metahub.space/poster/small/tt0195002/img",
-      "background": "https://images.metahub.space/background/medium/tt0195002/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0195002/img",
-      "description": "While alone in the house, a woman hears news of serial killer on the loose. And then a stranger rings the doorbell...",
-      "releaseInfo": "1999",
       "imdbRating": "7.8"
     },
     {
@@ -386,14 +265,25 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt32495687",
+      "id": "tt4434004",
       "type": "movie",
-      "name": "Sookshma Darshini",
-      "poster": "https://images.metahub.space/poster/small/tt32495687/img",
-      "background": "https://images.metahub.space/background/medium/tt32495687/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32495687/img",
-      "description": "Manuel returns with his mother to their former home in a middle-class neighbourhood. Suspicious of his intentions, Priyadarshini and her friends begin gathering clues, convinced he may be hiding something sinister.",
-      "releaseInfo": "2024",
+      "name": "Udta Punjab",
+      "poster": "https://images.metahub.space/poster/small/tt4434004/img",
+      "background": "https://images.metahub.space/background/medium/tt4434004/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4434004/img",
+      "description": "A story that revolves around drug abuse in the affluent north Indian State of Punjab and how the youth there have succumbed to it en-masse resulting in a socio-economic decline.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt26691319",
+      "type": "movie",
+      "name": "Good Night",
+      "poster": "https://images.metahub.space/poster/small/tt26691319/img",
+      "background": "https://images.metahub.space/background/medium/tt26691319/img",
+      "logo": "https://images.metahub.space/logo/medium/tt26691319/img",
+      "description": "A simple boy-next-door whose biggest problem in life is his snoring, falls in love with a girl. Follow how the couple overcome his sleeping problem while living together.",
+      "releaseInfo": "2023",
       "imdbRating": "7.7"
     },
     {
@@ -406,17 +296,6 @@
       "description": "In Shanghai, China in the 1940s, a wannabe gangster aspires to join the notorious \"Axe Gang\" while residents of a housing complex exhibit extraordinary powers in defending their turf.",
       "releaseInfo": "2005",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt6129302",
-      "type": "movie",
-      "name": "Bhavesh Joshi Superhero",
-      "poster": "https://images.metahub.space/poster/small/tt6129302/img",
-      "background": "https://images.metahub.space/background/medium/tt6129302/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6129302/img",
-      "description": "The origin story of Bhavesh Joshi, an Indian superhero, who sets out to fulfill his slain friend's wish to clean and reform the country, by training himself to fight and wearing a mask.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6"
     },
     {
       "id": "tt4916630",
@@ -441,14 +320,14 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt7179784",
+      "id": "tt0371735",
       "type": "movie",
-      "name": "Irumbu Thirai",
-      "poster": "https://images.metahub.space/poster/small/tt7179784/img",
-      "background": "https://images.metahub.space/background/medium/tt7179784/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7179784/img",
-      "description": "A soldier takes on a gang of cyber criminals when money goes missing from his account.",
-      "releaseInfo": "2018",
+      "name": "Hungama",
+      "poster": "https://images.metahub.space/poster/small/tt0371735/img",
+      "background": "https://images.metahub.space/background/medium/tt0371735/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0371735/img",
+      "description": "The story of a bunch of misfits whose misconception about each others backgrounds end up in a series of chaotic, yet comic outcomes.",
+      "releaseInfo": "2003",
       "imdbRating": "7.6"
     },
     {
@@ -474,14 +353,36 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt1714832",
+      "id": "tt8108206",
       "type": "movie",
-      "name": "Do Dooni Chaar",
-      "poster": "https://images.metahub.space/poster/small/tt1714832/img",
-      "background": "https://images.metahub.space/background/medium/tt1714832/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1714832/img",
-      "description": "A middle class family in India tries to buy a new car.",
-      "releaseInfo": "2010",
+      "name": "Saand Ki Aankh",
+      "poster": "https://images.metahub.space/poster/small/tt8108206/img",
+      "background": "https://images.metahub.space/background/medium/tt8108206/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8108206/img",
+      "description": "Both over the age of 60, Chandro Tomar and Prakashi Tomar inspire other women in India when they demonstrate their expert sharpshooting skills.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt14418234",
+      "type": "movie",
+      "name": "State of Siege: Temple Attack",
+      "poster": "https://images.metahub.space/poster/small/tt14418234/img",
+      "background": "https://images.metahub.space/background/medium/tt14418234/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14418234/img",
+      "description": "Inspired by true events, the film narrates the heroic tale of NSG commandos, who step in to save innocent people when terrorists attack a temple in Gujarat.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0107808",
+      "type": "movie",
+      "name": "A Perfect World",
+      "poster": "https://images.metahub.space/poster/small/tt0107808/img",
+      "background": "https://images.metahub.space/background/medium/tt0107808/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0107808/img",
+      "description": "A kidnapped boy strikes up a friendship with his captor, an escaped convict on the run from the law, while the search for him continues.",
+      "releaseInfo": "1993",
       "imdbRating": "7.5"
     },
     {
@@ -496,14 +397,14 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1395054",
+      "id": "tt0473367",
       "type": "movie",
-      "name": "Once Upon a Time in Mumbaai",
-      "poster": "https://images.metahub.space/poster/small/tt1395054/img",
-      "background": "https://images.metahub.space/background/medium/tt1395054/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1395054/img",
-      "description": "As a smuggler rises to power in in 1970s Mumbai, a younger gangster seeks to overthrow him and a police officer is caught in the middle.",
-      "releaseInfo": "2010",
+      "name": "Jaane Tu... Ya Jaane Na",
+      "poster": "https://images.metahub.space/poster/small/tt0473367/img",
+      "background": "https://images.metahub.space/background/medium/tt0473367/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0473367/img",
+      "description": "Two best friends being convinced that they are not in love search for each other's love.",
+      "releaseInfo": "2008",
       "imdbRating": "7.4"
     },
     {
@@ -518,6 +419,17 @@
       "imdbRating": "7.4"
     },
     {
+      "id": "tt7888964",
+      "type": "movie",
+      "name": "Nobody",
+      "poster": "https://images.metahub.space/poster/small/tt7888964/img",
+      "background": "https://images.metahub.space/background/medium/tt7888964/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7888964/img",
+      "description": "A docile family man slowly reveals his true character after his house gets burgled by two petty thieves, which, coincidentally, leads him into a bloody war with a Russian crime boss.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt1262426",
       "type": "movie",
       "name": "Wicked",
@@ -529,14 +441,47 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt8737614",
+      "id": "tt0419058",
       "type": "movie",
-      "name": "Majili",
-      "poster": "https://images.metahub.space/poster/small/tt8737614/img",
-      "background": "https://images.metahub.space/background/medium/tt8737614/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8737614/img",
-      "description": "After being abandoned by his lover, Anshu, Poorna takes to alcohol and is forced to marry his neighbour, Sravani. However, he soon discovers her unrequited love for him and falls for her.",
-      "releaseInfo": "2019",
+      "name": "Phir Hera Pheri",
+      "poster": "https://images.metahub.space/poster/small/tt0419058/img",
+      "background": "https://images.metahub.space/background/medium/tt0419058/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0419058/img",
+      "description": "A twist of fate changes the lives of Raju, Shyam and Baburao when they get cheated by a fraudster. They must now find a way to repay a loan taken from a dreaded gangster.",
+      "releaseInfo": "2006",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0100095",
+      "type": "movie",
+      "name": "Maine Pyar Kiya",
+      "poster": "https://images.metahub.space/poster/small/tt0100095/img",
+      "background": "https://images.metahub.space/background/medium/tt0100095/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0100095/img",
+      "description": "After Suman's father leaves her in the care of another family while he travels abroad, she falls in love with Prem. However, in order to for them to marry, Prem has to prove to Suman's father that he is not the same as his own dad.",
+      "releaseInfo": "1989",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt2469980",
+      "type": "movie",
+      "name": "Mirchi",
+      "poster": "https://images.metahub.space/poster/small/tt2469980/img",
+      "background": "https://images.metahub.space/background/medium/tt2469980/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2469980/img",
+      "description": "A man returns to his country in order, ostensibly, to reform his girlfriend's violent family, but he seems to have a strange connection and a rather dark past.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt1182937",
+      "type": "movie",
+      "name": "Rab Ne Bana Di Jodi",
+      "poster": "https://images.metahub.space/poster/small/tt1182937/img",
+      "background": "https://images.metahub.space/background/medium/tt1182937/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1182937/img",
+      "description": "A boring, reserved husband secretly becomes a lively, confident stranger to woo his own unaware wife only to make her fall head over heels for his dashing alter ego.",
+      "releaseInfo": "2008",
       "imdbRating": "7.2"
     },
     {
@@ -549,6 +494,61 @@
       "description": "A father fights fiercely against ruthless kidnappers to save his abducted daughter.",
       "releaseInfo": "2026",
       "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "Vishwanath and Sons",
+      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
+      "background": "https://images.metahub.space/background/medium/tt35836025/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt22297828",
+      "type": "movie",
+      "name": "Chor Nikal Ke Bhaga",
+      "poster": "https://images.metahub.space/poster/small/tt22297828/img",
+      "background": "https://images.metahub.space/background/medium/tt22297828/img",
+      "logo": "https://images.metahub.space/logo/medium/tt22297828/img",
+      "description": "A flight attendant and her business partner on a mission to steal diamonds and free themselves from the clutches of a loan shark.At 40,000 feet in the air, the heist goes horribly wrong and turns into a hostage situation.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/small/tt7526136/img",
+      "background": "https://images.metahub.space/background/medium/tt7526136/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7526136/img",
+      "description": "After a harrowing plane crash, Special Forces veteran James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt29224742",
+      "type": "movie",
+      "name": "Razakar: The Silent Genocide of Hyderabad",
+      "poster": "https://images.metahub.space/poster/small/tt29224742/img",
+      "background": "https://images.metahub.space/background/medium/tt29224742/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29224742/img",
+      "description": "Revolves around the Hyderabad Liberation Movement of 1948. Capture the struggles of Telangana and its people in the early days of Independence to reclaim their religion and identity in the face of military and political oppression.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt27906902",
+      "type": "movie",
+      "name": "Chakravyuham: The Trap",
+      "poster": "https://images.metahub.space/poster/small/tt27906902/img",
+      "background": "https://images.metahub.space/background/medium/tt27906902/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27906902/img",
+      "description": "Siri, a business partner and a housewife, was found with her throat slit. The investigation officer tries to solve the case. Can he figure out who killed her and why?",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1"
     }
   ]
 }

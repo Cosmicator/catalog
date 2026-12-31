@@ -71,16 +71,6 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt0085334",
-      "type": "movie",
-      "name": "A Christmas Story",
-      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
-      "background": "https://images.metahub.space/background/medium/tt0085334/img",
-      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
-      "releaseInfo": 1983,
-      "imdbRating": 7.9
-    },
-    {
       "id": "tt39139918",
       "type": "movie",
       "name": "Cosmic Samson",
@@ -99,6 +89,16 @@
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "releaseInfo": 2026,
       "imdbRating": 7.3
+    },
+    {
+      "id": "tt0085334",
+      "type": "movie",
+      "name": "A Christmas Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
+      "background": "https://images.metahub.space/background/medium/tt0085334/img",
+      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift.",
+      "releaseInfo": 1983,
+      "imdbRating": 7.9
     },
     {
       "id": "tt0241527",
@@ -151,16 +151,6 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt35309713",
-      "type": "movie",
-      "name": "Citizen Vigilante",
-      "poster": "https://images.metahub.space/poster/medium/tt35309713/img",
-      "background": "https://images.metahub.space/background/medium/tt35309713/img",
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.7
-    },
-    {
       "id": "tt7526136",
       "type": "movie",
       "name": "Heart of the Beast",
@@ -191,14 +181,14 @@
       "imdbRating": 7.3
     },
     {
-      "id": "tt36591419",
+      "id": "tt33318732",
       "type": "movie",
-      "name": "Man Finds Tape",
-      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
-      "background": "https://images.metahub.space/background/medium/tt36591419/img",
-      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.2
+      "name": "Jailer 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
+      "background": "https://images.metahub.space/background/medium/tt33318732/img",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.5
     },
     {
       "id": "tt48954397",
@@ -211,6 +201,16 @@
       "imdbRating": 7.9
     },
     {
+      "id": "tt36591419",
+      "type": "movie",
+      "name": "Man Finds Tape",
+      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
+      "background": "https://images.metahub.space/background/medium/tt36591419/img",
+      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
+      "releaseInfo": 2025,
+      "imdbRating": 5.2
+    },
+    {
       "id": "tt7060344",
       "type": "movie",
       "name": "Ratsasan",
@@ -219,6 +219,16 @@
       "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases.",
       "releaseInfo": 2018,
       "imdbRating": 8.3
+    },
+    {
+      "id": "tt0092654",
+      "type": "movie",
+      "name": "The Big Easy",
+      "poster": "https://images.metahub.space/poster/medium/tt0092654/img",
+      "background": "https://images.metahub.space/background/medium/tt0092654/img",
+      "description": "Remy McSwain is a New Orleans police lieutenant who investigates the murder of a local mobster. His investigation leads him to suspect that fellow members of the police force may be involved.",
+      "releaseInfo": 1986,
+      "imdbRating": 6.5
     },
     {
       "id": "tt33321821",
@@ -241,16 +251,6 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
-      "background": "https://images.metahub.space/background/medium/tt33318732/img",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.5
-    },
-    {
       "id": "tt4916630",
       "type": "movie",
       "name": "Just Mercy",
@@ -259,16 +259,6 @@
       "description": "The powerful true story of Harvard-educated lawyer Bryan Stevenson, who goes to Alabama to defend the disenfranchised and wrongly condemned — including Walter McMillian, a man sentenced to death despite evidence proving his innocence. Bryan fights tirelessly for Walter with the system stacked against them.",
       "releaseInfo": 2019,
       "imdbRating": 7.6
-    },
-    {
-      "id": "tt27730178",
-      "type": "movie",
-      "name": "G.O.A.T",
-      "poster": "https://images.metahub.space/poster/medium/tt27730178/img",
-      "background": "https://images.metahub.space/background/medium/tt27730178/img",
-      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
-      "releaseInfo": 2026,
-      "imdbRating": 8.9
     },
     {
       "id": "tt44090278",
@@ -291,16 +281,6 @@
       "imdbRating": 7.3
     },
     {
-      "id": "tt0092654",
-      "type": "movie",
-      "name": "The Big Easy",
-      "poster": "https://images.metahub.space/poster/medium/tt0092654/img",
-      "background": "https://images.metahub.space/background/medium/tt0092654/img",
-      "description": "Remy McSwain is a New Orleans police lieutenant who investigates the murder of a local mobster. His investigation leads him to suspect that fellow members of the police force may be involved.",
-      "releaseInfo": 1986,
-      "imdbRating": 6.5
-    },
-    {
       "id": "tt27050858",
       "type": "movie",
       "name": "Drishyam: The Conclusion",
@@ -319,6 +299,16 @@
       "description": "A detective agency run by women helps others accusing their partners of betrayal.",
       "releaseInfo": 2026,
       "imdbRating": 4.3
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://images.metahub.space/poster/medium/tt27730178/img",
+      "background": "https://images.metahub.space/background/medium/tt27730178/img",
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.9
     },
     {
       "id": "tt35856037",
@@ -361,16 +351,6 @@
       "imdbRating": 7.6
     },
     {
-      "id": "tt11540284",
-      "type": "movie",
-      "name": "8-Bit Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
-      "background": "https://images.metahub.space/background/medium/tt11540284/img",
-      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
-      "releaseInfo": 2021,
-      "imdbRating": 6.7
-    },
-    {
       "id": "tt32261958",
       "type": "movie",
       "name": "Verity",
@@ -401,16 +381,6 @@
       "imdbRating": 5.6
     },
     {
-      "id": "tt34284946",
-      "type": "movie",
-      "name": "I'm Game",
-      "poster": "https://images.metahub.space/poster/medium/tt34284946/img",
-      "background": "https://images.metahub.space/background/medium/tt34284946/img",
-      "description": "A fearless gambler who trusts luck more than life gets caught in a series of crazy and unexpected events that turn his world upside down.",
-      "releaseInfo": 2026,
-      "imdbRating": 5.9
-    },
-    {
       "id": "tt28037987",
       "type": "movie",
       "name": "Saiyaara",
@@ -421,14 +391,24 @@
       "imdbRating": 6.3
     },
     {
-      "id": "tt0374887",
+      "id": "tt11540284",
       "type": "movie",
-      "name": "Munna Bhai M.B.B.S.",
-      "poster": "https://images.metahub.space/poster/medium/tt0374887/img",
-      "background": "https://images.metahub.space/background/medium/tt0374887/img",
-      "description": "A gangster sets out to fulfill his father's dream of becoming a doctor.",
-      "releaseInfo": 2003,
-      "imdbRating": 8.2
+      "name": "8-Bit Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt11540284/img",
+      "background": "https://images.metahub.space/background/medium/tt11540284/img",
+      "description": "In 1980s Chicago, an 11-year-old sets out on a quest to get the Christmas gift of his generation: the Nintendo Entertainment System.",
+      "releaseInfo": 2021,
+      "imdbRating": 6.7
+    },
+    {
+      "id": "tt0107808",
+      "type": "movie",
+      "name": "A Perfect World",
+      "poster": "https://images.metahub.space/poster/medium/tt0107808/img",
+      "background": "https://images.metahub.space/background/medium/tt0107808/img",
+      "description": "A kidnapped boy strikes up a friendship with his captor: an escaped convict on the run from the law, headed by an honorable U.S. Marshal.",
+      "releaseInfo": 1993,
+      "imdbRating": 7.5
     },
     {
       "id": "tt35836025",
@@ -498,7 +478,27 @@
       "background": "https://images.metahub.space/background/medium/tt41075537/img",
       "description": "When urban chaos erupts around them, a band of honour-bound thieves must pull off a dangerous escape together, refusing to abandon each other despite deadly obstacles in their path.",
       "releaseInfo": 2026,
-      "imdbRating": 4.1
+      "imdbRating": 4
+    },
+    {
+      "id": "tt0077523",
+      "type": "movie",
+      "name": "Every Which Way but Loose",
+      "poster": "https://images.metahub.space/poster/medium/tt0077523/img",
+      "background": "https://images.metahub.space/background/medium/tt0077523/img",
+      "description": "Philo Beddoe is your regular, easygoing, truck-driving guy. He's also the best bar-room brawler west of the Rockies. And he lives with a 165-pound orangutan named Clyde. Like other guys, Philo finally falls in love - with a flighty singer who leads him on a screwball chase across the American Southwest. Nothing's in the way except a motorcycle gang, some cops, and legendary brawler Tank Murdock.",
+      "releaseInfo": 1978,
+      "imdbRating": 6.3
+    },
+    {
+      "id": "tt31195136",
+      "type": "movie",
+      "name": "Normal",
+      "poster": "https://images.metahub.space/poster/medium/tt31195136/img",
+      "background": "https://images.metahub.space/background/medium/tt31195136/img",
+      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive.",
+      "releaseInfo": 2026,
+      "imdbRating": 6.3
     }
   ]
 }
