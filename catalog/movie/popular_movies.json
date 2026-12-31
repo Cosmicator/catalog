@@ -21,14 +21,44 @@
       "imdbRating": 6.4
     },
     {
-      "id": "tt2424988",
+      "id": "tt6148156",
       "type": "movie",
-      "name": "Gabbar Is Back",
-      "poster": "https://images.metahub.space/poster/medium/tt2424988/img",
-      "background": "https://images.metahub.space/background/medium/tt2424988/img",
-      "description": "After a vengeful college professor targets corruption in the government, he adopts the name \"Gabbar\" and becomes a hero to a weary public.",
-      "releaseInfo": 2015,
-      "imdbRating": 7
+      "name": "Vikram Vedha",
+      "poster": "https://images.metahub.space/poster/medium/tt6148156/img",
+      "background": "https://images.metahub.space/background/medium/tt6148156/img",
+      "description": "Vikram, a no-nonsense police officer, accompanied by Simon, his partner, is on the hunt to capture Vedha, a smuggler and a murderer. Vedha tries to change Vikram's life, which leads to a conflict.",
+      "releaseInfo": 2017,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt27811608",
+      "type": "movie",
+      "name": "Nakhrewaalii",
+      "poster": "https://images.metahub.space/poster/medium/tt27811608/img",
+      "background": "https://images.metahub.space/background/medium/tt27811608/img",
+      "description": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+      "releaseInfo": 2026,
+      "imdbRating": 4.9
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter and the Philosopher's Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
+      "background": "https://images.metahub.space/background/medium/tt0241527/img",
+      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "releaseInfo": 2001,
+      "imdbRating": 7.7
+    },
+    {
+      "id": "tt14099334",
+      "type": "movie",
+      "name": "Bhediya",
+      "poster": "https://images.metahub.space/poster/medium/tt14099334/img",
+      "background": "https://images.metahub.space/background/medium/tt14099334/img",
+      "description": "Set in the forests of Arunachal, Bhediya is a story of Bhaskar, a man who gets bitten by a wolf, and begins to transform into the creature. As Bhaskar and his buddies try to find answers, a bunch of twists, turns, and laughs ensue.",
+      "releaseInfo": 2022,
+      "imdbRating": 6.7
     },
     {
       "id": "tt44090225",
@@ -37,36 +67,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt44090225/img",
       "background": "https://images.metahub.space/background/medium/tt44090225/img",
       "description": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt39390582",
-      "type": "movie",
-      "name": "Hanuman Ansh",
-      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
-      "background": "https://images.metahub.space/background/medium/tt39390582/img",
-      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
-      "releaseInfo": 2026,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt15145764",
-      "type": "movie",
-      "name": "Freddy",
-      "poster": "https://images.metahub.space/poster/medium/tt15145764/img",
-      "background": "https://images.metahub.space/background/medium/tt15145764/img",
-      "description": "The lines between love and obsession blur in this romantic thriller packed with unpredictable twists and sharp turns.",
-      "releaseInfo": 2022,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "background": "https://images.metahub.space/background/medium/tt36408401/img",
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "releaseInfo": 2026,
       "imdbRating": 7.3
     },
@@ -81,14 +81,14 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt0112553",
+      "id": "tt1728986",
       "type": "movie",
-      "name": "Bombay",
-      "poster": "https://images.metahub.space/poster/medium/tt0112553/img",
-      "background": "https://images.metahub.space/background/medium/tt0112553/img",
-      "description": "A Hindu man and a Muslim woman fall in love in a small village and move to Mumbai, where they have two children. However, growing religious tensions and erupting riots threaten to tear the family apart.",
-      "releaseInfo": 1995,
-      "imdbRating": 8.1
+      "name": "Bol Bachchan",
+      "poster": "https://images.metahub.space/poster/medium/tt1728986/img",
+      "background": "https://images.metahub.space/background/medium/tt1728986/img",
+      "description": "All hell breaks loose when a Muslim man breaks a temple lock to save a little child, thus for his safety keeps a Hindu name, where he starts making web of lies.",
+      "releaseInfo": 2012,
+      "imdbRating": 5.7
     },
     {
       "id": "tt10886166",
@@ -101,54 +101,24 @@
       "imdbRating": 3.3
     },
     {
-      "id": "tt0241527",
+      "id": "tt39390582",
       "type": "movie",
-      "name": "Harry Potter and the Philosopher's Stone",
-      "poster": "https://images.metahub.space/poster/medium/tt0241527/img",
-      "background": "https://images.metahub.space/background/medium/tt0241527/img",
-      "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
-      "releaseInfo": 2001,
-      "imdbRating": 7.7
-    },
-    {
-      "id": "tt0114234",
-      "type": "movie",
-      "name": "Rangeela",
-      "poster": "https://images.metahub.space/poster/medium/tt0114234/img",
-      "background": "https://images.metahub.space/background/medium/tt0114234/img",
-      "description": "A middle-class young woman who dreams of Bollywood fame is caught in a love triangle between her childhood friend and a famous actor.",
-      "releaseInfo": 1995,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt27811608",
-      "type": "movie",
-      "name": "Nakhrewaalii",
-      "poster": "https://images.metahub.space/poster/medium/tt27811608/img",
-      "background": "https://images.metahub.space/background/medium/tt27811608/img",
-      "description": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+      "name": "Hanuman Ansh",
+      "poster": "https://images.metahub.space/poster/medium/tt39390582/img",
+      "background": "https://images.metahub.space/background/medium/tt39390582/img",
+      "description": "A grieving boy seeks God to meet his departed mother, and in finding the divine, learns to serve humanity with miracles of love, food and silent blessings, becoming Hanuman Ansh, Neem Karoli Baba.",
       "releaseInfo": 2026,
-      "imdbRating": 4.9
+      "imdbRating": 8
     },
     {
-      "id": "tt32378175",
+      "id": "tt5005684",
       "type": "movie",
-      "name": "Haiwaan",
-      "poster": "https://images.metahub.space/poster/medium/tt32378175/img",
-      "background": "https://images.metahub.space/background/medium/tt32378175/img",
-      "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
-      "releaseInfo": 2026,
-      "imdbRating": 4.2
-    },
-    {
-      "id": "tt0991346",
-      "type": "movie",
-      "name": "Bhoothnath",
-      "poster": "https://images.metahub.space/poster/medium/tt0991346/img",
-      "background": "https://images.metahub.space/background/medium/tt0991346/img",
-      "description": "Moving into a new house, a family witnesses an unfriendly ghost who wants to drive them away from the house. However, he befriends a little boy who changes his outlook forever.",
-      "releaseInfo": 2008,
-      "imdbRating": 6.4
+      "name": "Nil Battey Sannata",
+      "poster": "https://images.metahub.space/poster/medium/tt5005684/img",
+      "background": "https://images.metahub.space/background/medium/tt5005684/img",
+      "description": "A story about a single woman (a Mom) and dreams on her Daughter.",
+      "releaseInfo": 2015,
+      "imdbRating": 8.2
     },
     {
       "id": "tt46065968",
@@ -161,44 +131,24 @@
       "imdbRating": 7.2
     },
     {
-      "id": "tt35309713",
+      "id": "tt32378175",
       "type": "movie",
-      "name": "Citizen Vigilante",
-      "poster": "https://images.metahub.space/poster/medium/tt35309713/img",
-      "background": "https://images.metahub.space/background/medium/tt35309713/img",
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
+      "name": "Haiwaan",
+      "poster": "https://images.metahub.space/poster/medium/tt32378175/img",
+      "background": "https://images.metahub.space/background/medium/tt32378175/img",
+      "description": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
       "releaseInfo": 2026,
-      "imdbRating": 5.7
+      "imdbRating": 4.2
     },
     {
-      "id": "tt0330843",
+      "id": "tt28184712",
       "type": "movie",
-      "name": "Saathiya",
-      "poster": "https://images.metahub.space/poster/medium/tt0330843/img",
-      "background": "https://images.metahub.space/background/medium/tt0330843/img",
-      "description": "A couple elopes to get married and set up home hoping that just love will do the trick - but that's just the beginning of their story.",
-      "releaseInfo": 2002,
-      "imdbRating": 6.8
-    },
-    {
-      "id": "tt7131622",
-      "type": "movie",
-      "name": "Once Upon a Time in... Hollywood",
-      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
-      "background": "https://images.metahub.space/background/medium/tt7131622/img",
-      "description": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
-      "releaseInfo": 2019,
-      "imdbRating": 7.6
-    },
-    {
-      "id": "tt5128328",
-      "type": "movie",
-      "name": "Naanum Rowdydhaan",
-      "poster": "https://images.metahub.space/poster/medium/tt5128328/img",
-      "background": "https://images.metahub.space/background/medium/tt5128328/img",
-      "description": "A wannabe rowdy who falls for a hearing-impaired girl faces a dilemma when the girl makes a shocking request.",
-      "releaseInfo": 2015,
-      "imdbRating": 7.2
+      "name": "Parking",
+      "poster": "https://images.metahub.space/poster/medium/tt28184712/img",
+      "background": "https://images.metahub.space/background/medium/tt28184712/img",
+      "description": "An elderly man and a youngster who are tenants sharing two different floors of an individual house fight over a parking space.",
+      "releaseInfo": 2023,
+      "imdbRating": 7.8
     },
     {
       "id": "tt39139918",
@@ -221,54 +171,44 @@
       "imdbRating": 7.8
     },
     {
-      "id": "tt11732164",
+      "id": "tt1104001",
       "type": "movie",
-      "name": "Pathu Thala",
-      "poster": "https://images.metahub.space/poster/medium/tt11732164/img",
-      "background": "https://images.metahub.space/background/medium/tt11732164/img",
-      "description": "An undercover cop goes to find and kill a crime lord. However, when he realizes that the crime lord's business intentions are good and he has his own challenges, he needs to decide his next step and help the crime lord change his life.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.7
+      "name": "Tron: Legacy",
+      "poster": "https://images.metahub.space/poster/medium/tt1104001/img",
+      "background": "https://images.metahub.space/background/medium/tt1104001/img",
+      "description": "The son of a computer programmer goes looking for his father and ends up inside the digital world that his father designed. He meets his father's corrupted creation and a unique ally who was born inside the digital world.",
+      "releaseInfo": 2010,
+      "imdbRating": 6.8
     },
     {
-      "id": "tt33321821",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "Tu Hai Meri Kiran",
-      "poster": "https://images.metahub.space/poster/medium/tt33321821/img",
-      "background": "https://images.metahub.space/background/medium/tt33321821/img",
-      "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "releaseInfo": 2026,
-      "imdbRating": 7.1
+      "imdbRating": 7.3
     },
     {
-      "id": "tt22084616",
+      "id": "tt35309713",
       "type": "movie",
-      "name": "Spider-Man: Brand New Day",
-      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
-      "background": "https://images.metahub.space/background/medium/tt22084616/img",
-      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "name": "Citizen Vigilante",
+      "poster": "https://images.metahub.space/poster/medium/tt35309713/img",
+      "background": "https://images.metahub.space/background/medium/tt35309713/img",
+      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
       "releaseInfo": 2026,
-      "imdbRating": 7.8
+      "imdbRating": 5.7
     },
     {
-      "id": "tt7255568",
+      "id": "tt6129302",
       "type": "movie",
-      "name": "Student of the Year 2",
-      "poster": "https://images.metahub.space/poster/medium/tt7255568/img",
-      "background": "https://images.metahub.space/background/medium/tt7255568/img",
-      "description": "A student must face off against bullies and overcome hurdles, both academic and romantic, to win his college's coveted Student of the Year trophy.",
-      "releaseInfo": 2019,
-      "imdbRating": 2.2
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity",
-      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
-      "background": "https://images.metahub.space/background/medium/tt32261958/img",
-      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
-      "releaseInfo": 2026,
-      "imdbRating": 6
+      "name": "Bhavesh Joshi Superhero",
+      "poster": "https://images.metahub.space/poster/medium/tt6129302/img",
+      "background": "https://images.metahub.space/background/medium/tt6129302/img",
+      "description": "The origin story of Bhavesh Joshi, an Indian superhero, who sets out to fulfill his slain friend's wish to clean and reform the country, by training himself to fight and wearing a mask.",
+      "releaseInfo": 2018,
+      "imdbRating": 7.6
     },
     {
       "id": "tt7526136",
@@ -281,114 +221,14 @@
       "imdbRating": 7
     },
     {
-      "id": "tt18559904",
+      "id": "tt26233598",
       "type": "movie",
-      "name": "Mr. Pregnant",
-      "poster": "https://images.metahub.space/poster/medium/tt18559904/img",
-      "background": "https://images.metahub.space/background/medium/tt18559904/img",
-      "description": "Follows Gautham, who marries Mahi and decides to carry her child himself and deliver the baby. The couple must face the ire of society as a result of their choice, including dealing with the reaction from everyone and their families.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.3
-    },
-    {
-      "id": "tt22890246",
-      "type": "movie",
-      "name": "How to Have Sex",
-      "poster": "https://images.metahub.space/poster/medium/tt22890246/img",
-      "background": "https://images.metahub.space/background/medium/tt22890246/img",
-      "description": "Three British teenage girls go on a rites-of-passage holiday - drinking, clubbing and hooking up, in what should be the best summer of their lives.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.4
-    },
-    {
-      "id": "tt27125266",
-      "type": "movie",
-      "name": "Ghost",
-      "poster": "https://images.metahub.space/poster/medium/tt27125266/img",
-      "background": "https://images.metahub.space/background/medium/tt27125266/img",
-      "description": "A Group of some people hijacked the jail in the city and demanding the release of ghost or elsewhere all the criminals will be set free.",
-      "releaseInfo": 2023,
-      "imdbRating": 6.3
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "name": "Drishyam: The Conclusion",
-      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
-      "background": "https://images.metahub.space/background/medium/tt27050858/img",
-      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.4
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "The Invite",
-      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
-      "background": "https://images.metahub.space/background/medium/tt14173636/img",
-      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.3
-    },
-    {
-      "id": "tt0477252",
-      "type": "movie",
-      "name": "36 China Town",
-      "poster": "https://images.metahub.space/poster/medium/tt0477252/img",
-      "background": "https://images.metahub.space/background/medium/tt0477252/img",
-      "description": "A wealthy casino owner is murdered in her mansion at 36 China Town and the investigating detective uncovers multiple suspects, all with independent motives to commit the crime.",
-      "releaseInfo": 2006,
-      "imdbRating": 5.8
-    },
-    {
-      "id": "tt0099785",
-      "type": "movie",
-      "name": "Home Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-      "background": "https://images.metahub.space/background/medium/tt0099785/img",
-      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-      "releaseInfo": 1990,
-      "imdbRating": 7.8
-    },
-    {
-      "id": "tt1216300",
-      "type": "movie",
-      "name": "Jannat: In Search of Heaven...",
-      "poster": "https://images.metahub.space/poster/medium/tt1216300/img",
-      "background": "https://images.metahub.space/background/medium/tt1216300/img",
-      "description": "Arjun's obsession with money leads him from card games to match-fixing for mafia, jeopardizing his love for Zoya as he's tempted by wealth and power, blurring moral lines in pursuit of success.",
-      "releaseInfo": 2008,
-      "imdbRating": 6.9
-    },
-    {
-      "id": "tt36591419",
-      "type": "movie",
-      "name": "Man Finds Tape",
-      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
-      "background": "https://images.metahub.space/background/medium/tt36591419/img",
-      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
-      "releaseInfo": 2025,
-      "imdbRating": 5.2
-    },
-    {
-      "id": "tt27988879",
-      "type": "movie",
-      "name": "Ramayana: Rise of a Legend",
-      "poster": "https://images.metahub.space/poster/medium/tt27988879/img",
-      "background": "https://images.metahub.space/background/medium/tt27988879/img",
-      "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "releaseInfo": 2026,
-      "imdbRating": 8
-    },
-    {
-      "id": "tt18568902",
-      "type": "movie",
-      "name": "Kaun Pravin Tambe?",
-      "poster": "https://images.metahub.space/poster/medium/tt18568902/img",
-      "background": "https://images.metahub.space/background/medium/tt18568902/img",
-      "description": "An indian cricketer who shows persistence and hardwork to achieve his ultimate goal of playing a Ranji Trophy. At the penultimate stage of the career at a age when it is believed people's career ends, he starts a new chapter of his life.",
-      "releaseInfo": 2022,
-      "imdbRating": 8.3
+      "name": "Raayan",
+      "poster": "https://images.metahub.space/poster/medium/tt26233598/img",
+      "background": "https://images.metahub.space/background/medium/tt26233598/img",
+      "description": "A series of unfortunate events lead Raayan, a simpleton to be dragged into the dreaded world of crime and manipulation.",
+      "releaseInfo": 2024,
+      "imdbRating": 6.5
     },
     {
       "id": "tt12042730",
@@ -401,24 +241,34 @@
       "imdbRating": 8.2
     },
     {
-      "id": "tt6718170",
+      "id": "tt14173636",
       "type": "movie",
-      "name": "The Super Mario Bros. Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt6718170/img",
-      "background": "https://images.metahub.space/background/medium/tt6718170/img",
-      "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
-      "releaseInfo": 2023,
-      "imdbRating": 7
+      "name": "The Invite",
+      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+      "background": "https://images.metahub.space/background/medium/tt14173636/img",
+      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.3
     },
     {
-      "id": "tt28679253",
+      "id": "tt0057935",
       "type": "movie",
-      "name": "Eleven",
-      "poster": "https://images.metahub.space/poster/medium/tt28679253/img",
-      "background": "https://images.metahub.space/background/medium/tt28679253/img",
-      "description": "A brave and skilled officer with a strong record of solving tough cases is assigned to a new, more challenging serial killing investigation.",
+      "name": "Charulata",
+      "poster": "https://images.metahub.space/poster/medium/tt0057935/img",
+      "background": "https://images.metahub.space/background/medium/tt0057935/img",
+      "description": "The lonely wife of a newspaper editor falls in love with her visiting cousin-in-law, who shares her love for literature.",
+      "releaseInfo": 1964,
+      "imdbRating": 8.1
+    },
+    {
+      "id": "tt36591419",
+      "type": "movie",
+      "name": "Man Finds Tape",
+      "poster": "https://images.metahub.space/poster/medium/tt36591419/img",
+      "background": "https://images.metahub.space/background/medium/tt36591419/img",
+      "description": "Pulled in by a series of strange and unexplainable video clips, a brother and sister team up to investigate the events captured in the footage, only to discover a shocking secret that’s overtaking their small-town Texas community.",
       "releaseInfo": 2025,
-      "imdbRating": 7.4
+      "imdbRating": 5.2
     },
     {
       "id": "tt7060344",
@@ -431,54 +281,24 @@
       "imdbRating": 8.3
     },
     {
-      "id": "tt2112124",
+      "id": "tt8110330",
       "type": "movie",
-      "name": "Chennai Express",
-      "poster": "https://images.metahub.space/poster/medium/tt2112124/img",
-      "background": "https://images.metahub.space/background/medium/tt2112124/img",
-      "description": "A man travelling to Rameswaram via Chennai express for his late grandfather's ashes immersion finds himself in trouble after helping a don's daughter and her cousins board the train.",
-      "releaseInfo": 2013,
-      "imdbRating": 6.2
+      "name": "Dil Bechara",
+      "poster": "https://images.metahub.space/poster/medium/tt8110330/img",
+      "background": "https://images.metahub.space/background/medium/tt8110330/img",
+      "description": "The emotional journey of two hopelessly-in-love youngsters; a young girl, Kizie, who is suffering from cancer; and Manny, a boy Kizie meets at a support group.",
+      "releaseInfo": 2020,
+      "imdbRating": 8.3
     },
     {
-      "id": "tt0092654",
+      "id": "tt48954397",
       "type": "movie",
-      "name": "The Big Easy",
-      "poster": "https://images.metahub.space/poster/medium/tt0092654/img",
-      "background": "https://images.metahub.space/background/medium/tt0092654/img",
-      "description": "Remy McSwain is a New Orleans police lieutenant who investigates the murder of a local mobster. His investigation leads him to suspect that fellow members of the police force may be involved.",
-      "releaseInfo": 1986,
-      "imdbRating": 6.5
-    },
-    {
-      "id": "tt34284946",
-      "type": "movie",
-      "name": "I'm Game",
-      "poster": "https://images.metahub.space/poster/medium/tt34284946/img",
-      "background": "https://images.metahub.space/background/medium/tt34284946/img",
-      "description": "A fearless gambler who trusts luck more than life gets caught in a series of crazy and unexpected events that turn his world upside down.",
+      "name": "Signal at 11:30",
+      "poster": "https://images.metahub.space/poster/medium/tt48954397/img",
+      "background": "https://images.metahub.space/background/medium/tt48954397/img",
+      "description": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks.",
       "releaseInfo": 2026,
-      "imdbRating": 5.9
-    },
-    {
-      "id": "tt27425164",
-      "type": "movie",
-      "name": "War 2",
-      "poster": "https://images.metahub.space/poster/medium/tt27425164/img",
-      "background": "https://images.metahub.space/background/medium/tt27425164/img",
-      "description": "Things get complicated when Kabir Dhaliwal, a secret agent, is accused of betraying his nation and his former batchmate Vikram is assigned the task of finding him.",
-      "releaseInfo": 2025,
-      "imdbRating": 6
-    },
-    {
-      "id": "tt33318732",
-      "type": "movie",
-      "name": "Jailer 2",
-      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
-      "background": "https://images.metahub.space/background/medium/tt33318732/img",
-      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "releaseInfo": 2026,
-      "imdbRating": 7.5
+      "imdbRating": 7.9
     },
     {
       "id": "tt4916630",
@@ -491,14 +311,194 @@
       "imdbRating": 7.6
     },
     {
-      "id": "tt26936666",
+      "id": "tt9695722",
       "type": "movie",
-      "name": "Vettaiyan",
-      "poster": "https://images.metahub.space/poster/medium/tt26936666/img",
-      "background": "https://images.metahub.space/background/medium/tt26936666/img",
-      "description": "Ruthless criminal activity is met with force from a maverick police officer with a disregard for the rules as he confronts an outbreak of lawlessness.",
-      "releaseInfo": 2024,
-      "imdbRating": 6.9
+      "name": "Ji xian feng",
+      "poster": "https://images.metahub.space/poster/medium/tt9695722/img",
+      "background": "https://images.metahub.space/background/medium/tt9695722/img",
+      "description": "Covert security company Vanguard is the last hope of survival for an accountant after he is targeted by the world's deadliest mercenary organization.",
+      "releaseInfo": 2020,
+      "imdbRating": 4.7
+    },
+    {
+      "id": "tt33321821",
+      "type": "movie",
+      "name": "Tu Hai Meri Kiran",
+      "poster": "https://images.metahub.space/poster/medium/tt33321821/img",
+      "background": "https://images.metahub.space/background/medium/tt33321821/img",
+      "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.1
+    },
+    {
+      "id": "tt6718170",
+      "type": "movie",
+      "name": "The Super Mario Bros. Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt6718170/img",
+      "background": "https://images.metahub.space/background/medium/tt6718170/img",
+      "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
+      "releaseInfo": 2023,
+      "imdbRating": 7
+    },
+    {
+      "id": "tt0104561",
+      "type": "movie",
+      "name": "Jo Jeeta Wohi Sikandar",
+      "poster": "https://images.metahub.space/poster/medium/tt0104561/img",
+      "background": "https://images.metahub.space/background/medium/tt0104561/img",
+      "description": "A rich brat and a poor chap try to woo a girl, with their rivalry culminating in the most prestigious college event - the marathon cycle race.",
+      "releaseInfo": 1992,
+      "imdbRating": 8.1
+    },
+    {
+      "id": "tt33318732",
+      "type": "movie",
+      "name": "Jailer 2",
+      "poster": "https://images.metahub.space/poster/medium/tt33318732/img",
+      "background": "https://images.metahub.space/background/medium/tt33318732/img",
+      "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.5
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "name": "Spider-Man: Brand New Day",
+      "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
+      "background": "https://images.metahub.space/background/medium/tt22084616/img",
+      "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.8
+    },
+    {
+      "id": "tt18926098",
+      "type": "movie",
+      "name": "VidaaMuyarchi",
+      "poster": "https://images.metahub.space/poster/medium/tt18926098/img",
+      "background": "https://images.metahub.space/background/medium/tt18926098/img",
+      "description": "A married couple's trip takes an unsettling turn when the wife goes missing, prompting the husband's frantic search while an unknown villain creates obstacles.",
+      "releaseInfo": 2025,
+      "imdbRating": 6.2
+    },
+    {
+      "id": "tt34284946",
+      "type": "movie",
+      "name": "I'm Game",
+      "poster": "https://images.metahub.space/poster/medium/tt34284946/img",
+      "background": "https://images.metahub.space/background/medium/tt34284946/img",
+      "description": "A fearless gambler who trusts luck more than life gets caught in a series of crazy and unexpected events that turn his world upside down.",
+      "releaseInfo": 2026,
+      "imdbRating": 5.9
+    },
+    {
+      "id": "tt2075108",
+      "type": "movie",
+      "name": "Baishe Srabon",
+      "poster": "https://images.metahub.space/poster/medium/tt2075108/img",
+      "background": "https://images.metahub.space/background/medium/tt2075108/img",
+      "description": "An ex-cop is hired to track down a serial killer who carries out his killings according to Bengali poetry.",
+      "releaseInfo": 2011,
+      "imdbRating": 8.1
+    },
+    {
+      "id": "tt27730178",
+      "type": "movie",
+      "name": "G.O.A.T",
+      "poster": "https://images.metahub.space/poster/medium/tt27730178/img",
+      "background": "https://images.metahub.space/background/medium/tt27730178/img",
+      "description": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.9
+    },
+    {
+      "id": "tt0374887",
+      "type": "movie",
+      "name": "Munna Bhai M.B.B.S.",
+      "poster": "https://images.metahub.space/poster/medium/tt0374887/img",
+      "background": "https://images.metahub.space/background/medium/tt0374887/img",
+      "description": "A gangster sets out to fulfill his father's dream of becoming a doctor.",
+      "releaseInfo": 2003,
+      "imdbRating": 8.2
+    },
+    {
+      "id": "tt9319812",
+      "type": "movie",
+      "name": "Hum Chaar",
+      "poster": "https://images.metahub.space/poster/medium/tt9319812/img",
+      "background": "https://images.metahub.space/background/medium/tt9319812/img",
+      "description": "The story of the film revolves around four college friends went their own direction in life, but remained inseparable from each other.",
+      "releaseInfo": 2019,
+      "imdbRating": 6.6
+    },
+    {
+      "id": "tt44090278",
+      "type": "movie",
+      "name": "Baththa",
+      "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+      "background": "https://images.metahub.space/background/medium/tt44090278/img",
+      "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives.",
+      "releaseInfo": 2026,
+      "imdbRating": 8.4
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "Pradhama Drishtiya Kuttakkar",
+      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
+      "background": "https://images.metahub.space/background/medium/tt38265603/img",
+      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
+    },
+    {
+      "id": "tt8737614",
+      "type": "movie",
+      "name": "Majili",
+      "poster": "https://images.metahub.space/poster/medium/tt8737614/img",
+      "background": "https://images.metahub.space/background/medium/tt8737614/img",
+      "description": "After being abandoned by his lover, Anshu, Poorna takes to alcohol and is forced to marry his neighbour, Sravani. However, he soon discovers her unrequited love for him and falls for her.",
+      "releaseInfo": 2019,
+      "imdbRating": 7.3
+    },
+    {
+      "id": "tt0092654",
+      "type": "movie",
+      "name": "The Big Easy",
+      "poster": "https://images.metahub.space/poster/medium/tt0092654/img",
+      "background": "https://images.metahub.space/background/medium/tt0092654/img",
+      "description": "Remy McSwain is a New Orleans police lieutenant who investigates the murder of a local mobster. His investigation leads him to suspect that fellow members of the police force may be involved.",
+      "releaseInfo": 1986,
+      "imdbRating": 6.5
+    },
+    {
+      "id": "tt37535100",
+      "type": "movie",
+      "name": "Bethlehem Kudumba Unit",
+      "poster": "https://images.metahub.space/poster/medium/tt37535100/img",
+      "background": "https://images.metahub.space/background/medium/tt37535100/img",
+      "description": "Ashley's homecoming from abroad takes an emotional turn when a wedding next door stirs memories of her first love, Justin.",
+      "releaseInfo": 2026,
+      "imdbRating": 8
+    },
+    {
+      "id": "tt0456481",
+      "type": "movie",
+      "name": "Jaan-E-Mann: Let's Fall in Love... Again",
+      "poster": "https://images.metahub.space/poster/medium/tt0456481/img",
+      "background": "https://images.metahub.space/background/medium/tt0456481/img",
+      "description": "An ambitious and struggling actor tries to help his ex-friend to marry his divorced wife.",
+      "releaseInfo": 2006,
+      "imdbRating": 6.1
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "name": "Drishyam: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt27050858/img",
+      "background": "https://images.metahub.space/background/medium/tt27050858/img",
+      "description": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "releaseInfo": 2026,
+      "imdbRating": 7.4
     }
   ]
 }
