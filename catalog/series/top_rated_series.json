@@ -1,15 +1,15 @@
 {
   "metas": [
     {
-      "id": "tt0903747",
+      "id": "tt0417299",
       "type": "series",
-      "name": "Breaking Bad",
-      "poster": "https://images.metahub.space/poster/small/tt0903747/img",
-      "background": "https://images.metahub.space/background/medium/tt0903747/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0903747/img",
-      "description": "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family's future.",
-      "releaseInfo": "2008–2013",
-      "imdbRating": "9.5"
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/small/tt0417299/img",
+      "background": "https://images.metahub.space/background/medium/tt0417299/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0417299/img",
+      "description": "After a century frozen in ice, young Avatar Aang journeys with friends to master the four elements and bring balance to a world at war with the Fire Nation.",
+      "releaseInfo": "2005–2008",
+      "imdbRating": "9.3"
     },
     {
       "id": "tt0944947",
@@ -45,6 +45,17 @@
       "imdbRating": "9.0"
     },
     {
+      "id": "tt36982492",
+      "type": "series",
+      "name": "Sunshine Through the Rain",
+      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
+      "background": "https://images.metahub.space/background/medium/tt36982492/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
+      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
+      "releaseInfo": "2026",
+      "imdbRating": "9.0"
+    },
+    {
       "id": "tt33043892",
       "type": "series",
       "name": "Dexter: Resurrection",
@@ -53,6 +64,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt33043892/img",
       "description": "Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.",
       "releaseInfo": "2025–",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/small/tt0388629/img",
+      "background": "https://images.metahub.space/background/medium/tt0388629/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0388629/img",
+      "description": "A spirited young pirate sets sail with a growing crew in search of the legendary One Piece, facing dangerous seas and powerful rivals on his quest to become King of the Pirates.",
+      "releaseInfo": "1999–",
       "imdbRating": "9.0"
     },
     {
@@ -133,15 +155,26 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt11280740",
+      "id": "tt38201907",
       "type": "series",
-      "name": "Severance",
-      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
-      "background": "https://images.metahub.space/background/medium/tt11280740/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
-      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
-      "releaseInfo": "2022–",
-      "imdbRating": "8.6"
+      "name": "Six Kings Slam",
+      "poster": "https://live.metahub.space/poster/small/tt38201907/img",
+      "background": "https://live.metahub.space/background/medium/tt38201907/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38201907/img",
+      "description": "Six Kings. One crown. The world's top-ranked men's players take the court in Riyadh, Saudi Arabia for a star-studded, live tennis showcase.",
+      "releaseInfo": "2025–2025",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt3398540",
+      "type": "series",
+      "name": "Haikyuu!!",
+      "poster": "https://images.metahub.space/poster/small/tt3398540/img",
+      "background": "https://images.metahub.space/background/medium/tt3398540/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3398540/img",
+      "description": "Determined to be like the volleyball championship's star player nicknamed \"the small giant\", Shoyo joins his school's volleyball club.",
+      "releaseInfo": "2014–2020",
+      "imdbRating": "8.7"
     },
     {
       "id": "tt4574334",
@@ -155,15 +188,15 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt36982492",
+      "id": "tt11280740",
       "type": "series",
-      "name": "Sunshine Through the Rain",
-      "poster": "https://images.metahub.space/poster/small/tt36982492/img",
-      "background": "https://images.metahub.space/background/medium/tt36982492/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36982492/img",
-      "description": "The stubborn girl Zheng Yu as she meets the lonely boy Chen Yanzhou. It's like one isolated island encountering another, filled with cautious probing and unspoken concern. Fortunately, in the storm of life, they find each other.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5"
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/small/tt11280740/img",
+      "background": "https://images.metahub.space/background/medium/tt11280740/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11280740/img",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+      "releaseInfo": "2022–",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt12343534",
@@ -177,37 +210,15 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt1442437",
+      "id": "tt4093826",
       "type": "series",
-      "name": "Modern Family",
-      "poster": "https://images.metahub.space/poster/small/tt1442437/img",
-      "background": "https://images.metahub.space/background/medium/tt1442437/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1442437/img",
-      "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways.",
-      "releaseInfo": "2009–2020",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/small/tt4093826/img",
+      "background": "https://images.metahub.space/background/medium/tt4093826/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4093826/img",
+      "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered.",
+      "releaseInfo": "2017",
       "imdbRating": "8.5"
-    },
-    {
-      "id": "tt31862809",
-      "type": "series",
-      "name": "Heart Beat",
-      "poster": "https://live.metahub.space/poster/small/tt31862809/img",
-      "background": "https://live.metahub.space/background/medium/tt31862809/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31862809/img",
-      "description": "RK Multispeciality Hospital is a beacon of hope and healing. Its doctors are resilient even when they have to deal with medical and personal challenges.",
-      "releaseInfo": "2024–",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt1442449",
-      "type": "series",
-      "name": "Spartacus",
-      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
-      "background": "https://images.metahub.space/background/medium/tt1442449/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1442449/img",
-      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
-      "releaseInfo": "2010–2013",
-      "imdbRating": "8.4"
     },
     {
       "id": "tt5875444",
@@ -218,6 +229,17 @@
       "logo": "https://images.metahub.space/logo/medium/tt5875444/img",
       "description": "A dysfunctional team of MI5 agents navigate the espionage world's smoke and mirrors to defend the UK from sinister forces.",
       "releaseInfo": "2022–",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt1442449",
+      "type": "series",
+      "name": "Spartacus",
+      "poster": "https://images.metahub.space/poster/small/tt1442449/img",
+      "background": "https://images.metahub.space/background/medium/tt1442449/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1442449/img",
+      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans.",
+      "releaseInfo": "2010–2013",
       "imdbRating": "8.4"
     },
     {
@@ -309,17 +331,6 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt6468322",
-      "type": "series",
-      "name": "Money Heist",
-      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
-      "background": "https://live.metahub.space/background/medium/tt6468322/img",
-      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
-      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
-      "releaseInfo": "2017–2021",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt9140554",
       "type": "series",
       "name": "Loki",
@@ -331,24 +342,24 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt13911628",
+      "id": "tt6468322",
       "type": "series",
-      "name": "Lessons in Chemistry",
-      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
-      "background": "https://images.metahub.space/background/medium/tt13911628/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
-      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
-      "releaseInfo": "2023",
+      "name": "Money Heist",
+      "poster": "https://live.metahub.space/poster/small/tt6468322/img",
+      "background": "https://live.metahub.space/background/medium/tt6468322/img",
+      "logo": "https://live.metahub.space/logo/medium/tt6468322/img",
+      "description": "To carry out the biggest heist in history, a mysterious man called The Professor recruits a band of eight robbers who have a single characteristic: none of them has anything to lose. Five months of seclusion - memorizing every step, every detail, every probability - culminate in eleven days locked up in the National Coinage and Stamp Factory of Spain, surrounded by police forces and with dozens of hostages in their power, to find out whether their suicide wager will lead to everything or nothing.",
+      "releaseInfo": "2017–2021",
       "imdbRating": "8.2"
     },
     {
-      "id": "tt11198330",
+      "id": "tt20873118",
       "type": "series",
-      "name": "House of the Dragon",
-      "poster": "https://images.metahub.space/poster/small/tt11198330/img",
-      "background": "https://images.metahub.space/background/medium/tt11198330/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11198330/img",
-      "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+      "name": "Suzhal - The Vortex",
+      "poster": "https://images.metahub.space/poster/small/tt20873118/img",
+      "background": "https://images.metahub.space/background/medium/tt20873118/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20873118/img",
+      "description": "In a small South Indian town, a seemingly routine minor case explodes into a twisted crime thriller that rips apart its social fabric.",
       "releaseInfo": "2022–",
       "imdbRating": "8.2"
     },
@@ -364,14 +375,14 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt20873118",
+      "id": "tt13911628",
       "type": "series",
-      "name": "Suzhal - The Vortex",
-      "poster": "https://images.metahub.space/poster/small/tt20873118/img",
-      "background": "https://images.metahub.space/background/medium/tt20873118/img",
-      "logo": "https://images.metahub.space/logo/medium/tt20873118/img",
-      "description": "In a small South Indian town, a seemingly routine minor case explodes into a twisted crime thriller that rips apart its social fabric.",
-      "releaseInfo": "2022–",
+      "name": "Lessons in Chemistry",
+      "poster": "https://images.metahub.space/poster/small/tt13911628/img",
+      "background": "https://images.metahub.space/background/medium/tt13911628/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13911628/img",
+      "description": "In the 1950s, Elizabeth Zott's dream of being a scientist is challenged by a society that says women belong in the domestic sphere; she accepts a job on a TV cooking show and sets out to teach a nation of housewives way more than ...",
+      "releaseInfo": "2023",
       "imdbRating": "8.2"
     },
     {
@@ -408,6 +419,17 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Black Bird",
+      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
+      "background": "https://images.metahub.space/background/medium/tt4301160/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
+      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
       "id": "tt29615330",
       "type": "series",
       "name": "The New Years",
@@ -430,14 +452,14 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt38504111",
+      "id": "tt14819828",
       "type": "series",
-      "name": "Small Prophets",
-      "poster": "https://images.metahub.space/poster/small/tt38504111/img",
-      "background": "https://images.metahub.space/background/medium/tt38504111/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38504111/img",
-      "description": "Eccentric Michael Sleep, whose darling partner, Clea, disappeared seven years ago, sets out to create Homunculi - magical prophesying spirits that can predict the future.",
-      "releaseInfo": "2026–",
+      "name": "Business Proposal",
+      "poster": "https://images.metahub.space/poster/small/tt14819828/img",
+      "background": "https://images.metahub.space/background/medium/tt14819828/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14819828/img",
+      "description": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO - and makes a proposal.",
+      "releaseInfo": "2022",
       "imdbRating": "8.1"
     },
     {
@@ -452,17 +474,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt4301160",
-      "type": "series",
-      "name": "Black Bird",
-      "poster": "https://images.metahub.space/poster/small/tt4301160/img",
-      "background": "https://images.metahub.space/background/medium/tt4301160/img",
-      "logo": "https://images.metahub.space/logo/medium/tt4301160/img",
-      "description": "Jimmy Keene is sentenced to 10 years in a minimum security prison but he cuts a deal with the FBI to befriend a suspected serial killer. Keene has to elicit a confession from Larry Hall to find the bodies of as many as eighteen wo...",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1"
-    },
-    {
       "id": "tt7203552",
       "type": "series",
       "name": "The Morning Show",
@@ -474,15 +485,37 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt14819828",
+      "id": "tt9680440",
       "type": "series",
-      "name": "Business Proposal",
-      "poster": "https://images.metahub.space/poster/small/tt14819828/img",
-      "background": "https://images.metahub.space/background/medium/tt14819828/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14819828/img",
-      "description": "In disguise as her friend, Ha-ri shows up to a blind date to scare him away. But plans go awry when he turns out to be her CEO - and makes a proposal.",
-      "releaseInfo": "2022",
+      "name": "Paatal Lok",
+      "poster": "https://images.metahub.space/poster/small/tt9680440/img",
+      "background": "https://images.metahub.space/background/medium/tt9680440/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9680440/img",
+      "description": "A down-and-out cop lands the case of a lifetime when four suspects are nabbed in the assassination attempt of a journalist. The pursuit leads him to 'Paatal Lok' and to shocking discoveries in the four suspects' pasts.",
+      "releaseInfo": "2020–",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt8772296",
+      "type": "series",
+      "name": "Euphoria",
+      "poster": "https://images.metahub.space/poster/small/tt8772296/img",
+      "background": "https://images.metahub.space/background/medium/tt8772296/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8772296/img",
+      "description": "A dark coming-of-age drama exploring love, addiction, friendship and identity in a world full of temptation and uncertainty.",
+      "releaseInfo": "2019–2026",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
+      "background": "https://images.metahub.space/background/medium/tt23649128/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
+      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
+      "releaseInfo": "2025–",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt9288030",
@@ -507,28 +540,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/small/tt23649128/img",
-      "background": "https://images.metahub.space/background/medium/tt23649128/img",
-      "logo": "https://images.metahub.space/logo/medium/tt23649128/img",
-      "description": "Follows a legacy Hollywood movie studio striving to survive in a world where it is increasingly difficult for art and business to live together.",
-      "releaseInfo": "2025–",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Only Murders in the Building",
-      "poster": "https://images.metahub.space/poster/small/tt11691774/img",
-      "background": "https://images.metahub.space/background/medium/tt11691774/img",
-      "logo": "https://images.metahub.space/logo/medium/tt11691774/img",
-      "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mi...",
-      "releaseInfo": "2021–",
-      "imdbRating": "8.0"
-    },
-    {
       "id": "tt22202452",
       "type": "series",
       "name": "Pluribus",
@@ -537,17 +548,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt22202452/img",
       "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss.",
       "releaseInfo": "2025–",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt2137109",
-      "type": "series",
-      "name": "Masters of Sex",
-      "poster": "https://images.metahub.space/poster/small/tt2137109/img",
-      "background": "https://images.metahub.space/background/medium/tt2137109/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2137109/img",
-      "description": "Drama about the pioneers of the science of human sexuality whose research touched off the sexual revolution.",
-      "releaseInfo": "2013–2016",
       "imdbRating": "7.9"
     }
   ]
