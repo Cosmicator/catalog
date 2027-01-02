@@ -34,50 +34,6 @@
       "imdbRating": "9.2"
     },
     {
-      "id": "tt0468569",
-      "type": "movie",
-      "name": "The Dark Knight",
-      "poster": "https://images.metahub.space/poster/small/tt0468569/img",
-      "background": "https://images.metahub.space/background/medium/tt0468569/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0468569/img",
-      "description": "When a menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon and Harvey Dent must work together to put an end to the madness.",
-      "releaseInfo": "2008",
-      "imdbRating": "9.1"
-    },
-    {
-      "id": "tt0237376",
-      "type": "movie",
-      "name": "Kireedam",
-      "poster": "https://live.metahub.space/poster/small/tt0237376/img",
-      "background": "https://live.metahub.space/background/medium/tt0237376/img",
-      "logo": "https://live.metahub.space/logo/medium/tt0237376/img",
-      "description": "Sethu aspires to become a police officer to fulfil his father's dream. However, his life turns upside down when he intervenes in a scuffle with a criminal to save his father's life.",
-      "releaseInfo": "1989",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt26758372",
-      "type": "movie",
-      "name": "Meiyazhagan",
-      "poster": "https://images.metahub.space/poster/small/tt26758372/img",
-      "background": "https://images.metahub.space/background/medium/tt26758372/img",
-      "logo": "https://images.metahub.space/logo/medium/tt26758372/img",
-      "description": "A man's life is changed when he bumps into someone from his hometown in this moving Tamil-language drama; gentle scenes are occasionally punctuated by sporting threat and recollections of violence.",
-      "releaseInfo": "2024",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt0140377",
-      "type": "movie",
-      "name": "Michael Madana Kama Rajan",
-      "poster": "https://live.metahub.space/poster/small/tt0140377/img",
-      "background": "https://live.metahub.space/background/medium/tt0140377/img",
-      "logo": "https://live.metahub.space/logo/medium/tt0140377/img",
-      "description": "A wicked man separates a set of quadruplets after their birth and one of them ends up with their biological father, while the other three find new homes. Things take a turn after they meet each other.",
-      "releaseInfo": "1990",
-      "imdbRating": "8.5"
-    },
-    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Back to the Future",
@@ -111,6 +67,17 @@
       "imdbRating": "8.4"
     },
     {
+      "id": "tt10687070",
+      "type": "movie",
+      "name": "Mandela",
+      "poster": "https://images.metahub.space/poster/small/tt10687070/img",
+      "background": "https://images.metahub.space/background/medium/tt10687070/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10687070/img",
+      "description": "A local barber's fate turns overnight when he becomes the single deciding vote in the village elections.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.4"
+    },
+    {
       "id": "tt5311514",
       "type": "movie",
       "name": "Your Name.",
@@ -133,15 +100,26 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt10698680",
+      "id": "tt11423818",
       "type": "movie",
-      "name": "K.G.F: Chapter 2",
-      "poster": "https://images.metahub.space/poster/small/tt10698680/img",
-      "background": "https://images.metahub.space/background/medium/tt10698680/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10698680/img",
-      "description": "In the blood-soaked Kolar Gold Fields, Rocky's name strikes fear into his foes, while the government sees him as a threat to law and order. Rocky must battle threats from all sides for unchallenged supremacy.",
+      "name": "Pawankhind",
+      "poster": "https://live.metahub.space/poster/small/tt11423818/img",
+      "background": "https://live.metahub.space/background/medium/tt11423818/img",
+      "logo": "https://live.metahub.space/logo/medium/tt11423818/img",
+      "description": "The historical rearguard last stand that took place on 13 July 1660 at a mountain pass in the vicinity of fort Vishalgad, near the city of Kolhapur, Maharashtra, India between the Maratha Warrior Baji Prabhu Deshpande and Siddi Masud of Adilshah Sultanate, known as Battle of Pavan Khind.",
       "releaseInfo": "2022",
-      "imdbRating": "8.2"
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt10280296",
+      "type": "movie",
+      "name": "Sardar Udham",
+      "poster": "https://images.metahub.space/poster/small/tt10280296/img",
+      "background": "https://images.metahub.space/background/medium/tt10280296/img",
+      "logo": "https://images.metahub.space/logo/medium/tt10280296/img",
+      "description": "Punjabi Sikh revolutionary Udham Singh spends two decades planning the assassination of the man responsible for the Jallianwala Bagh massacre.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt12042730",
@@ -155,47 +133,58 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt33014583",
+      "id": "tt2564144",
       "type": "movie",
-      "name": "Dhurandhar",
-      "poster": "https://images.metahub.space/poster/small/tt33014583/img",
-      "background": "https://images.metahub.space/background/medium/tt33014583/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33014583/img",
-      "description": "A mysterious traveler slips into the heart of Karachi's underbelly and rises through its ranks with lethal precision, only to tear the notorious ISI-Underworld nexus apart from within.",
-      "releaseInfo": "2025",
+      "name": "Naduvula Konjam Pakkatha Kaanom",
+      "poster": "https://images.metahub.space/poster/small/tt2564144/img",
+      "background": "https://images.metahub.space/background/medium/tt2564144/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2564144/img",
+      "description": "A young man forgets a few years of his life, even as he is about to get married.",
+      "releaseInfo": "2012",
       "imdbRating": "8.2"
     },
     {
-      "id": "tt2082197",
+      "id": "tt6148156",
       "type": "movie",
-      "name": "Barfi!",
-      "poster": "https://images.metahub.space/poster/small/tt2082197/img",
-      "background": "https://images.metahub.space/background/medium/tt2082197/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2082197/img",
-      "description": "Three young people learn that love can neither be defined nor contained by society's definition of normal and abnormal.",
-      "releaseInfo": "2012",
+      "name": "Vikram Vedha",
+      "poster": "https://images.metahub.space/poster/small/tt6148156/img",
+      "background": "https://images.metahub.space/background/medium/tt6148156/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6148156/img",
+      "description": "Vikram, a no-nonsense police officer, accompanied by Simon, his partner, is on the hunt to capture Vedha, a smuggler and a murderer. Vedha tries to change Vikram's life, which leads to a conflict.",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt4635372",
+      "type": "movie",
+      "name": "Masaan",
+      "poster": "https://images.metahub.space/poster/small/tt4635372/img",
+      "background": "https://images.metahub.space/background/medium/tt4635372/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4635372/img",
+      "description": "Along India's Ganges River, four people face prejudice, a strict moral code and a punishing caste system as they confront personal tragedies.",
+      "releaseInfo": "2015",
       "imdbRating": "8.1"
     },
     {
-      "id": "tt21261388",
+      "id": "tt0169102",
       "type": "movie",
-      "name": "Gargi",
-      "poster": "https://images.metahub.space/poster/small/tt21261388/img",
-      "background": "https://images.metahub.space/background/medium/tt21261388/img",
-      "logo": "https://images.metahub.space/logo/medium/tt21261388/img",
-      "description": "The journey of a young school teacher to prove her father's innocence with the help of a juvenile advocate who's never even seen the interiors of a court hall.",
-      "releaseInfo": "2022",
+      "name": "Lagaan: Once Upon a Time in India",
+      "poster": "https://images.metahub.space/poster/small/tt0169102/img",
+      "background": "https://images.metahub.space/background/medium/tt0169102/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0169102/img",
+      "description": "The people of a small village in Victorian India stake their future on a game of cricket against their ruthless British rulers.",
+      "releaseInfo": "2001",
       "imdbRating": "8.1"
     },
     {
-      "id": "tt38123579",
+      "id": "tt3011894",
       "type": "movie",
-      "name": "Sathyavan Savithiri",
-      "poster": "https://live.metahub.space/poster/small/tt38123579/img",
-      "background": "https://live.metahub.space/background/medium/tt38123579/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38123579/img",
-      "description": "A young lawyer fights to clear her husband's murder conviction — only to face her undefeated mentor in a high-stakes courtroom showdown.",
-      "releaseInfo": "2026",
+      "name": "Wild Tales",
+      "poster": "https://images.metahub.space/poster/small/tt3011894/img",
+      "background": "https://images.metahub.space/background/medium/tt3011894/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3011894/img",
+      "description": "Six short stories that explore the extremities of human behavior involving people in distress.",
+      "releaseInfo": "2014",
       "imdbRating": "8.1"
     },
     {
@@ -210,14 +199,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0112870",
+      "id": "tt0488414",
       "type": "movie",
-      "name": "Dilwale Dulhania Le Jayenge",
-      "poster": "https://images.metahub.space/poster/small/tt0112870/img",
-      "background": "https://images.metahub.space/background/medium/tt0112870/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0112870/img",
-      "description": "When Raj meets Simran in Europe, it isn't love at first sight but when Simran moves to India for an arranged marriage, love makes its presence felt.",
-      "releaseInfo": "2025",
+      "name": "Omkara",
+      "poster": "https://images.metahub.space/poster/small/tt0488414/img",
+      "background": "https://images.metahub.space/background/medium/tt0488414/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0488414/img",
+      "description": "A politically-minded enforcer's misguided trust in his lieutenant leads him to suspect his wife of infidelity in this adaptation of Shakespeare's 'Othello'.",
+      "releaseInfo": "2006",
       "imdbRating": "8.0"
     },
     {
@@ -232,14 +221,14 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt5116302",
+      "id": "tt0096028",
       "type": "movie",
-      "name": "Togo",
-      "poster": "https://images.metahub.space/poster/small/tt5116302/img",
-      "background": "https://images.metahub.space/background/medium/tt5116302/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5116302/img",
-      "description": "The story of Togo, the sled dog who led the 1925 serum run despite being considered too small and weak to lead such an intense race.",
-      "releaseInfo": "2019",
+      "name": "Salaam Bombay!",
+      "poster": "https://images.metahub.space/poster/small/tt0096028/img",
+      "background": "https://images.metahub.space/background/medium/tt0096028/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0096028/img",
+      "description": "Young Krishna struggles to survive among the drug dealers, pimps, and prostitutes in the back alleys and gutters of India.",
+      "releaseInfo": "1988",
       "imdbRating": "7.9"
     },
     {
@@ -254,48 +243,15 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt1188996",
+      "id": "tt1327035",
       "type": "movie",
-      "name": "My Name Is Khan",
-      "poster": "https://images.metahub.space/poster/small/tt1188996/img",
-      "background": "https://images.metahub.space/background/medium/tt1188996/img",
-      "logo": "https://images.metahub.space/logo/medium/tt1188996/img",
-      "description": "Rizwan Khan is a Muslim immigrant to the US with Asperger's syndrome. After his family falls apart in the aftermath of 9/11, he begins an epic quest across the country to speak to the President of the United States and clear his n...",
-      "releaseInfo": "2010",
+      "name": "Dev.D",
+      "poster": "https://images.metahub.space/poster/small/tt1327035/img",
+      "background": "https://images.metahub.space/background/medium/tt1327035/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1327035/img",
+      "description": "After breaking up with his childhood sweetheart, a young man finds solace in drugs. Meanwhile, a teenage girl is caught in the world of prostitution. Will they be destroyed, or will they find redemption?",
+      "releaseInfo": "2009",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "The Holdovers",
-      "poster": "https://images.metahub.space/poster/small/tt14849194/img",
-      "background": "https://images.metahub.space/background/medium/tt14849194/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14849194/img",
-      "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt0096028",
-      "type": "movie",
-      "name": "Salaam Bombay!",
-      "poster": "https://images.metahub.space/poster/small/tt0096028/img",
-      "background": "https://images.metahub.space/background/medium/tt0096028/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0096028/img",
-      "description": "Young Krishna struggles to survive among the drug dealers, pimps, and prostitutes in the back alleys and gutters of India.",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt0291376",
-      "type": "movie",
-      "name": "Nayak: The Real Hero",
-      "poster": "https://images.metahub.space/poster/small/tt0291376/img",
-      "background": "https://images.metahub.space/background/medium/tt0291376/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0291376/img",
-      "description": "A man accepts a challenge by the chief minister of Maharashtra to run the state for one day, and makes such a success of it that soon he is embroiled in political intrigue.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt37287335",
@@ -306,17 +262,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt37287335/img",
       "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0104940",
-      "type": "movie",
-      "name": "The Muppet Christmas Carol",
-      "poster": "https://images.metahub.space/poster/small/tt0104940/img",
-      "background": "https://images.metahub.space/background/medium/tt0104940/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0104940/img",
-      "description": "The Muppets put their spin on the tale of an elder, Christmas-hating miser who is visited by spirits who foretell his future and share secrets from his past and present, which helps change his view on life.",
-      "releaseInfo": "1992",
       "imdbRating": "7.8"
     },
     {
@@ -331,15 +276,37 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0099785",
+      "id": "tt0195002",
       "type": "movie",
-      "name": "Home Alone",
-      "poster": "https://images.metahub.space/poster/small/tt0099785/img",
-      "background": "https://images.metahub.space/background/medium/tt0099785/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0099785/img",
-      "description": "An eight-year-old troublemaker, mistakenly left home alone, must defend his home against a pair of burglars on Christmas Eve.",
-      "releaseInfo": "1990",
+      "name": "Kaun?",
+      "poster": "https://images.metahub.space/poster/small/tt0195002/img",
+      "background": "https://images.metahub.space/background/medium/tt0195002/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0195002/img",
+      "description": "While alone in the house, a woman hears news of serial killer on the loose. And then a stranger rings the doorbell...",
+      "releaseInfo": "1999",
       "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0332280",
+      "type": "movie",
+      "name": "The Notebook",
+      "poster": "https://images.metahub.space/poster/small/tt0332280/img",
+      "background": "https://images.metahub.space/background/medium/tt0332280/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0332280/img",
+      "description": "An elderly man reads to a woman with dementia the story of two young lovers whose romance is threatened by the difference in their respective social classes.",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0196069",
+      "type": "movie",
+      "name": "Samsara",
+      "poster": "https://images.metahub.space/poster/small/tt0196069/img",
+      "background": "https://images.metahub.space/background/medium/tt0196069/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0196069/img",
+      "description": "A spiritual love-story set in the majestic landscape of Ladakh, Himalayas. Samsara is a quest; one man's struggle to find spiritual Enlightenment by renouncing the world. And one woman's struggle to keep her enlightened love and l...",
+      "releaseInfo": "2002",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt0241527",
@@ -364,26 +331,15 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0093578",
+      "id": "tt1266583",
       "type": "movie",
-      "name": "Mr. India",
-      "poster": "https://images.metahub.space/poster/small/tt0093578/img",
-      "background": "https://images.metahub.space/background/medium/tt0093578/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0093578/img",
-      "description": "A poor but big-hearted man takes orphans into his home. After discovering his scientist father's invisibility device, he rises to the occasion and fights to save his children and all of India from the clutches of a megalomaniac.",
-      "releaseInfo": "1987",
+      "name": "Mumbai Meri Jaan",
+      "poster": "https://images.metahub.space/poster/small/tt1266583/img",
+      "background": "https://images.metahub.space/background/medium/tt1266583/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1266583/img",
+      "description": "A moving portrayal of the 2006 train bombings in Mumbai, this Indian drama follows the interconnected stories of several strangers.",
+      "releaseInfo": "2008",
       "imdbRating": "7.7"
-    },
-    {
-      "id": "tt7700730",
-      "type": "movie",
-      "name": "October",
-      "poster": "https://images.metahub.space/poster/small/tt7700730/img",
-      "background": "https://images.metahub.space/background/medium/tt7700730/img",
-      "logo": "https://images.metahub.space/logo/medium/tt7700730/img",
-      "description": "A group of interns are going through the usual grind when suddenly an accident changes their lives. The protagonist can't get let go of it and becomes obsessed with it. What does it all lead to? Is it love or something else?",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6"
     },
     {
       "id": "tt33321821",
@@ -393,6 +349,17 @@
       "background": "https://live.metahub.space/background/medium/tt33321821/img",
       "logo": "https://live.metahub.space/logo/medium/tt33321821/img",
       "description": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "poster": "https://images.metahub.space/poster/small/tt32558705/img",
+      "background": "https://images.metahub.space/background/medium/tt32558705/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
+      "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "releaseInfo": "2026",
       "imdbRating": "7.6"
     },
@@ -408,15 +375,15 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt10196464",
+      "id": "tt7131622",
       "type": "movie",
-      "name": "Ramprasad Ki Tehrvi",
-      "poster": "https://images.metahub.space/poster/small/tt10196464/img",
-      "background": "https://images.metahub.space/background/medium/tt10196464/img",
-      "logo": "https://images.metahub.space/logo/medium/tt10196464/img",
-      "description": "Bauji's entire family comes under one roof for 13 days after he passes away. We get a glimpse of their dynamics, politics and insecurities as each one of them is on their journey to discover their own selves and truth.",
+      "name": "Once Upon a Time in... Hollywood",
+      "poster": "https://images.metahub.space/poster/small/tt7131622/img",
+      "background": "https://images.metahub.space/background/medium/tt7131622/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7131622/img",
+      "description": "As Hollywood's Golden Age is winding down, a television actor and his stunt double endeavor to achieve lasting success.",
       "releaseInfo": "2019",
-      "imdbRating": "7.5"
+      "imdbRating": "7.6"
     },
     {
       "id": "tt14173636",
@@ -441,15 +408,15 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0453201",
+      "id": "tt1465522",
       "type": "movie",
-      "name": "Sachien",
-      "poster": "https://images.metahub.space/poster/small/tt0453201/img",
-      "background": "https://images.metahub.space/background/medium/tt0453201/img",
-      "logo": "https://images.metahub.space/logo/medium/tt0453201/img",
-      "description": "A love triangle on a college campus between two young students who try to deny their feelings for each other. The entry of a lecturer who has a soft corner for the boy, changes things around.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.4"
+      "name": "Tucker and Dale vs Evil",
+      "poster": "https://images.metahub.space/poster/small/tt1465522/img",
+      "background": "https://images.metahub.space/background/medium/tt1465522/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1465522/img",
+      "description": "Affable hillbillies Tucker and Dale are on vacation at their dilapidated mountain cabin when they are mistaken for murderers by a group of preppy college students.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt31450459",
@@ -460,28 +427,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt15464390",
-      "type": "movie",
-      "name": "Mastaney",
-      "poster": "https://live.metahub.space/poster/small/tt15464390/img",
-      "background": "https://live.metahub.space/background/medium/tt15464390/img",
-      "logo": "https://live.metahub.space/logo/medium/tt15464390/img",
-      "description": "Set in 1739, Nader Shah's undefeated army is attacked by Sikh rebellions. Nadar demands their arrest to no avail. Five civilians are hired to play Sikh rebels but over time, they learn the Sikh way.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt3148502",
-      "type": "movie",
-      "name": "Tamasha",
-      "poster": "https://images.metahub.space/poster/small/tt3148502/img",
-      "background": "https://images.metahub.space/background/medium/tt3148502/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3148502/img",
-      "description": "A boy meets a girl, in Corsica. They decide not to reveal their real name or personality.",
-      "releaseInfo": "2015",
       "imdbRating": "7.4"
     },
     {
@@ -496,14 +441,25 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt2302966",
+      "id": "tt15654262",
       "type": "movie",
-      "name": "I",
-      "poster": "https://images.metahub.space/poster/small/tt2302966/img",
-      "background": "https://images.metahub.space/background/medium/tt2302966/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2302966/img",
-      "description": "A deformed hunchback kidnaps a bride and holds her hostage while his connection to her and his targets is revealed in a series of flashbacks that unfold as he starts seeking revenge.",
-      "releaseInfo": "2015",
+      "name": "Chup",
+      "poster": "https://images.metahub.space/poster/small/tt15654262/img",
+      "background": "https://images.metahub.space/background/medium/tt15654262/img",
+      "logo": "https://images.metahub.space/logo/medium/tt15654262/img",
+      "description": "A lonesome florist with a new-found love interest and a psychopath killer who targets film critics in Mumbai. Are the two related? Inspector Arvind Mathur and Dr. Zenobia are about to find out.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0451631",
+      "type": "movie",
+      "name": "Apaharan",
+      "poster": "https://images.metahub.space/poster/small/tt0451631/img",
+      "background": "https://images.metahub.space/background/medium/tt0451631/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0451631/img",
+      "description": "Story of a tumultuous and complex relationship between a father (Mohan Agashe) and son (Ajay Devgan), set against the backdrop of a thriving kidnapping industry in the Hindi heartland of Bihar.",
+      "releaseInfo": "2005",
       "imdbRating": "7.4"
     },
     {
@@ -518,37 +474,81 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt42903440",
+      "id": "tt1262426",
       "type": "movie",
-      "name": "Dad, I Want to Talk...",
-      "poster": "https://live.metahub.space/poster/small/tt42903440/img",
-      "background": "https://live.metahub.space/background/medium/tt42903440/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42903440/img",
-      "description": "When his family stares down the barrel of criminal charges, a commoner channels his street smarts and knowledge of action films to tie the long arm of the law into an investigative Gordian knot.",
+      "name": "Wicked",
+      "poster": "https://images.metahub.space/poster/small/tt1262426/img",
+      "background": "https://images.metahub.space/background/medium/tt1262426/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1262426/img",
+      "description": "Elphaba, a young woman ridiculed for her green skin, and Galinda, a popular girl, become friends at Shiz University in the Land of Oz. After an encounter with the Wonderful Wizard of Oz, their friendship reaches a crossroads.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt7618184",
+      "type": "movie",
+      "name": "Mulk",
+      "poster": "https://images.metahub.space/poster/small/tt7618184/img",
+      "background": "https://images.metahub.space/background/medium/tt7618184/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7618184/img",
+      "description": "One family member tries to help her own family when they are trapped in a dark controversy.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt20854842",
+      "type": "movie",
+      "name": "Ved",
+      "poster": "https://images.metahub.space/poster/small/tt20854842/img",
+      "background": "https://images.metahub.space/background/medium/tt20854842/img",
+      "logo": "https://images.metahub.space/logo/medium/tt20854842/img",
+      "description": "After being abandoned by his lover, Satya finds himself entangled with alcohol and to overcome the grief his childhood lover and neighbour Shravani decides to marry him.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt35836025",
+      "type": "movie",
+      "name": "Vishwanath and Sons",
+      "poster": "https://images.metahub.space/poster/small/tt35836025/img",
+      "background": "https://images.metahub.space/background/medium/tt35836025/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35836025/img",
+      "description": "Sanjay Vishwanath has devoted decades to excellence as an international shooter. When age, family duties, and an unexpected romance collide with his ambitions, he must confront what truly makes a life worth living.",
       "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt5918074",
+      "id": "tt29959401",
       "type": "movie",
-      "name": "A Death in the Gunj",
-      "poster": "https://images.metahub.space/poster/small/tt5918074/img",
-      "background": "https://images.metahub.space/background/medium/tt5918074/img",
-      "logo": "https://images.metahub.space/logo/medium/tt5918074/img",
-      "description": "Life for a shy young Indian student slowly falls to pieces during a family road trip.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4"
+      "name": "Mollywood Times",
+      "poster": "https://live.metahub.space/poster/small/tt29959401/img",
+      "background": "https://live.metahub.space/background/medium/tt29959401/img",
+      "logo": "https://live.metahub.space/logo/medium/tt29959401/img",
+      "description": "Vineeth Madhavan tries hard to become Malayalam cinema's greatest horror filmmaker, but will the toxic industry affect his dream?",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt3678782",
+      "id": "tt0077631",
       "type": "movie",
-      "name": "Badlapur",
-      "poster": "https://images.metahub.space/poster/small/tt3678782/img",
-      "background": "https://images.metahub.space/background/medium/tt3678782/img",
-      "logo": "https://images.metahub.space/logo/medium/tt3678782/img",
-      "description": "Raghu begins walking a fine line between good and evil as he exacts violent revenge on two criminals who killed his family 15 years ago.",
-      "releaseInfo": "2015",
-      "imdbRating": "7.4"
+      "name": "Grease",
+      "poster": "https://images.metahub.space/poster/small/tt0077631/img",
+      "background": "https://images.metahub.space/background/medium/tt0077631/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0077631/img",
+      "description": "Good girl Sandy Olsson and greaser Danny Zuko fell in love over the summer. When they unexpectedly discover they're now in the same high school, will they be able to rekindle their romance?",
+      "releaseInfo": "1978",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1343092",
+      "type": "movie",
+      "name": "The Great Gatsby",
+      "poster": "https://images.metahub.space/poster/small/tt1343092/img",
+      "background": "https://images.metahub.space/background/medium/tt1343092/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1343092/img",
+      "description": "A writer and wall street trader, Nick Carraway, finds himself drawn to the past and lifestyle of his mysterious millionaire neighbor, Jay Gatsby, amid the riotous parties of the Jazz Age.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2"
     }
   ]
 }
